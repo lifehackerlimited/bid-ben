@@ -1,0 +1,513 @@
+{
+ "date": "2026-11-30",
+ "title": "26 new public tenders this week",
+ "count": 26,
+ "best": 9,
+ "parish": 7,
+ "built": "2026-11-30",
+ "entries": [
+  {
+   "title": "Cleaning services at Swansea City Bus Station",
+   "buyer": "City & County of Swansea",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110668-2026",
+   "areas": [
+    "south-wales"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£700,000 over 3 years (about £233k a year)",
+   "deadline": "Tue 1 Dec, 12:00"
+  },
+  {
+   "title": "YHG Pest Control Services",
+   "buyer": "Your Housing Group",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112101-2026",
+   "areas": [
+    "cheshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "pest-control"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "5 lots, from £102,000 to £204,000 over 2 years (smallest lot about £51k a year)",
+   "deadline": "Mon 14 Dec, 12:00"
+  },
+  {
+   "title": "Cleaning Services for Milton Keynes City Council",
+   "buyer": "Milton Keynes City Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111897-2026",
+   "areas": [
+    "buckinghamshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£4.5m over 3 years (about £1.5m a year)",
+   "deadline": "Tue 15 Dec, 12:00"
+  },
+  {
+   "title": "Cleaning Contract for The Jewish Free School",
+   "buyer": "Jewish Free School",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110427-2026",
+   "areas": [
+    "london"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£3.7m over 3 years (about £1.23m a year)",
+   "deadline": "Wed 16 Dec, 12:00"
+  },
+  {
+   "title": "Cleaning and Sealing of Concrete Waves Skatepark",
+   "buyer": "Newquay Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110946-2026",
+   "areas": [
+    "cornwall"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£7,000",
+   "deadline": "Wed 16 Dec, 12:00"
+  },
+  {
+   "title": "Grounds Maintenance - additional works",
+   "buyer": "Choice Housing",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110431-2026",
+   "areas": [
+    "northern-ireland"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£2.34m over 2 years (about £1.17m a year)",
+   "deadline": "Fri 18 Dec, 12:00"
+  },
+  {
+   "title": "Grounds Maintenance Tender",
+   "buyer": "Choice Housing",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110440-2026",
+   "areas": [
+    "northern-ireland"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "7 lots, from £383,348 to £1.32m over 2 years (smallest lot about £192k a year)",
+   "deadline": "Fri 18 Dec, 12:00"
+  },
+  {
+   "title": "Grounds –Tree surgery",
+   "buyer": "Choice Housing",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110439-2026",
+   "areas": [
+    "northern-ireland"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "tree-work"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£1.82m over 2 years (about £911k a year)",
+   "deadline": "Fri 18 Dec, 12:00"
+  },
+  {
+   "title": "Grounds Maintenance - General Areas",
+   "buyer": "Milborne Port Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110502-2026",
+   "areas": [
+    "somerset"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£7,500 over 1 year",
+   "deadline": "Fri 18 Dec"
+  },
+  {
+   "title": "Springfield Road grounds maintenance",
+   "buyer": "Milborne Port Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110500-2026",
+   "areas": [
+    "somerset"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£6,000 over 1 year",
+   "deadline": "Fri 18 Dec"
+  },
+  {
+   "title": "Village- Grass, hedge and Flailing Maintenance Contract",
+   "buyer": "Little Downham Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111504-2026",
+   "areas": [
+    "cambridgeshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£36,000 over 2½ years (about £13k a year)",
+   "deadline": "Mon 21 Dec"
+  },
+  {
+   "title": "Public Open Spaces & Verges Maintenance Contract",
+   "buyer": "Wychavon District Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112215-2026",
+   "areas": [
+    "worcestershire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£6.49m over 4 years (about £1.69m a year)",
+   "deadline": "Tue 22 Dec, 12:00"
+  },
+  {
+   "title": "Window Cleaning Services",
+   "buyer": "Loughborough University",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110693-2026",
+   "areas": [
+    "leicestershire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "window-cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£440,000 over 2 years (about £220k a year)",
+   "deadline": "Tue 22 Dec, 13:00"
+  },
+  {
+   "title": "Bowling Green Maintenance",
+   "buyer": "Manchester City Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112777-2026",
+   "areas": [
+    "greater-manchester"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£459,375 over 2 years (about £230k a year)",
+   "deadline": "Wed 23 Dec, 11:00"
+  },
+  {
+   "title": "St Edward's RC/CofE School Cleaning Tender",
+   "buyer": "St Edward’s School (RM&C)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111995-2026",
+   "areas": [
+    "dorset"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "not stated",
+   "deadline": "Mon 4 Jan, 13:00"
+  },
+  {
+   "title": "Cleaning Services Contract at Northern Star Academies Trust",
+   "buyer": "Northern Star Academies Trust",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112487-2026",
+   "areas": [
+    "north-yorkshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "framework",
+   "fit": "medium",
+   "value": "3 lots, from £1.5m to £2m over 3 years (smallest lot about £500k a year)",
+   "deadline": "Mon 4 Jan, 15:00"
+  },
+  {
+   "title": "Tree Planting and Maintenance",
+   "buyer": "University Of Edinburgh",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111330-2026",
+   "areas": [
+    "edinburgh-and-lothians"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance",
+    "tree-work"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£2m",
+   "deadline": "Tue 5 Jan, 12:00"
+  },
+  {
+   "title": "Bristol Tennis Court Operator",
+   "buyer": "Bristol City Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112768-2026",
+   "areas": [
+    "bristol-and-bath"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£1m over 5 years (about £200k a year)",
+   "deadline": "Wed 6 Jan, 12:00"
+  },
+  {
+   "title": "Cleaning, Property Clearance and Vulnerable Tenant Decant Service",
+   "buyer": "Mansfield District Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112432-2026",
+   "areas": [
+    "nottinghamshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "2 lots, from £80,000 to £240,000 over 2 years (smallest lot about £40k a year)",
+   "deadline": "Fri 8 Jan, 12:00"
+  },
+  {
+   "title": "Public Conveniences Cleaning and Securing Services Contract",
+   "buyer": "Swanage Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112827-2026",
+   "areas": [
+    "dorset"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£475,000 over 3 years (about £158k a year)",
+   "deadline": "Fri 8 Jan, 12:00"
+  },
+  {
+   "title": "Cleaning Contract for the Whitehouse",
+   "buyer": "Synchronicity Care Ltd",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111575-2026",
+   "areas": [],
+   "regions": [
+    "north-east"
+   ],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£120,000 over 3 years (about £40k a year)",
+   "deadline": "Mon 11 Jan, 12:00"
+  },
+  {
+   "title": "Framework Agreement for Landscape and Grounds Maintenance Works",
+   "buyer": "Wrexham County Borough Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110663-2026",
+   "areas": [
+    "north-wales"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "framework",
+   "fit": "medium",
+   "value": "£500,000 over 2 years (about £250k a year)",
+   "deadline": "Mon 11 Jan, 17:00"
+  },
+  {
+   "title": "Regional Integrated Pest Management Service For Hywel Dda University Health Board And Swansea Bay University Health Board",
+   "buyer": "Hywel Dda University Health Board",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112314-2026",
+   "areas": [
+    "mid-and-west-wales"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "pest-control"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "8 lots, from £129 to £184,507 over 3 years (smallest lot about £1k a year)",
+   "deadline": "Thu 14 Jan, 12:00"
+  },
+  {
+   "title": "Trowbridge Town Council Grounds Maintenance and Street Cleansing",
+   "buyer": "Trowbridge Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112617-2026",
+   "areas": [
+    "wiltshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£6.5m over 5 years (about £1.3m a year)",
+   "deadline": "Fri 15 Jan, 12:00"
+  },
+  {
+   "title": "Grounds Maintenance and Street Cleansing Services",
+   "buyer": "Central Swindon North Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110678-2026",
+   "areas": [
+    "wiltshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "2 lots, from £4.55m to £6.65m over 5 years (smallest lot about £910k a year)",
+   "deadline": "Fri 29 Jan, 12:00"
+  },
+  {
+   "title": "Cytundeb Glanhau 2027-2030 Cleaning Contract",
+   "buyer": "Awdurdod Parc Cenedlaethol Eryri",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111741-2026",
+   "areas": [
+    "north-wales"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "3 lots, from £45,000 to £325,000 over 3 years (smallest lot about £15k a year)",
+   "deadline": "Mon 1 Feb, 12:00"
+  }
+ ],
+ "areas": {
+  "northumberland": "Northumberland",
+  "tyne-and-wear": "Tyne and Wear",
+  "county-durham": "County Durham",
+  "teesside": "Teesside",
+  "cumbria": "Cumbria",
+  "lancashire": "Lancashire",
+  "greater-manchester": "Greater Manchester",
+  "merseyside": "Merseyside",
+  "cheshire": "Cheshire",
+  "north-yorkshire": "North Yorkshire",
+  "west-yorkshire": "West Yorkshire",
+  "south-yorkshire": "South Yorkshire",
+  "east-yorkshire": "East Yorkshire",
+  "derbyshire": "Derbyshire",
+  "nottinghamshire": "Nottinghamshire",
+  "leicestershire": "Leicestershire and Rutland",
+  "northamptonshire": "Northamptonshire",
+  "lincolnshire": "Lincolnshire",
+  "herefordshire": "Herefordshire",
+  "worcestershire": "Worcestershire",
+  "warwickshire": "Warwickshire",
+  "shropshire": "Shropshire",
+  "staffordshire": "Staffordshire",
+  "west-midlands": "West Midlands",
+  "cambridgeshire": "Cambridgeshire",
+  "norfolk": "Norfolk",
+  "suffolk": "Suffolk",
+  "essex": "Essex",
+  "hertfordshire": "Hertfordshire",
+  "bedfordshire": "Bedfordshire",
+  "london": "London",
+  "kent": "Kent",
+  "east-sussex": "East Sussex",
+  "west-sussex": "West Sussex",
+  "surrey": "Surrey",
+  "hampshire": "Hampshire",
+  "isle-of-wight": "Isle of Wight",
+  "berkshire": "Berkshire",
+  "buckinghamshire": "Buckinghamshire",
+  "oxfordshire": "Oxfordshire",
+  "bristol-and-bath": "Bristol and Bath",
+  "gloucestershire": "Gloucestershire",
+  "wiltshire": "Wiltshire",
+  "somerset": "Somerset",
+  "dorset": "Dorset",
+  "devon": "Devon",
+  "cornwall": "Cornwall",
+  "north-wales": "North Wales",
+  "mid-and-west-wales": "Mid and West Wales",
+  "south-wales": "South Wales",
+  "glasgow-and-lanarkshire": "Glasgow and Lanarkshire",
+  "edinburgh-and-lothians": "Edinburgh and the Lothians",
+  "tayside-fife-and-central": "Tayside, Fife and Central Scotland",
+  "ayrshire": "Ayrshire",
+  "south-of-scotland": "Borders, Dumfries and Galloway",
+  "aberdeen-and-aberdeenshire": "Aberdeen and Aberdeenshire",
+  "highlands-and-islands": "Highlands and Islands",
+  "northern-ireland": "Northern Ireland"
+ }
+}
