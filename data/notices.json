@@ -300,6 +300,57 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/a6c1f4e3-982a-43d7-aa2e-9130658973e2",
    "value": null
   },
+  "cf:ocds-b5fd17-395f5749-af36-4fb4-a98e-b864e666af1b": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "London Borough of Haringey",
+   "buyer_code": "",
+   "buyer_postcode": "N17 9HF",
+   "buyer_town": "London",
+   "calloff": true,
+   "codes": [
+    "London"
+   ],
+   "contact": {
+    "email": "lcp@haringey.gov.uk",
+    "name": "Pui Yi Lee",
+    "telephone": "07837073563"
+   },
+   "cpv": [
+    "71000000"
+   ],
+   "deadline": "2026-12-06T14:28:50Z",
+   "deadline_kind": "bid",
+   "desc": "DSP1 1453 Tamar Way Tree Works\nAdditional information:\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "end": "2027-01-15",
+   "first_seen": "2026-11-30",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-395f5749-af36-4fb4-a98e-b864e666af1b",
+   "lots": [],
+   "max_end": "",
+   "method": "selective",
+   "method_text": "Call-off from a dynamic purchasing system",
+   "portal": "",
+   "postcodes": [
+    "N17 9HF"
+   ],
+   "published": "2026-11-30",
+   "raw_title": "DSP1 1453 Tamar Way Tree Works",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-01-04",
+   "status": "open",
+   "title": "DSP1 1453 Tamar Way Tree Works",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-11-30T14:34:08Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/63fe71d2-7766-4567-9e62-058c7379cf54",
+   "value": 90000.0
+  },
   "cf:ocds-b5fd17-3bd93705-f5bb-4e37-9918-f2858133eb17": {
    "areas": [
     "london"
@@ -12891,19 +12942,19 @@
     "90600000",
     "92000000"
    ],
-   "deadline": "2026-12-16T12:00:00Z",
+   "deadline": "2027-02-26T12:00:00Z",
    "deadline_kind": "bid",
    "desc": "The Council is seeking bids for the undertaking of cleaning, preparation and protective sealing of the concrete surfaces at Newquay Skatepark, Newquay, Cornwall.\nThe purpose of the works is to improve the appearance of the skatepark, remove biological contamination and surface soiling, and provide a protective concrete sealer to enhance durability and reduce future contamination.\nThe Contractor shall allow for all labour, plant, materials, access equipment, traffic/pedestrian management, waste disposal, health and safety measures, and supervision necessary to complete the works.",
-   "end": "2027-01-31",
+   "end": "2027-04-30",
    "first_seen": "2026-11-23",
    "framework": false,
    "id": "fts:ocds-h6vhtk-07c155",
    "lots": [
     {
-     "end": "2027-01-31",
+     "end": "2027-04-30",
      "max_end": "",
      "sme": true,
-     "start": "2027-01-11",
+     "start": "2027-04-19",
      "title": "",
      "value": 7000.0
     }
@@ -12913,20 +12964,20 @@
    "method_text": "Below threshold - open competition",
    "portal": "https://newquay.gov.uk/opportunities/procurement-opportunities/",
    "postcodes": [],
-   "published": "2026-11-24",
+   "published": "2026-11-30",
    "raw_title": "Cleaning and Sealing of Concrete Waves Skatepark",
    "regions": [],
    "sme": true,
    "src": "fts",
-   "start": "2027-01-11",
+   "start": "2027-04-19",
    "status": "open",
    "title": "Cleaning and Sealing of Concrete Waves Skatepark",
    "trades": [
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-11-24T10:07:46Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/110946-2026",
+   "updated": "2026-11-30T14:25:54Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113093-2026",
    "value": 7000.0
   },
   "fts:ocds-h6vhtk-07c17f": {
