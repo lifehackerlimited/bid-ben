@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-11-30",
+ "fetched_to": "2026-12-01",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -3757,6 +3757,81 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/112314-2026",
    "value": 602500.01
   },
+  "fts:ocds-h6vhtk-06f67d": {
+   "areas": [],
+   "buyer": "Severn Trent Water Limited",
+   "buyer_code": "UKG33",
+   "buyer_postcode": "CV1 2LZ",
+   "buyer_town": "Coventry",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK",
+    "UKL"
+   ],
+   "contact": {
+    "email": "luke-ce.harrison@severntrent.co.uk",
+    "name": "Luke Harrison"
+   },
+   "cpv": [
+    "45252122",
+    "45259200",
+    "90470000",
+    "90913100"
+   ],
+   "deadline": "2027-01-04T16:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Digester Cleansing and Refurbishment Tender:\nSevern Trent Water is running competitive flexible tender process for the services of digester cleansing, refurbishment and associated maintenance activities across its Bioresources assets throughout the Severn Trent region. The proposed framework is covers two lots:\nLot 1: Digester cleansing and other tank emptying activities.\nLot 2: Digester and gas holder refurbishment, and other related assets and equipment\nSuppliers can bid for either or both Lots.\nThe framework will support Severn Trent´s ongoing programme of maintaining and improving digesters, gas holders and related infrastructure, helping to ensure safe, reliable and efficient operation of Bioresources assets. Suppliers may be required to provide specialist equipment, skilled personnel, project management and technical expertise to support both planned and reactive requirements across multiple sites.\nThe supplier may award to one or multiple suppliers following the a full Tender process.",
+   "end": "2030-04-01",
+   "first_seen": "2026-12-01",
+   "framework": true,
+   "id": "fts:ocds-h6vhtk-06f67d",
+   "lots": [
+    {
+     "end": "2030-04-01",
+     "max_end": "2034-04-01",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "Lot 1: Digester cleansing and other tank emptying activities.",
+     "value": 6000000.0
+    },
+    {
+     "end": "2030-04-01",
+     "max_end": "2034-04-01",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "Digester and gas holder refurbishment, and other related assets and equipment",
+     "value": 6660000.0
+    }
+   ],
+   "max_end": "2034-04-01",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032912?anId=ANONYMOUS",
+   "postcodes": [],
+   "published": "2026-12-01",
+   "raw_title": "Digester Cleansing & Refurbishment",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Digester Cleansing & Refurbishment",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": true,
+   "updated": "2026-12-01T18:25:56Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113839-2026",
+   "value": 13000000.0
+  },
   "fts:ocds-h6vhtk-06f6ad": {
    "areas": [
     "merseyside"
@@ -6699,7 +6774,7 @@
      "sme": true,
      "start": "2027-08-02",
      "title": "",
-     "value": 1250000.0
+     "value": 1500000.0
     }
    ],
    "max_end": "2032-07-31",
@@ -6707,7 +6782,7 @@
    "method_text": "Competitive flexible procedure",
    "portal": "https://suppliers.esourcingdata.com/supplier/tenders/b307f108-498a-41f4-abe5-a4459658af6b",
    "postcodes": [],
-   "published": "2026-11-16",
+   "published": "2026-12-01",
    "raw_title": "STAR Housing – Cleaning Services (ID610)",
    "regions": [],
    "sme": true,
@@ -6719,9 +6794,9 @@
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-11-16T13:42:23Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/108481-2026",
-   "value": 1250000.0
+   "updated": "2026-12-01T14:57:12Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113664-2026",
+   "value": 1500000.0
   },
   "fts:ocds-h6vhtk-078770": {
    "areas": [
@@ -13640,6 +13715,229 @@
    "updated": "2026-11-27T16:52:51Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/112777-2026",
    "value": 459375.0
+  },
+  "fts:ocds-h6vhtk-07c7e3": {
+   "areas": [
+    "merseyside"
+   ],
+   "buyer": "Sefton Metropolitan Borough Council",
+   "buyer_code": "UKD73",
+   "buyer_postcode": "L20 7AE",
+   "buyer_town": "Bootle",
+   "calloff": false,
+   "codes": [
+    "UKD73"
+   ],
+   "contact": {
+    "email": "jane.taylor1@sefton.gov.uk"
+   },
+   "cpv": [
+    "77300000"
+   ],
+   "deadline": "2027-01-15T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "This invitation to tender (the \"Tender\") covers the provision of some of the arboricultural works operations and tree planting and establishment for land under the management responsibility (or on the asset holders behalf) of Green Sefton (the \"Services\") throughout Sefton Metropolitan Borough Council (the \"Authority\"). In the main this covers trees within the parks, open spaces, cemeteries, crematoria and trees on adopted highways and public rights of way throughout the Authority. The aim of this Tender is to set out a framework in the approach to the arboricultural works and tree planting and establishment service delivery that will assist the Authority's long-term commitment towards improving the standards and use of its land and the management of its trees.\nOur objective: Is to increase the number and quality of the Authority's trees. For this Tender, this means that the Authority will wish to forge a strong and positive working partnership with the Contractor and share the commitment towards achieving the highest possible quality of arboricultural works and tree planting, together with a high level of customer satisfaction whatever resources are available or difficulties we may face in delivering the Services.\nThe Council has not undertaken preliminary market engagement in accordance with Sections 16 and 17 of the Procurement Act 2023, having assessed that it was not required for the nature and scope of this procurement.\nThe Contract will be tendered using the open procedure under the Procurement Act 2023. It is proposed to procure a 8-year contract, consisting of an initial 5-year period followed\nby a maximum of 3 x 1-year extensions which will be offered following a satisfactory performance review (in line with agreed KPI's),\nThe Council is open to considering innovative methods of delivery including partnerships between suppliers.",
+   "end": "2032-05-31",
+   "first_seen": "2026-12-01",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c7e3",
+   "lots": [
+    {
+     "end": "2032-05-31",
+     "max_end": "2035-05-31",
+     "sme": true,
+     "start": "2027-06-01",
+     "title": "",
+     "value": 4000000.0
+    }
+   ],
+   "max_end": "2035-05-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://procontract.due-north.com",
+   "postcodes": [],
+   "published": "2026-12-01",
+   "raw_title": "Arboriculture, Tree Planting and Establishment Services",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-06-01",
+   "status": "open",
+   "title": "Arboriculture, Tree Planting and Establishment Services",
+   "trades": [
+    "grounds-maintenance",
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-01T14:32:03Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113637-2026",
+   "value": 4000000.0
+  },
+  "fts:ocds-h6vhtk-07c7f6": {
+   "areas": [
+    "north-wales"
+   ],
+   "buyer": "Wrexham County Borough Council",
+   "buyer_code": "UKL23",
+   "buyer_postcode": "LL11 1AR",
+   "buyer_town": "Wrexham",
+   "calloff": false,
+   "codes": [
+    "UKL23"
+   ],
+   "contact": {
+    "email": "procurement@wrexham.gov.uk"
+   },
+   "cpv": [
+    "45233139"
+   ],
+   "deadline": "2026-12-10T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "CLOSED competition.\nThis Invitation to Tender (the ITT) relates to a mini competition to procure a Supplier under Lot 3 of the NMWTRA Tree Works Services Framework 2025 to manage, supply and use equipment, and undertake tree work as defined in the Scope on the A483 within Wrexham County Borough (the Contract Area).",
+   "end": "2027-03-31",
+   "first_seen": "2026-12-01",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c7f6",
+   "lots": [
+    {
+     "end": "2027-03-31",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-01-01",
+     "title": "",
+     "value": 20000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://etenderwales.ukp.app.jaggaer.com/",
+   "postcodes": [],
+   "published": "2026-12-01",
+   "raw_title": "itt_128688 - Proc-25-336-2-4 | A483 Additional Tree Works 2026/2027",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-01-01",
+   "status": "open",
+   "title": "Proc-25-336-2-4 | A483 Additional Tree Works 2026/2027",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-01T15:03:30Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113669-2026",
+   "value": 20000.0
+  },
+  "fts:ocds-h6vhtk-07c85c": {
+   "areas": [
+    "west-yorkshire"
+   ],
+   "buyer": "Together Housing Association Limited",
+   "buyer_code": "UKE44",
+   "buyer_postcode": "HX1 2EB",
+   "buyer_town": "Halifax",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "thg.procurement@togetherhousing.co.uk"
+   },
+   "cpv": [
+    "77211500"
+   ],
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Together Housing Association Ltd (THA) is seeking suitably qualified and experienced arboricultural suppliers to deliver a comprehensive programme of tree management services across our landholdings. The appointed supplier(s) up to 5 per lot will support THA in delivering a proactive, risk led, and environmentally responsible approach to the long term management, conservation, and enhancement of our tree stock for the Lot(s) which they are appointed to. There are 5 regional Lots to include Lot 1 Lancashire North, Lot 2 Lancashire South, Lot 3 Yorkshire North, Lot 4 Yorkshire South and Lot 5 East Yorkshire & Humber",
+   "end": "2029-03-31",
+   "first_seen": "2026-12-01",
+   "framework": true,
+   "id": "fts:ocds-h6vhtk-07c85c",
+   "lots": [
+    {
+     "end": "2029-03-31",
+     "max_end": "2031-03-31",
+     "sme": false,
+     "start": "2027-04-01",
+     "title": "",
+     "value": null
+    }
+   ],
+   "max_end": "2031-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://in-tendhost.co.uk/together-housing/aspx/home",
+   "postcodes": [],
+   "published": "2026-12-01",
+   "raw_title": "The Provision of Arboriculture Services",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Arboriculture Services",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-01T17:57:25Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113832-2026",
+   "value": 1500000.0
+  },
+  "fts:ocds-h6vhtk-07c867": {
+   "areas": [
+    "west-midlands"
+   ],
+   "buyer": "Raddlebarn Primary School",
+   "buyer_code": "UKG31",
+   "buyer_postcode": "B297TD",
+   "buyer_town": "Birmingham",
+   "calloff": false,
+   "codes": [
+    "UKG31"
+   ],
+   "contact": {
+    "email": "info@cohesionconsulting.co.uk"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-08T13:00:00+00:00",
+   "deadline_kind": "interest",
+   "desc": "Raddlebarn Primary School is a community primary school in Selly Oak, Birmingham, with approximately 325 pupils and 40 teaching and support staff. The cleaning service is currently delivered in-house across three blocks.\nThe School is tendering its cleaning services for a contract starting on 1 August 2027. The initial three-year term will end on 31 July 2030. The Contract will provide for termly and annual reviews and include a break clause.\nThere is an option to extend for up to two further years in two one-year periods (1+1), subject to satisfactory performance and the terms of the Contract. The estimated total contract value is £330,000 including VAT and both extensions.\nThe School is seeking a cleaning contractor who can deliver consistently high standards, provide reliable absence cover and ensure its staff work the agreed cleaning hours in full and record them electronically. The School expects visible supervision, monthly audits and clear performance reporting. Bidders are encouraged to propose more sustainable cleaning methods and improvements to equipment, training and periodic cleaning.\nThe School expects the existing cleaning operatives to transfer under TUPE. The Contractor will take on the routine cleaning currently undertaken by the Premises Manager, who will remain the School’s contract contact and carry out monitoring and audits. Bidders must offer a guaranteed cost of operation and outline their ability to provide optional keyholding.\nThe School is using a two-stage Competitive Flexible Procedure under the Procurement Act 2023. Suppliers must submit a Procurement Specific Questionnaire (PSQ) by 1 pm on Friday 8 January 2027. Shortlisted suppliers will then be invited to tender. The successful Contractor must obtain Local Government Pension Scheme (LGPS) Admission Body Status before the contract starts.\nRegister on In-Tend and express interest in this opportunity to download the procurement documents free of charge. Submit your PSQ and any enquiries through In-Tend.\nhttps://in-tendhost.co.uk/cohesionconsulting/aspx/Home\nThe School expects the Contractor to deliver its commitments in full, including any proposed service improvements and investment. If tenders do not demonstrate an acceptable and deliverable solution, the School reserves the right to make no award and to consider retaining the service in-house. This is subject to the Procureme",
+   "end": "2030-07-31",
+   "first_seen": "2026-12-01",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c867",
+   "lots": [
+    {
+     "end": "2030-07-31",
+     "max_end": "2032-07-31",
+     "sme": true,
+     "start": "2027-08-01",
+     "title": "",
+     "value": 275000.0
+    }
+   ],
+   "max_end": "2032-07-31",
+   "method": "selective",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://in-tendhost.co.uk/cohesionconsulting/aspx/Home",
+   "postcodes": [],
+   "published": "2026-12-01",
+   "raw_title": "Raddlebarn Primary Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-08-01",
+   "status": "open",
+   "title": "Raddlebarn Primary Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-01T21:35:57Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113850-2026",
+   "value": 275000.0
   }
  }
 }
