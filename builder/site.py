@@ -40,27 +40,53 @@ def _page_key(path: str) -> str:
     return path
 
 
-def seo_overrides() -> dict:
-    """Approved title/description fixes from seo-titles.json, keyed by page path. This file is written by a model
-    and must never break the daily build, so anything unreadable or oddly shaped is skipped, not raised."""
+_SEO_CACHE: dict = {}
+
+
+def reset_seo_cache() -> None:
+    _SEO_CACHE.clear()
+
+
+def _load_seo_overrides() -> dict:
     try:
         data = json.loads(SEO_TITLES.read_text(encoding="utf-8"))
     except FileNotFoundError:
         return {}
-    except (OSError, ValueError) as err:
-        print(f"warning: ignoring {SEO_TITLES.name}: {err}", file=sys.stderr)
+    except Exception as err:  # OSError, bad JSON, RecursionError, MemoryError...: never break the build
+        print(f"warning: ignoring {SEO_TITLES.name}: {type(err).__name__}: {err}", file=sys.stderr)
         return {}
     if not isinstance(data, dict):
         return {}
     return {_page_key(k): v for k, v in data.items() if isinstance(k, str) and isinstance(v, dict)}
 
 
+def seo_overrides() -> dict:
+    """Approved title/description fixes from seo-titles.json, keyed by page path. This file is written by a model
+    and must never break the daily build, so anything unreadable or oddly shaped is skipped, not raised.
+    Loaded once per build (per file path), so a bad file warns once."""
+    key = str(SEO_TITLES)
+    if key not in _SEO_CACHE:
+        _SEO_CACHE[key] = _load_seo_overrides()
+    return _SEO_CACHE[key]
+
+
+def _usable_text(value) -> bool:
+    """A non-empty string that can be written out as UTF-8 (a lone surrogate can't)."""
+    if not isinstance(value, str) or not value.strip():
+        return False
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError:
+        return False
+    return True
+
+
 def page(path: str, title: str, description: str, body: str, *, hero: str = "", noindex: bool = False) -> str:
     override = seo_overrides().get(_page_key(path), {})
     new_title, new_description = override.get("title"), override.get("description")
-    if isinstance(new_title, str) and new_title.strip():
+    if _usable_text(new_title):
         title = new_title
-    if isinstance(new_description, str) and new_description.strip():
+    if _usable_text(new_description):
         description = new_description
     robots = '<meta name="robots" content="noindex,follow">\n' if noindex else ""
     return f"""<!DOCTYPE html>

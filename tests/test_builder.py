@@ -350,10 +350,12 @@ class SeoTitles(unittest.TestCase):
             if content is not None:
                 f.write_text(content, encoding="utf-8")
             old, site.SEO_TITLES = site.SEO_TITLES, f
+            site.reset_seo_cache()
             try:
                 return site.page(path, "Default title", "Default description", "<p>x</p>")
             finally:
                 site.SEO_TITLES = old
+                site.reset_seo_cache()
 
     def test_seo_title_override(self):
         out = self.build(json.dumps({"/tenders/cleaning/kent/": {"title": "Better title", "description": "Better text"}}))
@@ -401,6 +403,34 @@ class SeoTitles(unittest.TestCase):
         self.assertNotIn("<script>alert", out)
         self.assertNotIn("<b>go</b>", out)
         self.assertIn("&lt;script&gt;alert(1)&lt;/script&gt;", out)
+
+    def test_a_lone_surrogate_is_ignored(self):
+        out = self.build('{"/tenders/cleaning/kent/": {"title": "\\ud800x", "description": "Fine text"}}')
+        self.assertIn("<title>Default title</title>", out)
+        self.assertIn('content="Fine text"', out)
+        out.encode("utf-8")
+
+    def test_a_pathologically_nested_file_falls_back(self):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            out = self.build("[" * 100000)
+        self.assertIn("<title>Default title</title>", out)
+        self.assertIn("seo-titles.json", err.getvalue())
+
+    def test_a_bad_file_warns_once_per_build(self):
+        err = io.StringIO()
+        with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stderr(err):
+            f = Path(tmp) / "seo-titles.json"
+            f.write_text("{not json", encoding="utf-8")
+            old, site.SEO_TITLES = site.SEO_TITLES, f
+            site.reset_seo_cache()
+            try:
+                for _ in range(5):
+                    site.page("/a/", "T", "D", "")
+            finally:
+                site.SEO_TITLES = old
+                site.reset_seo_cache()
+        self.assertEqual(err.getvalue().count("warning"), 1)
 
     def test_the_file_in_the_repo_is_valid(self):
         self.assertIsInstance(json.loads(Path(site.SEO_TITLES).read_text(encoding="utf-8")), dict)
