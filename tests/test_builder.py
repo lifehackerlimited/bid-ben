@@ -2,7 +2,9 @@
 
     python -m unittest discover -s tests
 """
+import contextlib
 import datetime as dt
+import io
 import json
 import sys
 import tempfile
@@ -337,6 +339,71 @@ class Store(unittest.TestCase):
         self.assertEqual(store.add(data, end, "2026-11-10"), "ended")
         self.assertEqual(data["notices"][first["id"]]["status"], "awarded")
         self.assertFalse(notices.assess(data["notices"][first["id"]], TODAY)["open"])
+
+
+class SeoTitles(unittest.TestCase):
+    """seo-titles.json holds approved title/description fixes; it must never break the build."""
+
+    def build(self, content, path="/tenders/cleaning/kent/"):
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "seo-titles.json"
+            if content is not None:
+                f.write_text(content, encoding="utf-8")
+            old, site.SEO_TITLES = site.SEO_TITLES, f
+            try:
+                return site.page(path, "Default title", "Default description", "<p>x</p>")
+            finally:
+                site.SEO_TITLES = old
+
+    def test_seo_title_override(self):
+        out = self.build(json.dumps({"/tenders/cleaning/kent/": {"title": "Better title", "description": "Better text"}}))
+        self.assertIn("<title>Better title</title>", out)
+        self.assertIn('<meta name="description" content="Better text">', out)
+        self.assertIn('<meta property="og:title" content="Better title">', out)
+        self.assertNotIn("Default title", out)
+
+    def test_path_spelling_does_not_matter(self):
+        out = self.build(json.dumps({"tenders/cleaning/kent": {"title": "Better title"}}))
+        self.assertIn("<title>Better title</title>", out)
+        self.assertIn('content="Default description"', out)  # only the title was overridden
+
+    def test_unknown_path_is_ignored(self):
+        out = self.build(json.dumps({"/tenders/cleaning/devon/": {"title": "Other"}}))
+        self.assertIn("<title>Default title</title>", out)
+
+    def test_bad_files_fall_back_to_the_defaults(self):
+        for content in (None, "", "{not json", "[]", '"text"', "null"):
+            with self.subTest(content=content), contextlib.redirect_stderr(io.StringIO()):
+                self.assertIn("<title>Default title</title>", self.build(content))
+
+    def test_a_broken_file_is_reported_on_stderr(self):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            self.build("{not json")
+        self.assertIn("seo-titles.json", err.getvalue())
+
+    def test_bad_entry_shapes_are_ignored(self):
+        for entry in ("a string", ["title"], None, 5, {}, {"title": 5, "description": ["x"]},
+                      {"title": "", "description": "   "}):
+            with self.subTest(entry=entry):
+                out = self.build(json.dumps({"/tenders/cleaning/kent/": entry}))
+                self.assertIn("<title>Default title</title>", out)
+                self.assertIn('content="Default description"', out)
+
+    def test_a_good_field_survives_a_bad_one(self):
+        out = self.build(json.dumps({"/tenders/cleaning/kent/": {"title": 5, "description": "Fine text"}}))
+        self.assertIn("<title>Default title</title>", out)
+        self.assertIn('content="Fine text"', out)
+
+    def test_overrides_are_escaped_like_the_defaults(self):
+        out = self.build(json.dumps({"/tenders/cleaning/kent/": {
+            "title": "<script>alert(1)</script>", "description": 'say "hi" & <b>go</b>'}}))
+        self.assertNotIn("<script>alert", out)
+        self.assertNotIn("<b>go</b>", out)
+        self.assertIn("&lt;script&gt;alert(1)&lt;/script&gt;", out)
+
+    def test_the_file_in_the_repo_is_valid(self):
+        self.assertIsInstance(json.loads(Path(site.SEO_TITLES).read_text(encoding="utf-8")), dict)
 
 
 if __name__ == "__main__":

@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import sys
 from pathlib import Path
 
 from . import notices, places, show
@@ -24,11 +25,43 @@ from .trades import ORDER, TRADES
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "data" / "pages.json"
+SEO_TITLES = ROOT / "seo-titles.json"
 
 
 # ---- the frame every page sits in ------------------------------------------------------------
 
+def _page_key(path: str) -> str:
+    """One spelling for a page path: a leading "/", and a trailing "/" unless it's a file like /404.html."""
+    path = str(path).strip()
+    if not path.startswith("/"):
+        path = "/" + path
+    if not path.endswith("/") and "." not in path.rsplit("/", 1)[-1]:
+        path += "/"
+    return path
+
+
+def seo_overrides() -> dict:
+    """Approved title/description fixes from seo-titles.json, keyed by page path. This file is written by a model
+    and must never break the daily build, so anything unreadable or oddly shaped is skipped, not raised."""
+    try:
+        data = json.loads(SEO_TITLES.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    except (OSError, ValueError) as err:
+        print(f"warning: ignoring {SEO_TITLES.name}: {err}", file=sys.stderr)
+        return {}
+    if not isinstance(data, dict):
+        return {}
+    return {_page_key(k): v for k, v in data.items() if isinstance(k, str) and isinstance(v, dict)}
+
+
 def page(path: str, title: str, description: str, body: str, *, hero: str = "", noindex: bool = False) -> str:
+    override = seo_overrides().get(_page_key(path), {})
+    new_title, new_description = override.get("title"), override.get("description")
+    if isinstance(new_title, str) and new_title.strip():
+        title = new_title
+    if isinstance(new_description, str) and new_description.strip():
+        description = new_description
     robots = '<meta name="robots" content="noindex,follow">\n' if noindex else ""
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
