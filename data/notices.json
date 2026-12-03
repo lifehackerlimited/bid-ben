@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-01",
+ "fetched_to": "2026-12-03",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -97,6 +97,57 @@
    "uk_wide": false,
    "updated": "2026-10-23T16:58:07+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/65aa9325-6361-45fb-9ce8-72e6700f8cf8",
+   "value": 90000.0
+  },
+  "cf:ocds-b5fd17-1ca56b33-3904-4c61-98fc-998fe970b4c0": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "London Borough of Haringey",
+   "buyer_code": "",
+   "buyer_postcode": "N22 6ES",
+   "buyer_town": "London",
+   "calloff": true,
+   "codes": [
+    "London"
+   ],
+   "contact": {
+    "email": "lcp@haringey.gov.uk",
+    "name": "Pui Yi Lee",
+    "telephone": "07837073563"
+   },
+   "cpv": [
+    "71000000"
+   ],
+   "deadline": "2026-12-07T15:41:33Z",
+   "deadline_kind": "bid",
+   "desc": "DSP1 1460 Tree Works\nAdditional information:\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "end": "2026-12-29",
+   "first_seen": "2026-12-01",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-1ca56b33-3904-4c61-98fc-998fe970b4c0",
+   "lots": [],
+   "max_end": "",
+   "method": "selective",
+   "method_text": "Call-off from a dynamic purchasing system",
+   "portal": "",
+   "postcodes": [
+    "N22 6ES"
+   ],
+   "published": "2026-12-01",
+   "raw_title": "DSP1 1460 Tree Works",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2026-12-15",
+   "status": "open",
+   "title": "DSP1 1460 Tree Works",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-01T15:48:47Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/37fef88b-a605-4741-a575-e2aea77c5253",
    "value": 90000.0
   },
   "cf:ocds-b5fd17-1fd8aa12-9732-4c8d-a570-03964feec2dc": {
@@ -299,6 +350,55 @@
    "updated": "2026-09-30T14:53:18+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/a6c1f4e3-982a-43d7-aa2e-9130658973e2",
    "value": null
+  },
+  "cf:ocds-b5fd17-32fdae5b-865d-45bb-85af-09dad59827d5": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Twyford C of E Academies Trust",
+   "buyer_code": "",
+   "buyer_postcode": "W3 9PP",
+   "buyer_town": "Acton",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "support@multiquote.com",
+    "name": "Jonathan Whittle",
+    "telephone": "0151 482 9230"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2026-12-28T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Tender for new contract at all 4 of the Trust schools -\nTwyford C of E High School\nWilliam Perkin C of E High School\nAda Lovelace C of E High School\nEaling Fields High School\nAll schools in the Ealing / Acton area of London\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18772.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18772 as the reason for registration.\nAny queries please contact MultiQuote on 020 3920 8054.",
+   "end": "2030-05-31",
+   "first_seen": "2026-12-02",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-32fdae5b-865d-45bb-85af-09dad59827d5",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "",
+   "postcodes": [
+    "W3 9PP"
+   ],
+   "published": "2026-12-02",
+   "raw_title": "CA18772 - Building Cleaning contract for Twyford church of England Academies Trust",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-06-01",
+   "status": "open",
+   "title": "Building Cleaning contract for Twyford church of England Academies Trust",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-02T16:03:13Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/f166d3f4-735c-4de2-b53a-dcb6a0f838ff",
+   "value": 900000.0
   },
   "cf:ocds-b5fd17-395f5749-af36-4fb4-a98e-b864e666af1b": {
    "areas": [
@@ -601,6 +701,103 @@
    "updated": "2026-10-22T08:05:16+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/faf52998-d3e3-4251-950b-a0cfe0a58d9f",
    "value": 120000.0
+  },
+  "cf:ocds-b5fd17-50769917-cf5c-4db8-95c5-a7c6cde74bd7": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Twyford C of E Academies Trust",
+   "buyer_code": "",
+   "buyer_postcode": "W3 9PP",
+   "buyer_town": "Acton",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "support@multiquote.com",
+    "name": "Jonathan Whittle",
+    "telephone": "0151 482 9230"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2027-01-11T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Tender for new contract at all 4 of the Trust schools -\nTwyford C of E High School\nWilliam Perkin C of E High School\nAda Lovelace C of E High School\nEaling Fields High School\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18722.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18722 as the reason for registration.\nAny queries please contact MultiQuote on 020 3920 8054.",
+   "end": "2030-05-31",
+   "first_seen": "2026-12-01",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-50769917-cf5c-4db8-95c5-a7c6cde74bd7",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "",
+   "postcodes": [
+    "W3 9PP"
+   ],
+   "published": "2026-12-01",
+   "raw_title": "CA18722 - Twyford Church of England Academies Trust - Building Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-06-01",
+   "status": "open",
+   "title": "Twyford Church of England Academies Trust - Building Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-01T15:51:09Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/711c89b4-cdfe-4d69-8f30-1eab2de11ab5",
+   "value": 900000.0
+  },
+  "cf:ocds-b5fd17-53962adc-c79e-4ca4-87ff-dd03f3a20657": {
+   "areas": [
+    "essex"
+   ],
+   "buyer": "Clearsprings Group (Ready Homes)",
+   "buyer_code": "",
+   "buyer_postcode": "SS6 7XJ",
+   "buyer_town": "Rayleigh",
+   "calloff": false,
+   "codes": [
+    "East of England"
+   ],
+   "contact": {
+    "email": "crhtenders@clearsprings.co.uk",
+    "telephone": "+4400000000"
+   },
+   "cpv": [
+    "90000000"
+   ],
+   "deadline": "2026-12-31T00:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Clearsprings Ready Homes (CRH) is providing advance notice of an upcoming procurement opportunity for the provision of Cleaning Services and Oversized Household Items Waste Removal. CRH is seeking quotations from suitably experience suppliers to provide the following end of tenancy cleaning (which may include specialist biohazard cleaning) and non-hazardous household waste removal services across its properties. The requirement will include the cleaning of vacant accommodations following the end of a tenancy, together with the collection, removal, transportation and appropriate disposal or recycling of unwanted furniture, white goods, bed frames and other non-hazardous household waste. Electrical items will need compliant handling. All services must be undertaken safely efficient and in accordance with applicable legislation and environmental requirements.",
+   "end": "2029-01-31",
+   "first_seen": "2026-12-01",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-53962adc-c79e-4ca4-87ff-dd03f3a20657",
+   "lots": [],
+   "max_end": "",
+   "method": "",
+   "method_text": "",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-01",
+   "raw_title": "End of Tenancy Cleaning Service & Oversized Household Items Waste Disposal (Clean & Clearance)",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-02-22",
+   "status": "open",
+   "title": "End of Tenancy Cleaning Service & Oversized Household Items Waste Disposal (Clean & Clearance)",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-01T13:20:02Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/137f9a53-bd10-4b46-bead-5d4dc6a7948b",
+   "value": null
   },
   "cf:ocds-b5fd17-5c690050-dda9-4b35-b235-aeb0e7d18f83": {
    "areas": [
@@ -1308,6 +1505,54 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/38c7eb80-2aba-4ec1-80c2-dab705f99efe",
    "value": 90000.0
   },
+  "cf:ocds-b5fd17-90a0e308-598d-4406-a338-4d9b4780a3cc": {
+   "areas": [
+    "west-midlands"
+   ],
+   "buyer": "The Futures Trust",
+   "buyer_code": "",
+   "buyer_postcode": "CV6 4GL",
+   "buyer_town": "Coventry",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "support@multiquote.com",
+    "telephone": "0151 482 9230"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-15T10:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The Futures Trust is looking for a single supplier to provide their Grounds Maintenance services provision.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18773.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18773 as the reason for registration.\nAny queries please contact MultiQuote on 020 3920 8054.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-02",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-90a0e308-598d-4406-a338-4d9b4780a3cc",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "",
+   "postcodes": [
+    "CV6 4GL"
+   ],
+   "published": "2026-12-02",
+   "raw_title": "CA18773 - The Futures Trust - Grounds Maintenance",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "The Futures Trust - Grounds Maintenance",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-02T16:39:07Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ca7bb534-1b4a-4e2a-b6fe-f6ba4e60126c",
+   "value": 500000.0
+  },
   "cf:ocds-b5fd17-a1741112-1f79-4e15-9a81-8685804e2c11": {
    "areas": [
     "london"
@@ -1358,6 +1603,55 @@
    "updated": "2026-10-05T16:11:31+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/96cd0e76-9529-45e8-904f-38f5965f059c",
    "value": 90000.0
+  },
+  "cf:ocds-b5fd17-a6c8e53c-aca4-493d-9a07-b6ec9bbf8c25": {
+   "areas": [
+    "leicestershire"
+   ],
+   "buyer": "Lionheart Educational Trust",
+   "buyer_code": "",
+   "buyer_postcode": "LE1 6JL",
+   "buyer_town": "Leicester",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "support@multiquote.com",
+    "name": "Scarlett Roper",
+    "telephone": "0151 482 9230"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-15T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Lionheart Educational Trust is seeking to appoint a suitably qualified and experienced contractor to deliver grounds maintenance services across its portfolio of schools in Leicestershire and Derbyshire. The contract will commence on 1 May 2027 for an initial period of three years, with the option to extend for up to two further one-year periods. The procurement is divided into three geographical Lots and suppliers may bid for one, multiple or all Lots. Services include grass cutting, sports pitch maintenance and marking, hedge and shrub maintenance, weed control, litter picking, pathway clearance and associated grounds maintenance activities\nIncludes Lots:\nLot 1: Lot A- South Hub\nLot 2: Lot B- North Hub\nLot 3: Lot C- Northwest & Derbyshire Hub\nLot 4: Lot D- Trust-Wide Provision\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18768.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18768 as the reason for registration.\nAny queries please contact MultiQuote on 020 3920 8054.",
+   "end": "2030-04-30",
+   "first_seen": "2026-12-02",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-a6c8e53c-aca4-493d-9a07-b6ec9bbf8c25",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "",
+   "postcodes": [
+    "LE1 6JL"
+   ],
+   "published": "2026-12-02",
+   "raw_title": "CA18768 - Grounds Maintenance Services for Lionheart Educational Trust",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-05-01",
+   "status": "open",
+   "title": "Grounds Maintenance Services for Lionheart Educational Trust",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-02T10:06:20Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1f10908d-35e2-451d-8cfc-c18a6cca2182",
+   "value": 800000.0
   },
   "cf:ocds-b5fd17-a98eac83-dcea-4b4d-9049-5c85bf5329a8": {
    "areas": [
@@ -7059,6 +7353,7 @@
    "deadline_kind": "bid",
    "desc": "Tenders are invited for the provision of a pest control service as described in the Specification and in accordance with the Housing Executive’s Conditions of Contract included with the Tender Documentation.",
    "end": "2027-11-30",
+   "ended_on": "2026-12-02",
    "first_seen": "2026-10-15",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078855",
@@ -7099,7 +7394,7 @@
    "sme": false,
    "src": "fts",
    "start": "2026-12-01",
-   "status": "open",
+   "status": "awarded",
    "title": "A Pest Control Service",
    "trades": [
     "pest-control"
@@ -13938,6 +14233,270 @@
    "updated": "2026-12-01T21:35:57Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/113850-2026",
    "value": 275000.0
+  },
+  "fts:ocds-h6vhtk-07c890": {
+   "areas": [],
+   "buyer": "Lionheart Educational Trust",
+   "buyer_code": "UKF21",
+   "buyer_postcode": "LE1 6JL",
+   "buyer_town": "Leicester",
+   "calloff": false,
+   "codes": [
+    "UK"
+   ],
+   "contact": {
+    "email": "scarlett.roper@lionhearttrust.org.uk",
+    "name": "Scarlett Roper",
+    "telephone": "07485 914468"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-15T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Lionheart Educational Trust is seeking to appoint a suitably qualified and experienced contractor to deliver grounds maintenance services across its portfolio of schools in Leicestershire and Derbyshire. The contract will commence on 1 May 2027 for an initial period of three years, with the option to extend for up to two further one-year periods. The procurement is divided into three geographical Lots and suppliers may bid for one, multiple or all Lots. Services include grass cutting, sports pitch maintenance and marking, hedge and shrub maintenance, weed control, litter picking, pathway clearance and associated grounds maintenance activities",
+   "end": "2030-04-30",
+   "first_seen": "2026-12-02",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c890",
+   "lots": [
+    {
+     "end": "2030-04-30",
+     "max_end": "2032-04-30",
+     "sme": true,
+     "start": "2027-05-01",
+     "title": "Lot A- South Hub",
+     "value": 280000.0
+    },
+    {
+     "end": "2030-04-30",
+     "max_end": "2032-04-30",
+     "sme": true,
+     "start": "2027-05-01",
+     "title": "Lot B- North Hub",
+     "value": 280000.0
+    },
+    {
+     "end": "2030-04-30",
+     "max_end": "2032-04-30",
+     "sme": true,
+     "start": "2027-05-01",
+     "title": "Lot C- Northwest & Derbyshire Hub",
+     "value": 239990.0
+    },
+    {
+     "end": "2030-04-30",
+     "max_end": "2032-04-30",
+     "sme": true,
+     "start": "2027-05-01",
+     "title": "Lot D- Trust-Wide Provision",
+     "value": null
+    }
+   ],
+   "max_end": "2032-04-30",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://suppliers.multiquote.com",
+   "postcodes": [],
+   "published": "2026-12-02",
+   "raw_title": "Grounds Maintenance Services for Lionheart Educational Trust",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-05-01",
+   "status": "open",
+   "title": "Grounds Maintenance Services for Lionheart Educational Trust",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": true,
+   "updated": "2026-12-02T10:06:05Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113928-2026",
+   "value": 800000.0
+  },
+  "fts:ocds-h6vhtk-07c8c2": {
+   "areas": [
+    "lincolnshire"
+   ],
+   "buyer": "South Lincolnshire Academies Trust",
+   "buyer_code": "UKF30",
+   "buyer_postcode": "PE10 9DT",
+   "buyer_town": "Bourne",
+   "calloff": false,
+   "codes": [
+    "UKF3"
+   ],
+   "contact": {
+    "email": "tenders@litmuspartnership.co.uk"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-08T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "The successful Supplier will be required to provide Cleaning services for South Lincolnshire Academies Trust.\nSouth Lincolnshire Academies Trust was formed in 2011 and currently includes Bourne Academy, PE10 9DT, Spalding Academy, PE11 2EJ and Giles Academy, PE22 9LD and Cowley Academy PE11 4TF. The schools are within 32 miles of each other.\nThis is the first time that all four of the schools have participated in a shared competitive tender for cleaning services, currently having one contractor at Bourne/Spalding Academies and Giles Academy, Cowley Academy having a different contractor.\nBourne Academy is an 11 to 18 mixed secondary school, with circa 1500 pupils on roll. (Currently contracted out)\nSpalding Academy is a mixed secondary school, with circa 1500 pupils on roll. (Currently contracted out)\nGiles Academy is an 11 to 16 mixed secondary school, with circa 800 pupils on roll. (Currently contracted out)\nCowley Academy is an 11 to 16 mixed secondary school, with circa 650 pupils on roll. (Currently contracted out)\nThe schools are oversubscribed with rising demand and have a shared focus of high expectations, with a firm, fair and consistently applied code of conduct which is understood by students, teachers and parents / carers.\nThe contract will commence on 1 April 2027 for an initial period of three years, with the opportunity to extend for a further period of three years (1+1+1) at the discretion of the governing body. The successful Supplier will invoice the client for one-twelfth of the annual cost on a monthly basis, also guaranteeing both the number of input hours to the contract and the quality of cleaning provision. Any variations to the contract that are requested by the Client should be invoiced at the agreed rate and should be calculated on an hourly rate per employee needed to carry out the variation to the satisfaction of the contract supervising officer. The Client’s requirement shall be for 190 academic days, 5 inset days and 20 days periodic cleaning per annum.\nThe annual contract value is circa: Bourne £168,000, Spalding £221,449, Giles £155,808, Cowley £98,539 Total £643,845\nWhilst the monthly charge will represent one-twelfth of the contract cost, a reconciliation will take place monthly to reconcile the actual hours worked within the contract. If the hours worked are less than those budgeted for, those hours will be ‘banked’. Banked",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-02",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c8c2",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2033-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 3863070.0
+    }
+   ],
+   "max_end": "2033-03-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://litmustms.co.uk/respond/K337HMPW95",
+   "postcodes": [],
+   "published": "2026-12-02",
+   "raw_title": "South Lincolnshire Academies Trust ~ Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "South Lincolnshire Academies Trust ~ Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-02T11:25:01Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114008-2026",
+   "value": 3863070.0
+  },
+  "fts:ocds-h6vhtk-07c8f4": {
+   "areas": [
+    "west-midlands"
+   ],
+   "buyer": "Castle Bromwich Parish Council",
+   "buyer_code": "UKG32",
+   "buyer_postcode": "B36 9PB",
+   "buyer_town": "Castle Bromwich",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "counciloffice@castlebromwichpc.gov.uk",
+    "name": "Gemma Burgess",
+    "telephone": "01217476503"
+   },
+   "cpv": [
+    "77311000",
+    "77313000",
+    "77314000",
+    "77320000",
+    "77340000"
+   ],
+   "deadline": "2027-01-29T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "1. Introduction & Background\nCastle Bromwich Parish Council invites tenders from suitably experienced and qualified contractors to provide comprehensive grounds maintenance services across seven key sites within the parish. The Council is seeking a reliable, proactive partner committed to high horticultural standards, public safety, and environmental sustainability.\n2. Scope of Works & Site-Specific Specification\nThe Contractor shall provide all labour, machinery, fuel, materials, and supervision necessary to maintain the following seven sites to the standards specified below. (Detailed site maps with locations and photos are attached as Appendix A).\nSite 1: Village Green (including the War Memorial, Rose Garden, Little Green, 2no verges but excluding Round Garden)\n• Amenity Grass Mowing: Pre-mow clearance of litter from area to be cut which can be disposed of in the parish council's litter bins. Mow grass every 14 days between March and October (approx. 18 cuts per year) to maintain an even sward of appropriate height in consideration of current conditions. Arisings to be collected from War Memorial Garden. Strim neatly around all trees, benches, bollards, bins, noticeboards and boundary edges. Regularly maintain edges to ensure neatness.\n• Gardening: Monthly visits to the War Memorial Garden and the Rose Garden to include weeding, deadheading, pruning shrubs, perennials, forking and barking flower beds and general maintenance.\n• Leaf Collection: Full leaf collection on the Village Green, Little Green and War Memorial Garden to be carried out in October, November and December.\n• Special Civic Dates: Carry out an additional 'gold standard' cut, edge trim, and full tidy-up within 48 hours prior to Remembrance Sunday (November).\nSite 2: Bradford Gardens\n• Amenity Grass Mowing: Pre-mow clearance of litter from area to be cut which can be disposed of in the parish council's litter bins. Mow grass every 14 days between March and October (approx. 18 cuts per year) to maintain an even sward of appropriate height in consideration of current conditions. Strim neatly around all trees, benches, bollards, bins, noticeboards and boundary edges. Regularly maintain edges to ensure neatness.\n• Hedges & Pruning: Hedges and bushes as set out in the location plan to be cut twice annually.\nSite 3: Whateley Green\n• Amenity Grass Mowing: Pre-mow clearance of litter from area to b",
+   "end": "2031-03-31",
+   "first_seen": "2026-12-02",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c8f4",
+   "lots": [
+    {
+     "end": "2031-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 112000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://castlebromwichpc.gov.uk/news/grounds-maintenance-tender-2027-31",
+   "postcodes": [],
+   "published": "2026-12-02",
+   "raw_title": "Grounds Maintenance Services 2027-31",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Grounds Maintenance Services 2027-31",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-02T13:04:06Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114098-2026",
+   "value": 112000.0
+  },
+  "fts:ocds-h6vhtk-07c977": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Twyford C of E Academies Trust",
+   "buyer_code": "UKI73",
+   "buyer_postcode": "W3 9PP",
+   "buyer_town": "Acton",
+   "calloff": false,
+   "codes": [
+    "UK"
+   ],
+   "contact": {
+    "email": "tenders@whittlepartnerships.co.uk",
+    "name": "Jonathan Whittle",
+    "telephone": "01704621338"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2026-12-28T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Tender for new contract at all 4 of the Trust schools -\nTwyford C of E High School\nWilliam Perkin C of E High School\nAda Lovelace C of E High School\nEaling Fields High School\nAll schools in the Ealing / Acton area of London",
+   "end": "2030-05-31",
+   "first_seen": "2026-12-02",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c977",
+   "lots": [
+    {
+     "end": "2030-05-31",
+     "max_end": "2032-05-31",
+     "sme": true,
+     "start": "2027-06-01",
+     "title": "",
+     "value": 900000.0
+    }
+   ],
+   "max_end": "2032-05-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://suppliers.multiquote.com",
+   "postcodes": [],
+   "published": "2026-12-02",
+   "raw_title": "Building Cleaning contract for Twyford church of England Academies Trust",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-06-01",
+   "status": "open",
+   "title": "Building Cleaning contract for Twyford church of England Academies Trust",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-02T16:06:05Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114304-2026",
+   "value": 900000.0
   }
  }
 }
