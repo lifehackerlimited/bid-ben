@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-03",
+ "fetched_to": "2026-12-04",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -2855,6 +2855,7 @@
    "deadline_kind": "bid",
    "desc": "The Authority is seeking to appoint a suitably qualified and experienced Contractor to provide a full cleaning service, including the opening and locking (where applicable) of the public conveniences detailed within the Specification, and litter picking services at locations specified within the Specification.",
    "end": "2030-03-31",
+   "ended_on": "2026-12-03",
    "first_seen": "2026-09-30",
    "framework": false,
    "id": "fts:ocds-h6vhtk-06843a",
@@ -2903,7 +2904,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-04-01",
-   "status": "open",
+   "status": "cancelled",
    "title": "Toilet Cleansing in Parks & Public Spaces",
    "trades": [
     "cleaning"
@@ -7118,6 +7119,7 @@
    "deadline_kind": "bid",
    "desc": "Pembrokeshire County Council on behalf of the South West Wales Corporate Joint Committee is developing the South West Wales DATGLOI Powering Cleaner Rivers project to explore how catchment-scale anaerobic digestion can support Wales’s climate change and nature recovery targets by bringing together agricultural nutrient management, renewable energy generation, river restoration and circular economy innovation within a single integrated model.\nThe project will focus on the potential development of anaerobic digestion infrastructure at a pilot site at Cwm Gwyrdd Nantycaws; the emerging circular economy park in Carmarthenshire. The study will assess how agricultural slurry, and other organic waste streams could be collected, processed and converted into renewable energy, while also supporting improved nutrient management in sensitive river catchments.\nIt will investigate how anaerobic digestion could improve slurry management, generate low-carbon energy, recover nutrients for reuse and export out of the catchment, reduce reliance on imported fertilisers, and support wider catchment recovery objectives. The project will also explore opportunities to process digestate into higher-value products, including potential biochar applications, creating further opportunities for carbon sequestration and circular economy development.\nThe purpose of this commission is to determine the technical, environmental, regulatory, commercial and financial viability of delivering catchment-scale anaerobic digestion and nutrient recovery infrastructure within the South West Wales region to solve multiple complex challenges.\nThe purpose of this commission is to:\n1. Determine the technical, environmental, regulatory and commercial viability of a catchment-scale anaerobic digestion facility using Nantycaws/Cwm Gwyrdd as a pilot test site.\n2. Assess the contribution that strategically planned nutrient recovery infrastructure could make towards nutrient neutrality, river restoration, climate mitigation and circular economy objectives.\n3. Develop an investment-ready Outline Business Case that identifies preferred delivery, ownership and financing models.\n4. Where additional funding is available, develop a replicable framework that can be applied across priority Welsh catchments.\n5. Provide SWWCJC and partner authorities with a robust evidence base to support future investment decisions.",
    "end": "2027-03-31",
+   "ended_on": "2026-12-03",
    "first_seen": "2026-10-16",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078770",
@@ -7142,7 +7144,7 @@
    "sme": true,
    "src": "fts",
    "start": "2026-12-14",
-   "status": "open",
+   "status": "awarded",
    "title": "Specialist Consultancy Services for the South West Wales Datgloi Powering Cleaner Rivers Project",
    "trades": [
     "cleaning"
@@ -10179,7 +10181,7 @@
    "cpv": [
     "77314000"
    ],
-   "deadline": "2026-12-16T12:00:00+00:00",
+   "deadline": "2027-01-08T12:00:00+00:00",
    "deadline_kind": "bid",
    "desc": "This tender opportunity has been issued by Aspire Academy Trust (the Trust) and Tenderers are invited to tender for the provision of grounds maintenance services (the Service). Full details of all contract requirements are given in document - Document 2. Specification of Requirement. The Trust requires the Contractor to deliver the Service in full compliance with horticultural best practice, the Service Specification, and all associated tender documentation and ensure that service delivery is consistent across all sites. The Contractor shall be responsible for the provision of appropriately qualified and experienced horticultural personnel to undertake the Service.",
    "end": "2030-02-14",
@@ -10209,7 +10211,7 @@
    "method_text": "Open procedure",
    "portal": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=109465&TID100114508&B=",
    "postcodes": [],
-   "published": "2026-11-02",
+   "published": "2026-12-03",
    "raw_title": "Aspire Academy Trust - Provision of Grounds Maintenance Services",
    "regions": [],
    "sme": true,
@@ -10221,8 +10223,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-11-02T18:45:38Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/103942-2026",
+   "updated": "2026-12-03T09:03:44Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114419-2026",
    "value": 1250000.0
   },
   "fts:ocds-h6vhtk-07962c": {
@@ -14497,6 +14499,187 @@
    "updated": "2026-12-02T16:06:05Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/114304-2026",
    "value": 900000.0
+  },
+  "fts:ocds-h6vhtk-07c9fa": {
+   "areas": [
+    "wiltshire"
+   ],
+   "buyer": "Reach South Academy Trust",
+   "buyer_code": "UKK15",
+   "buyer_postcode": "SN11 0DS",
+   "buyer_town": "Wiltshire",
+   "calloff": false,
+   "codes": [
+    "UKK1"
+   ],
+   "contact": {
+    "email": "lucygittins@litmuspartnership.co.uk",
+    "name": "Lucy Gittins",
+    "telephone": "01276 673896"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-04-30T12:00:00+01:00",
+   "deadline_kind": "bid",
+   "desc": "The successful Supplier will be required to provide a comprehensive cleaning service, including daily term time and non-term time periodic cleaning, for 17 Schools within Reach South Academy Trust:\n1.Drake Primary Academy, 1 Johnston Terrace Ope, Keyham, Plymouth, PL2 2EN\n2.Goosewell Primary Academy, Goosewell Road, Plymstock, Plymouth, PL9 9HD\n3.High Street Primary Academy, High Street, Stonehouse, Plymouth, PL1 3SJ\n4.Hill View Primary Academy, Hill View Road, Ensbury Park, Bournemouth, BH10 5BD\n5.Malmesbury Park Primary Academy, Lowther Road, Bournemouth, Dorset, BH8 8LU\n6.Marlborough Primary School, Morice Square, Devonport, Plymouth, Devon, PL1 4NJ\n7.Millbay Academy, The Red House, 22 Milbay Road, Millbay, Plymouth, PL1 3EG\n8.Morice Town Primary Academy, Charlotte Street, Devonport, Plymouth, PL2 1RJ\n9.The Peak Academy, Drake Lane Cam, Dursley, GL11 5HD\n10.Pilgrim Primary Academy, Oxford Street, Plymouth, Devon, PL1 5BQ\n11.Salisbury Academy for Inspirational Learning (SAIL), Wilton Road, Salisbury, SP2 7EU\n12.Stoke Damerel Primary Academy, Collingwood Road, Stoke, Plymouth, Devon, PL1 5PA\n13.Stuart Road Primary Academy, Palmerston Street, Stoke, Plymouth, Devon, PL1 5LL\n14.The Springfields Academy, Curzon Street, Calne, Wiltshire, SN11 ODS\n15.Thomas Hall School, Cowley Bridge Road, Exeter, EX4 5AD\n16.UTC Plymouth, Park Avenue, Devonport, Plymouth, PL1 4RL\n17.Gloucestershire Academy For Inspirational Learning (GAIL), The Wheatridge East, Upton St Leonards, Gloucester, GL4 5DP\nTrust’s website: https://www.reachsouth.org/\nThe Trust is seeking a suitably experienced contractor who has current experience of working within the education sector to demonstrate the knowledge and understanding of contracts of a similar scope, including Schools with varying Special Educational Needs (SEN) provisions. Ideally the successful Supplier will have a strong operational base with the Southern region, or be looking to actively expand into this region, thus allowing for both adequate contract support and operational flexibility that is to be delivered to support the contract as and when needed moving forwards into this contract term.\nPlease see PSQ Document for more information.",
+   "end": "2030-07-31",
+   "first_seen": "2026-12-03",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07c9fa",
+   "lots": [
+    {
+     "end": "2030-07-31",
+     "max_end": "2032-07-31",
+     "sme": true,
+     "start": "2027-08-01",
+     "title": "",
+     "value": 6835826.0
+    }
+   ],
+   "max_end": "2032-07-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://litmustms.co.uk/respond/A7ZGCD7795",
+   "postcodes": [],
+   "published": "2026-12-03",
+   "raw_title": "Reach South Academy Trust ~ Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-08-01",
+   "status": "open",
+   "title": "Reach South Academy Trust ~ Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-03T13:48:09Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114666-2026",
+   "value": 6835826.0
+  },
+  "fts:ocds-h6vhtk-07ca40": {
+   "areas": [
+    "south-wales"
+   ],
+   "buyer": "Corpus Christi Catholic High School",
+   "buyer_code": "UKL22",
+   "buyer_postcode": "CF23 6XL",
+   "buyer_town": "Lisvane",
+   "calloff": false,
+   "codes": [
+    "UKL22"
+   ],
+   "contact": {
+    "email": "tenders@litmuspartnership.co.uk",
+    "name": "Simon Quill",
+    "telephone": "01276 673896"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-08T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "The successful supplier will be required to provide cleaning services for Corpus Christi Catholic High School located in Wales.\nThe value of the contract is approximately £190,000 per annum.\nCorpus Christi Catholic High School is an 11-16 Catholic comprehensive school situated in the north of Cardiff. Corpus is a very successful, over-subscribed school with 1,140 pupils on roll and approximately 120 staff on site. The school was opened in 1995 and benefits from an ongoing programme of refurbishment. They are part of a thriving and supportive community of parents, parishes, and partner primary schools within the Archdiocese of Cardiff.\nThe duration of the contract being offered is three years commencing on 1st April 2027 and concluding on 31st March 2030 and will be on a guaranteed performance basis offering a fixed annual return and or subsidy to the school. There will be the option to extend the contract for a further term excluding the right to further extend for a further term of two years.\nThis contract will be fixed price in nature with the successful Supplier also guaranteeing the number of input hours to the contract as well as the quality of cleaning provision.\nWhilst the monthly charge will represent one-twelfth of the contract cost, a reconciliation will take place monthly to reconcile the actual hours worked within the school contract. If the hours worked are less than those budgeted for a credit will be required by the schools. This credit will be calculated by dividing the annual contract cost (fixed cost) by the number of annual input hours to arrive at a contractual cost per hour, this will then be multiplied by the number of hours due to arrive at the fiscal credit.\nThe existing staffing structure comprises one dedicated Day Cleaner, with all other cleaners working between 15:00 and 18:00. The current service operates for 39 weeks of routine cleaning per annum, supplemented by a further three weeks of periodic deep cleaning.\nThe School is seeking a suitably experienced Supplier with a proven track record of delivering cleaning services within the secondary school sector. Suppliers will be expected to demonstrate their ability to provide effective local operational and management support, ensuring responsiveness, operational resilience and service flexibility throughout the contract term.\nA robust management structure must be provided to ensur",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-03",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07ca40",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 950000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://litmustms.co.uk/respond/4TX34C7E8U",
+   "postcodes": [],
+   "published": "2026-12-03",
+   "raw_title": "Corpus Christi Catholic High School ~ Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Corpus Christi Catholic High School ~ Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-03T14:03:24Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114682-2026",
+   "value": 950000.0
+  },
+  "fts:ocds-h6vhtk-07ca41": {
+   "areas": [
+    "buckinghamshire"
+   ],
+   "buyer": "Wavendon Parish Council",
+   "buyer_code": "UKJ12",
+   "buyer_postcode": "MK17 8LH",
+   "buyer_town": "Milton Keynes",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "clerk@wavendonparishcouncil.gov.uk",
+    "name": "Lesley Sung"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-19T17:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "PLEASE SEE TENDER DOCUMENT FOR ALL TERMS AND CONDITONS AND FOR FORMS THAT MUST BE COMPLETED TO TENDER.\nTenders are invited for the provision of grounds maintenance services in accordance with the site schedules and service specification. Suppliers should provide a clear, itemised tender and explain how they will deliver the required works and the commercial terms.\nThe Grounds maintenance services will cover:\n• Wavendon Heights (excluding football pitches)\n• Wavendon Recreation Ground (excluding football pitches) and green areas to the front and side of Wavendon Parish Office and Little Oaks Nursery building\n• St Mary's Green (Walton Road)\n• Small piece of land (traffic island) at the top of Stockwell Lane\n• Allotment Site - Glebe Farm (32 plots and 14 raised beds)\n• Allotment Site - Eagle Farm South 1 - (9 plots)\n• Two further sites in Eagle Farm South (up to 23 plots) that will come on line around October 2027 (no need to tender for this currently but there is an expectation that the cost tendered at the time of opening will be similar to the cost for the maintenance for the 2 existing sites)\nThe contract will cover:\n• Grass Cutting - To maintain all grass areas in a neat, tidy and well-kept condition throughout the growing season, ensuring grass is kept to an appropriate height and presents a consistent appearance.\n• Trees - Inspect trees for signs of damage to the trunk, crown or branches. Carry out minor pruning and removal of damaged or dead branches where necessary to maintain health, safety and appearance of the trees. Note: This does not include crown reductions, major tree surgery or the removal of trees, which would be subject to separate instructions.\n• Strimming and Edging - Keep grass edges, borders and areas around obstacles neat and tide through regular strimming and edging. Maintain planted areas and carry out pruning as necessary, ensuring this is undertaken at the appropriate time of the year and within suitable pruning periods.\n• Hedge and Shrub Maintenance - Maintain all hedges and shrubs in a neat, tidy and well-kept condition through regular pruning and trimming. All work must be carried out at appropriate times of the year, taking account of the nesting season and wildlife protection requirements. Hedge reduction much not be undertaken during the bird nesting season. All works must comply with relevant wildlife legislation.\n• Weed Cont",
+   "end": "2030-02-28",
+   "first_seen": "2026-12-03",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07ca41",
+   "lots": [
+    {
+     "end": "2030-02-28",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-03-01",
+     "title": "",
+     "value": 35000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-03",
+   "raw_title": "Wavendon Parish Grounds Maintenance Contract",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-03-01",
+   "status": "open",
+   "title": "Wavendon Parish Grounds Maintenance Contract",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-03T14:06:52Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114686-2026",
+   "value": 35000.0
   }
  }
 }
