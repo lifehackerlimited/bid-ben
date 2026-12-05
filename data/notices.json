@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-04",
+ "fetched_to": "2026-12-05",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -3845,6 +3845,62 @@
    "updated": "2026-11-10T10:04:01Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/106517-2026",
    "value": 2500000.0
+  },
+  "fts:ocds-h6vhtk-06f07f": {
+   "areas": [
+    "merseyside"
+   ],
+   "buyer": "Liverpool City Region",
+   "buyer_code": "UKD72",
+   "buyer_postcode": "L3 1BP",
+   "buyer_town": "Liverpool",
+   "calloff": false,
+   "codes": [
+    "UKD7"
+   ],
+   "contact": {
+    "email": "Procurement@liverpoolcityregion-ca.gov.uk"
+   },
+   "cpv": [
+    "90900000"
+   ],
+   "deadline": "2027-01-15T11:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "A Contract to provide cleaning and hygiene services to six staffed and nine unstaffed facilities over three years with possible two one year extensions",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-04",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-06f07f",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 2930400.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://procontract.due-north.com",
+   "postcodes": [],
+   "published": "2026-12-04",
+   "raw_title": "Transport Hubs Cleaning - Bus Stations and Ferry Terminals",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Transport Hubs Cleaning - Bus Stations and Ferry Terminals",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-04T15:21:16Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115267-2026",
+   "value": 2930400.0
   },
   "fts:ocds-h6vhtk-06f1f4": {
    "areas": [
@@ -12123,9 +12179,9 @@
     "77211500",
     "77341000"
    ],
-   "deadline": "2026-12-11T12:00:00+00:00",
+   "deadline": "2026-12-18T12:00:00+00:00",
    "deadline_kind": "bid",
-   "desc": "Orbit wishes to tender for a closed framework to provide tree works across our housing stock. The framework will be for a term of 4 years. A significant part of Orbit’s responsibility includes the proactive management and maintenance of estate grounds, woodlands, tree belts, ponds and green spaces located on land within Orbit’s ownership, management or control. Trees located in customers’ gardens may also require attention from time to time, subject to the conditions set out in Orbit’s Tree Policy. Orbit’s Tree Policy may be updated during the course of the Contract. The primary Service under this Contract is the provision of arboricultural services, including but not limited to: Reactive Tree Works, normally to be undertaken within three months. Planned Tree Works normally with a timescale of more than twelve months. Planting of new and replacement trees. Provision of a twenty-four-hour emergency call-out service. Other related arboricultural maintenance services as required under the Contract. Orbit’s housing stock is spread across the Midlands, East of England and South East. For the purposes of delivering arboricultural services, these areas are broadly grouped into the Midlands, East and South regions. For the purposes of this tender, the regions are divided into three Lots. The desired outcome of this procurement exercise is a four-year Closed Framework under PA23 for the provision of arboricultural services to multiple Lots across Orbit regions of operation. Full details of this opportunity is provided in the ITT and all associated documents.",
+   "desc": "Orbit wishes to tender for a closed framework to provide tree works across our housing stock. The framework will be for a term of 4 years. A significant part of Orbit’s responsibility includes the proactive management and maintenance of estate grounds, woodlands, tree belts, ponds and green spaces located on land within Orbit’s ownership, management or control. Trees located in customers’ gardens may also require attention from time to time, subject to the conditions set out in Orbit’s Tree Policy. Orbit’s Tree Policy may be updated during the course of the Contract. The primary Service under this Contract is the provision of arboricultural services, including but not limited to: Reactive Tree Works, normally to be undertaken within three months. Planned Tree Works normally with a timescale of more than twelve months. Planting of new and replacement trees. Provision of a twenty-four-hour emergency call-out service. Other related arboricultural maintenance services as required under the Contract. Orbit’s housing stock is spread across the Midlands, East of England and South East. For the purposes of delivering arboricultural services, these areas are broadly grouped into the Midlands, East and South regions. For the purposes of this tender, the regions are divided into three Lots. The desired outcome of this procurement exercise is a four-year Closed Framework under PA23 for the provision of arboricultural services to multiple Lots across Orbit regions of operation. Full details of this opportunity is provided in the ITT and all associated documents.\nhttps://procontract.due-north.com/Advert?advertId=13aa898e-c8c3-f111-813c-005056b64545",
    "end": "2031-06-24",
    "first_seen": "2026-11-16",
    "framework": true,
@@ -12159,9 +12215,9 @@
    "max_end": "",
    "method": "open",
    "method_text": "Open procedure",
-   "portal": "https://www.procontract.due-north.com",
+   "portal": "https://procontract.due-north.com/Advert?advertId=13aa898e-c8c3-f111-813c-005056b64545",
    "postcodes": [],
-   "published": "2026-11-16",
+   "published": "2026-12-04",
    "raw_title": "Arboricultural - Tree Works",
    "regions": [],
    "sme": true,
@@ -12173,8 +12229,8 @@
     "tree-work"
    ],
    "uk_wide": true,
-   "updated": "2026-11-16T13:45:46Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/108485-2026",
+   "updated": "2026-12-04T10:41:49Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115002-2026",
    "value": 6772666.67
   },
   "fts:ocds-h6vhtk-07bce0": {
@@ -13521,7 +13577,7 @@
    "method_text": "Open procedure",
    "portal": "",
    "postcodes": [],
-   "published": "2026-11-28",
+   "published": "2026-12-04",
    "raw_title": "Public Conveniences Cleaning and Securing Services Contract",
    "regions": [],
    "sme": true,
@@ -13533,8 +13589,8 @@
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-11-28T18:15:01Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/112827-2026",
+   "updated": "2026-12-04T15:47:42Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115303-2026",
    "value": 475000.0
   },
   "fts:ocds-h6vhtk-07c2b5": {
@@ -14680,6 +14736,243 @@
    "updated": "2026-12-03T14:06:52Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/114686-2026",
    "value": 35000.0
+  },
+  "fts:ocds-h6vhtk-07cb09": {
+   "areas": [
+    "wiltshire"
+   ],
+   "buyer": "Amesbury Town Council",
+   "buyer_code": "UKK",
+   "buyer_postcode": "SP47XT",
+   "buyer_town": "Amesbury",
+   "calloff": false,
+   "codes": [
+    "UKK"
+   ],
+   "contact": {
+    "email": "townclerk@amesburytowncouncil.gov.uk",
+    "name": "krista@amesburytowncouncil.gov.uk",
+    "telephone": "+44 1980622999"
+   },
+   "cpv": [
+    "90600000"
+   ],
+   "deadline": "2026-12-28T16:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Amesbury Town Council is responsible for the public conveniences in Central Car Park, Amesbury and the Bowman Centre, Shears Drive Amesbury, and a compostable toilet near to its allotments on Stockport Avenue, Amesbury. We are seeking tenders from competent contractors to ensure that the conveniences at all sites are clean, safe and fully operational throughout the agreed opening times.",
+   "end": "",
+   "first_seen": "2026-12-04",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cb09",
+   "lots": [
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "",
+     "value": null
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "http://www.amesburytowncouncil.gov.uk",
+   "postcodes": [],
+   "published": "2026-12-04",
+   "raw_title": "Cleaning Contract",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "",
+   "status": "open",
+   "title": "Cleaning Contract",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-04T11:46:23Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115061-2026",
+   "value": 38000.0
+  },
+  "fts:ocds-h6vhtk-07cb3e": {
+   "areas": [
+    "cornwall"
+   ],
+   "buyer": "St Endellion Parish Council",
+   "buyer_code": "UKK30",
+   "buyer_postcode": "PL29 3SG",
+   "buyer_town": "Port Isaac",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "clerk@stendellionparish.gov.uk"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-02-28T20:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Description:\nSt Endellion Parish Council invites quotations for a grounds maintenance contract covering grass cutting and associated works at various council-owned sites, including (but not limited to) a cemetery, recreation ground, car park, public footpaths, 16 verges, memorial area, Main headland (footpaths only), New Road hedge, Port Gaverne Hill, Back Hill and Trewetha Lane.\nThe contract is designed to be flexible to reflect seasonal growth patterns. The number of cuts will vary depending on weather conditions and operational requirements.\nThe contractor will be responsible for grass cutting, strimming, edging, and maintaining areas to an acceptable standard.\nContract value:\n£45,000 - £55,000 (estimated total over 3 years, including VAT)\nContract length:\n3 years\nStart date:\n1st April 2027\nLocation:\nSt Endellion Parish - Cornwall\nProcurement procedure:\nOpen invitation to quote (below the formal tender threshold in the Council's Financial Regulations). This notice is published on Find A Tender in accordance with the Council's Financial Regulations.\nAward criteria:\nMost advantageous quotation, assessed on:\n• Price (total estimated annual cost)\n• Experience and equipment\n• Insurance (public liability insurance - £10m recommended) and risk assessment arrangements",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-04",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cb3e",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 55000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-04",
+   "raw_title": "Grounds Maintenance Contract (Grass Cutting)",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Grounds Maintenance Contract (Grass Cutting)",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-04T13:14:43Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115135-2026",
+   "value": 55000.0
+  },
+  "fts:ocds-h6vhtk-07cb47": {
+   "areas": [
+    "cambridgeshire"
+   ],
+   "buyer": "Cambridge Regional College",
+   "buyer_code": "UKH12",
+   "buyer_postcode": "CB4 2QT",
+   "buyer_town": "Cambridge",
+   "calloff": false,
+   "codes": [
+    "UKH1"
+   ],
+   "contact": {
+    "email": "ncassidy@camre.ac.uk"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Cambridge Regional College invites suitably qualified and experienced contractors to submit a tender for the provision of cleaning services across its two campuses located in Cambridge and Huntingdon.\nThe College is seeking to appoint a professional cleaning contractor capable of delivering high-quality, reliable, and value-for-money cleaning services that support a safe, clean, and welcoming environment for students, staff, visitors, and stakeholders.\nThe current cleaning contract is due to expire on 31 July 2027 and the College intends to award a new contract following completion of this procurement process, with the successful contractor expected to mobilise in advance of the new contract commencement date to ensure a seamless transition and continuity of service.\nTenderers are invited to submit proposals in accordance with the requirements set out within the procurement documents attached to this tender.",
+   "end": "2030-07-31",
+   "first_seen": "2026-12-04",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cb47",
+   "lots": [
+    {
+     "end": "2030-07-31",
+     "max_end": "2032-07-31",
+     "sme": true,
+     "start": "2027-08-01",
+     "title": "",
+     "value": 3157879.0
+    }
+   ],
+   "max_end": "2032-07-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://supplier.in-tend.co.uk/educationportal/home",
+   "postcodes": [],
+   "published": "2026-12-04",
+   "raw_title": "Provision of Cleaning Services - Cambridge Regional College",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-08-01",
+   "status": "open",
+   "title": "Cleaning Services - Cambridge Regional College",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-04T13:30:38Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115148-2026",
+   "value": 3157879.0
+  },
+  "fts:ocds-h6vhtk-07cbb7": {
+   "areas": [
+    "northamptonshire"
+   ],
+   "buyer": "North Northamptonshire Council",
+   "buyer_code": "UKF25",
+   "buyer_postcode": "NN17 1QG",
+   "buyer_town": "Corby",
+   "calloff": false,
+   "codes": [
+    "UKF2"
+   ],
+   "contact": {
+    "email": "procurement@northnorthants.gov.uk"
+   },
+   "cpv": [
+    "45111213",
+    "90510000",
+    "90911100",
+    "90911200"
+   ],
+   "deadline": "2027-01-15T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "North Northamptonshire Council (here after referred to as 'the Council') require a single contractor to complete large clearances, environmental cleans & clearances and removal of \"sharps\" in void properties.\nThe Council carries out the work required in void properties using in-house resources except for specialist areas or where the training, skill or equipment are not available. The Council requires a specialist contractor to carry out environmental cleans & large clearances, large garden cut back including shrubs and trees which are skills not available in-house.\nThe extent of these activities will be determined upon inspection by the Council, on a case-by-case basis, once a property becomes a 'void'. The Intention is then to call upon a preferred contractor to carry out our requirements within a limited timescale to ensure the Council minimises the 'void' status.\nThe Council is utilising an electronic tendering tool to manage this procurement process. All documents and communications issued by the Council Procurement Team will be sent via the Council's e-Procurement portal, ProContract, which is provided by PROACTIS.\nThe Council require any potential organisation to submit their interest via the Council's e-procurement portal, ProContract,\nlocated at\nhttps://procontract.due-north.com/Login\nAll interested organisations must have a free ProContract account to be able to access this procurement.",
+   "end": "2028-03-31",
+   "first_seen": "2026-12-04",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cbb7",
+   "lots": [
+    {
+     "end": "2028-03-31",
+     "max_end": "2030-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 450000.0
+    }
+   ],
+   "max_end": "2030-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://procontract.due-north.com/Login",
+   "postcodes": [],
+   "published": "2026-12-04",
+   "raw_title": "North Northamptonshire Council Cleaning & Clearance Contract to Void Council Dwellings",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "North Northamptonshire Council Cleaning & Clearance Contract to Void Council Dwellings",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-04T21:35:12Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115363-2026",
+   "value": 450000.0
   }
  }
 }
