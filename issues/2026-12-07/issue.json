@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-07",
+ "title": "27 new public tenders this week",
+ "count": 27,
+ "best": 6,
+ "parish": 6,
+ "built": "2026-12-07",
+ "entries": [
+  {
+   "title": "DSP1 1460 Tree Works",
+   "buyer": "London Borough of Haringey",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/37fef88b-a605-4741-a575-e2aea77c5253",
+   "areas": [
+    "london"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "tree-work"
+   ],
+   "section": "list-only",
+   "fit": "low",
+   "value": "£90,000",
+   "deadline": "Mon 7 Dec, 15:41"
+  },
+  {
+   "title": "Proc-25-336-2-4 | A483 Additional Tree Works 2026/2027",
+   "buyer": "Wrexham County Borough Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113669-2026",
+   "areas": [
+    "north-wales"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "tree-work"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£20,000 over 3 months",
+   "deadline": "Thu 10 Dec, 12:00"
+  },
+  {
+   "title": "STAR Housing – Cleaning Services",
+   "buyer": "Shropshire Towns and Rural Housing Limited",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113664-2026",
+   "areas": [
+    "shropshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£1.5m over 3 years (about £501k a year)",
+   "deadline": "Wed 16 Dec, 12:00"
+  },
+  {
+   "title": "Arboricultural - Tree Works",
+   "buyer": "Orbit Group Limited",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115002-2026",
+   "areas": [],
+   "regions": [],
+   "uk_wide": true,
+   "trades": [
+    "tree-work"
+   ],
+   "section": "framework",
+   "fit": "medium",
+   "value": "3 lots, from £1.23m to £3.58m over 4 years (smallest lot about £307k a year)",
+   "deadline": "Fri 18 Dec, 12:00"
+  },
+  {
+   "title": "Building Cleaning contract for Twyford church of England Academies Trust",
+   "buyer": "Twyford C of E Academies Trust",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114304-2026",
+   "areas": [
+    "london"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£900,000 over 3 years (about £300k a year)",
+   "deadline": "Mon 28 Dec, 12:00"
+  },
+  {
+   "title": "Cleaning Contract",
+   "buyer": "Amesbury Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115061-2026",
+   "areas": [
+    "wiltshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£38,000",
+   "deadline": "Mon 28 Dec, 16:00"
+  },
+  {
+   "title": "End of Tenancy Cleaning Service & Oversized Household Items Waste Disposal (Clean & Clearance)",
+   "buyer": "Clearsprings Group (Ready Homes)",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/137f9a53-bd10-4b46-bead-5d4dc6a7948b",
+   "areas": [
+    "essex"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "not stated",
+   "deadline": "Thu 31 Dec"
+  },
+  {
+   "title": "Digester Cleansing & Refurbishment",
+   "buyer": "Severn Trent Water Limited",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113839-2026",
+   "areas": [],
+   "regions": [],
+   "uk_wide": true,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "framework",
+   "fit": "medium",
+   "value": "2 lots, from £6m to £6.66m over 3 years (smallest lot about £2m a year)",
+   "deadline": "Mon 4 Jan, 16:00"
+  },
+  {
+   "title": "Aspire Academy Trust - Provision of Grounds Maintenance Services",
+   "buyer": "Aspire Academy Trust",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114419-2026",
+   "areas": [
+    "cornwall"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "2 lots of £625,000 each over 3 years (smallest lot about £208k a year)",
+   "deadline": "Fri 8 Jan, 12:00"
+  },
+  {
+   "title": "Corpus Christi Catholic High School ~ Cleaning Tender",
+   "buyer": "Corpus Christi Catholic High School",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114682-2026",
+   "areas": [
+    "south-wales"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£950,000 over 3 years (about £317k a year)",
+   "deadline": "Fri 8 Jan, 12:00"
+  },
+  {
+   "title": "Public Conveniences Cleaning and Securing Services Contract",
+   "buyer": "Swanage Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115303-2026",
+   "areas": [
+    "dorset"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£475,000 over 3 years (about £158k a year)",
+   "deadline": "Fri 8 Jan, 12:00"
+  },
+  {
+   "title": "South Lincolnshire Academies Trust ~ Cleaning Tender",
+   "buyer": "South Lincolnshire Academies Trust",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114008-2026",
+   "areas": [
+    "lincolnshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£3.86m over 3 years (about £1.29m a year)",
+   "deadline": "Fri 8 Jan, 12:00"
+  },
+  {
+   "title": "Raddlebarn Primary Cleaning Tender",
+   "buyer": "Raddlebarn Primary School",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113850-2026",
+   "areas": [
+    "west-midlands"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£275,000 over 3 years (about £92k a year)",
+   "deadline": "Fri 8 Jan, 13:00"
+  },
+  {
+   "title": "Twyford Church of England Academies Trust - Building Cleaning Tender",
+   "buyer": "Twyford C of E Academies Trust",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/711c89b4-cdfe-4d69-8f30-1eab2de11ab5",
+   "areas": [
+    "london"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£900,000 over 3 years (about £300k a year)",
+   "deadline": "Mon 11 Jan, 12:00"
+  },
+  {
+   "title": "The Futures Trust - Grounds Maintenance",
+   "buyer": "The Futures Trust",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ca7bb534-1b4a-4e2a-b6fe-f6ba4e60126c",
+   "areas": [
+    "west-midlands"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£500,000 over 3 years (about £167k a year)",
+   "deadline": "Fri 15 Jan, 10:00"
+  },
+  {
+   "title": "Transport Hubs Cleaning - Bus Stations and Ferry Terminals",
+   "buyer": "Liverpool City Region",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115267-2026",
+   "areas": [
+    "merseyside"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£2.93m over 3 years (about £977k a year)",
+   "deadline": "Fri 15 Jan, 11:00"
+  },
+  {
+   "title": "Arboriculture Services",
+   "buyer": "Together Housing Association Limited",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113832-2026",
+   "areas": [
+    "west-yorkshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "tree-work"
+   ],
+   "section": "framework",
+   "fit": "medium",
+   "value": "£1.5m over 2 years (about £751k a year)",
+   "deadline": "Fri 15 Jan, 12:00"
+  },
+  {
+   "title": "Arboriculture, Tree Planting and Establishment Services",
+   "buyer": "Sefton Metropolitan Borough Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113637-2026",
+   "areas": [
+    "merseyside"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance",
+    "tree-work"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£4m over 5 years (about £800k a year)",
+   "deadline": "Fri 15 Jan, 12:00"
+  },
+  {
+   "title": "Grounds Maintenance Services for Lionheart Educational Trust",
+   "buyer": "Lionheart Educational Trust",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113928-2026",
+   "areas": [],
+   "regions": [],
+   "uk_wide": true,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "4 lots, from £239,990 to £280,000 over 3 years (smallest lot about £80k a year)",
+   "deadline": "Fri 15 Jan, 12:00"
+  },
+  {
+   "title": "North Northamptonshire Council Cleaning & Clearance Contract to Void Council Dwellings",
+   "buyer": "North Northamptonshire Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115363-2026",
+   "areas": [
+    "northamptonshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "£450,000 over 1 year",
+   "deadline": "Fri 15 Jan, 12:00"
+  },
+  {
+   "title": "Wavendon Parish Grounds Maintenance Contract",
+   "buyer": "Wavendon Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114686-2026",
+   "areas": [
+    "buckinghamshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£35,000 over 3 years (about £12k a year)",
+   "deadline": "Tue 19 Jan, 17:00"
+  },
+  {
+   "title": "Cleaning Services - Cambridge Regional College",
+   "buyer": "Cambridge Regional College",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115148-2026",
+   "areas": [
+    "cambridgeshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£3.16m over 3 years (about £1.05m a year)",
+   "deadline": "Fri 22 Jan, 12:00"
+  },
+  {
+   "title": "Grounds Maintenance Services 2027-31",
+   "buyer": "Castle Bromwich Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114098-2026",
+   "areas": [
+    "west-midlands"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£112,000 over 4 years (about £28k a year)",
+   "deadline": "Fri 29 Jan, 12:00"
+  },
+  {
+   "title": "Cleaning and Sealing of Concrete Waves Skatepark",
+   "buyer": "Newquay Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113093-2026",
+   "areas": [
+    "cornwall"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£7,000",
+   "deadline": "Fri 26 Feb, 12:00"
+  },
+  {
+   "title": "Grounds Maintenance Contract (Grass Cutting)",
+   "buyer": "St Endellion Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115135-2026",
+   "areas": [
+    "cornwall"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "section": "best",
+   "fit": "high",
+   "value": "£55,000 over 3 years (about £18k a year)",
+   "deadline": "Sun 28 Feb, 20:00"
+  },
+  {
+   "title": "Reach South Academy Trust ~ Cleaning Tender",
+   "buyer": "Reach South Academy Trust",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114666-2026",
+   "areas": [
+    "wiltshire"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "cleaning"
+   ],
+   "section": "large",
+   "fit": "low",
+   "value": "£6.84m over 3 years (about £2.28m a year)",
+   "deadline": "Fri 30 Apr, 12:00"
+  },
+  {
+   "title": "Window Cleaning Services",
+   "buyer": "Fife Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112895-2026",
+   "areas": [
+    "tayside-fife-and-central"
+   ],
+   "regions": [],
+   "uk_wide": false,
+   "trades": [
+    "window-cleaning"
+   ],
+   "section": "more",
+   "fit": "medium",
+   "value": "not stated",
+   "deadline": ""
+  }
+ ],
+ "areas": {
+  "northumberland": "Northumberland",
+  "tyne-and-wear": "Tyne and Wear",
+  "county-durham": "County Durham",
+  "teesside": "Teesside",
+  "cumbria": "Cumbria",
+  "lancashire": "Lancashire",
+  "greater-manchester": "Greater Manchester",
+  "merseyside": "Merseyside",
+  "cheshire": "Cheshire",
+  "north-yorkshire": "North Yorkshire",
+  "west-yorkshire": "West Yorkshire",
+  "south-yorkshire": "South Yorkshire",
+  "east-yorkshire": "East Yorkshire",
+  "derbyshire": "Derbyshire",
+  "nottinghamshire": "Nottinghamshire",
+  "leicestershire": "Leicestershire and Rutland",
+  "northamptonshire": "Northamptonshire",
+  "lincolnshire": "Lincolnshire",
+  "herefordshire": "Herefordshire",
+  "worcestershire": "Worcestershire",
+  "warwickshire": "Warwickshire",
+  "shropshire": "Shropshire",
+  "staffordshire": "Staffordshire",
+  "west-midlands": "West Midlands",
+  "cambridgeshire": "Cambridgeshire",
+  "norfolk": "Norfolk",
+  "suffolk": "Suffolk",
+  "essex": "Essex",
+  "hertfordshire": "Hertfordshire",
+  "bedfordshire": "Bedfordshire",
+  "london": "London",
+  "kent": "Kent",
+  "east-sussex": "East Sussex",
+  "west-sussex": "West Sussex",
+  "surrey": "Surrey",
+  "hampshire": "Hampshire",
+  "isle-of-wight": "Isle of Wight",
+  "berkshire": "Berkshire",
+  "buckinghamshire": "Buckinghamshire",
+  "oxfordshire": "Oxfordshire",
+  "bristol-and-bath": "Bristol and Bath",
+  "gloucestershire": "Gloucestershire",
+  "wiltshire": "Wiltshire",
+  "somerset": "Somerset",
+  "dorset": "Dorset",
+  "devon": "Devon",
+  "cornwall": "Cornwall",
+  "north-wales": "North Wales",
+  "mid-and-west-wales": "Mid and West Wales",
+  "south-wales": "South Wales",
+  "glasgow-and-lanarkshire": "Glasgow and Lanarkshire",
+  "edinburgh-and-lothians": "Edinburgh and the Lothians",
+  "tayside-fife-and-central": "Tayside, Fife and Central Scotland",
+  "ayrshire": "Ayrshire",
+  "south-of-scotland": "Borders, Dumfries and Galloway",
+  "aberdeen-and-aberdeenshire": "Aberdeen and Aberdeenshire",
+  "highlands-and-islands": "Highlands and Islands",
+  "northern-ireland": "Northern Ireland"
+ }
+}
