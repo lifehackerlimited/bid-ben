@@ -3,7 +3,9 @@
     python -m builder all            what the daily job runs: fetch the last few days, then rebuild every page
     python -m builder fetch          only fetch new notices into data/notices.json   (--days 4, or --from/--to dates)
     python -m builder build          only rebuild the pages from data/notices.json   (no internet needed)
-    python -m builder issue          only (re)build this week's issue                (--date 2026-11-16 for another)
+    python -m builder issue          only (re)build this week's issue                (--date 2026-11-16 for another,
+                                     --niche NAME for one niche, --check to only say whether it exists)
+    python -m builder alerts         write alerts/latest.json and show what's in it  (strong fits published lately)
     python -m builder status         how many tenders are in the store, by trade
 
 Run it from the repository's top folder. Python standard library only.
@@ -54,18 +56,45 @@ def cmd_build(args: list[str]) -> None:
 
 def cmd_issue(args: list[str]) -> None:
     from . import issue
+    from .niches import NICHES
     today = _today(args)
     monday = dt.date.fromisoformat(_arg(args, "--date")) if _arg(args, "--date") else issue.this_monday(today)
-    info = issue.build(store.load(), monday, today, force="--force" in args)
-    print(f"Issue for {monday}: {info['count']} tenders. {info['note']}")
+    only = _arg(args, "--niche")
+    if only and only not in NICHES:
+        sys.exit(f"There's no niche called {only}. The niches are: {', '.join(NICHES)}")
+    if "--check" in args:       # for the daily job: is this week's issue there for every niche? Builds nothing.
+        missing = [slug for slug in ([only] if only else NICHES) if issue.due(today, slug)]
+        if missing:
+            sys.exit(f"This week's issue ({issue.this_monday(today)}) hasn't been built for: {', '.join(missing)}")
+        print(f"This week's issue ({issue.this_monday(today)}) is built.")
+        return
+    data = store.load()
+    for slug in ([only] if only else NICHES):
+        info = issue.build(data, monday, today, force="--force" in args, niche=slug)
+        name = "" if NICHES[slug]["default"] else f" ({slug})"
+        print(f"Issue for {monday}{name}: {info['count']} tenders. {info['note']}")
+    issue.write_catalogue()
+
+
+def cmd_alerts(args: list[str]) -> None:
+    from . import alerts
+    feed = alerts.pick(store.load(), _today(args))
+    alerts.build(store.load(), _today(args))
+    print(f"{len(feed)} strong fit{'s' if len(feed) != 1 else ''} published in the last {alerts.NEW_DAYS} days "
+          f"(score {alerts.ALERT_SCORE} or more). Written to alerts/latest.json.")
+    for a in feed:
+        print(f"  {a['score']:3}  {a['title'][:60]:60}  {a['buyer'][:30]:30}  {a['value'][:24]:24}  closes {a['deadline_text']}")
 
 
 def cmd_all(args: list[str]) -> None:
-    from . import issue
+    from . import alerts, issue
     cmd_fetch(args)
     today = _today(args)
     if issue.due(today):
-        cmd_issue(args)
+        cmd_issue([a for a in args if a not in ("--force", "--check")])
+    issue.write_catalogue()
+    made = alerts.build(store.load(), today)
+    print(f"Alerts: {made['count']} strong fit{'s' if made['count'] != 1 else ''} published in the last few days.")
     cmd_build(args)
 
 
@@ -84,7 +113,8 @@ def cmd_status(args: list[str]) -> None:
         print(f"  {trade:22} {state:7} {count}")
 
 
-COMMANDS = {"all": cmd_all, "fetch": cmd_fetch, "build": cmd_build, "issue": cmd_issue, "status": cmd_status}
+COMMANDS = {"all": cmd_all, "fetch": cmd_fetch, "build": cmd_build, "issue": cmd_issue, "alerts": cmd_alerts,
+            "status": cmd_status}
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
