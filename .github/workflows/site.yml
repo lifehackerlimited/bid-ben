@@ -1,8 +1,10 @@
 # Keeps bidben.betttech.co.uk up to date, so nobody has to.
 # Every morning it:
 #   1. fetches the last few days of notices from Contracts Finder and Find a Tender (both free, no password)
-#   2. on Mondays, builds the week's issue (issues/<date>/)
-#   3. rebuilds every page, and saves the changes back here, which publishes them
+#   2. on Mondays, builds the week's issue (issues/<date>/), one for each niche in niches/
+#   3. writes alerts/latest.json: the strong fits published in the last few days, for the same-day alerts
+#   4. rebuilds every page, and saves the changes back here, which publishes them
+# On Mondays the run ends by checking the week's issue really is there, and fails (so GitHub emails you) if not.
 # The outreach autopilot (a separate, private repository) emails the Monday issue to subscribers at 09:00.
 # To run it by hand: Actions tab > Site > Run workflow. To pause it: Actions tab > Site > "..." > Disable workflow.
 name: Site
@@ -57,3 +59,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "::notice::Pages will publish by itself."
+      - name: On Mondays, make sure this week's issue is there
+        run: |
+          if [ "$(date +%u)" = "1" ]; then
+            python -m builder issue --check || { echo "::error::This week's Bid Ben issue wasn't built, so subscribers can't be sent it. Run this workflow again."; exit 1; }
+          fi

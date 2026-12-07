@@ -1,0 +1,204 @@
+# A Bid Ben niche: one kind of firm, the trades it covers, and its own Monday issue.
+#
+# To add a niche, copy this file to niches/<name>.yaml and change it. The builder then gives it:
+#   - a page for each of its trades (in every county)
+#   - its own Monday issue, in issues/<name>/<date>/, listing only its trades
+#   - same-day alerts for its trades
+# Subscribers get the issue and the alerts for the niche their trade belongs to, so tag each subscriber with one of
+# the trade names below (the `trade` column in the outreach autopilot's subscribers.csv).
+#
+# Check it before you rely on it:
+#   python3 -m unittest discover -s tests          the file reads properly
+#   python3 -m builder status                      how many tenders in the store match each trade
+#   bids volume niches/<name>.yaml --days 28       (in radar-tenders) how many a week the `targeting` rules find
+#
+# Keep to the simple layout used here: `key: value`, lists with `- `, quoted text in 'single quotes'.
+
+name: Cleaning and grounds maintenance
+label: Cleaning & grounds                                  # the small heading on the issue
+noun: cleaning and grounds                                 # "every new public-sector <noun> tender"
+summary: cleaning, grounds, tree work and pest control     # the trades, as a phrase
+# The first niche keeps the addresses it has always had (/issues/<date>/, /issues/latest.json). One niche only.
+default: true
+
+subscriber: >
+  A UK cleaning, grounds maintenance or landscaping firm with 5 to 50 staff, public liability
+  insurance, no ISO certificates, and little or no experience of public tenders.
+
+# The trades, most important first. A notice counts for a trade if its title matches `title` (and not `not_title`),
+# or it carries one of the trade's `cpv` codes (matched by their leading digits) and only a few codes in all.
+# `title` and `not_title` are lists of patterns (regular expressions); any one matching is enough.
+trades:
+  cleaning:
+    name: Cleaning
+    noun: cleaning
+    blurb: 'Office, school, communal-area and specialist cleaning for councils, schools, housing associations and the NHS.'
+    cpv: ['90910', '90911', '90919', '90690', '90914', '90918', '9834113', '9834114']
+    not_cpv: ['909113']
+    title:
+      - '\bclean(ing|ers?|sing)?\b'
+      - '\bjanitorial\b'
+      - '\bcaretaking\b'
+      - '\bgraffiti removal\b'
+      - '\bdeep clean'
+    not_title:
+      - '\bstreet clean'
+      - '\bstreet sweep'
+      - '\bsewer'
+      - '\bdrain'
+      - '\btank clean'
+      - '\bduct'
+      - '\bclean(ing)? (products|materials|chemicals|supplies|equipment|consumables)'
+      - '\bclean air'
+      - '\bclean energy'
+      - '\bclean heat'
+      - '\bclean room'
+      - '\bcleanroom'
+      - '\bclean growth'
+      - '\blaundry'
+      - '\bdata clean'
+    # Words in a title that belong to another trade's page. They're taken out before this trade is
+    # matched, so "Window cleaning" on its own isn't listed under Cleaning as well.
+    leave_to_others: 'window clean\w*'
+
+  window-cleaning:
+    name: Window cleaning
+    noun: window cleaning
+    blurb: 'Window, cladding and high-level glass cleaning, often let separately from the daily clean.'
+    cpv: ['909113']
+    title:
+      - '\bwindow clean'
+
+  grounds-maintenance:
+    name: Grounds maintenance
+    noun: grounds maintenance
+    blurb: 'Grass cutting, hedges, planting, sports pitches, cemeteries, verges and winter gritting.'
+    cpv: ['7731', '7732', '7733', '77300', '71421', '9062', '9063']
+    title:
+      - '\bgrounds? maintenance\b'
+      - '\bgrounds? (and|&) '
+      - '\bgrass cutting\b'
+      - '\bgrasscutting\b'
+      - '\bmowing\b'
+      - '\bhedge'
+      - '\blandscape maintenance\b'
+      - '\blandscaping maintenance\b'
+      - '\bsoft landscap'
+      - '\bhorticultur'
+      - '\bgardening (services|contract)'
+      - '\bgarden (maintenance|clearance)'
+      - '\bplanting\b'
+      - '\bverge'
+      - '\bsports? pitch'
+      - '\bweed (control|spraying|treatment)'
+      - '\blitter pick'
+      - '\bgritting\b'
+      - '\bbowls green\b'
+      - '\bcemetery maintenance\b'
+      - '\bopen spaces? maintenance\b'
+      - '\bgreen spaces? maintenance\b'
+    not_title:
+      - '\bplayground (equipment|refurb|install)'
+      - '\bartificial'
+      - '\b3g\b'
+      - '\bresurfac'
+
+  tree-work:
+    name: Tree work
+    noun: tree work
+    blurb: 'Tree surgery, felling, pruning, stump removal and tree safety surveys.'
+    cpv: ['772113', '772114', '772115', '7734']
+    title:
+      - '\barboricultur'
+      - '\btree (work|surgery|felling|maintenance|safety|surve|management|removal|pruning|planting|inspection|services|and stump)'
+      - '\btrees?\s+(\w+\s+){0,2}(works?|maintenance)\b'
+      - '\bstump'
+    not_title:
+      - '\bdecision tree'
+      - '\btree house'
+      - '\bchristmas tree'
+
+  pest-control:
+    name: Pest control
+    noun: pest control
+    blurb: 'Rodent, insect and bird control contracts for councils, housing providers and public buildings.'
+    cpv: ['90922', '90923', '909210']
+    title:
+      - '\bpest control\b'
+      - '\bpest management\b'
+      - '\bvermin\b'
+      - '\brodent'
+
+# For `bids volume` in radar-tenders (the free check of how many tenders a week a niche gets). The builder doesn't
+# read this part. Same shape as `targeting` in radar-tenders' profile.yaml.
+targeting:
+  # Many cleaning and grounds contracts run 3 to 5 years, so the total value is several times
+  # the yearly figure. £1m over four years is about £250k a year, which a 30-person firm can carry.
+  value_min_gbp: 5000
+  value_max_gbp: 1000000
+  keep_unknown_value: true
+  min_days_to_deadline: 4
+  regions: []
+
+  cpv_include:
+    - '9091'      # cleaning services (offices, schools, windows, hospitals)
+    - '9092'      # sanitation: pest control, disinfection
+    - '90610'     # street cleaning and sweeping
+    - '9068'      # beach cleaning
+    - '7731'      # planting and maintenance of green areas, grounds maintenance
+    - '7732'      # sports field maintenance
+    - '7734'      # tree pruning and hedge trimming
+    - '77211'     # tree felling and removal
+  keywords:
+    - cleaning
+    - cleaners
+    - window cleaning
+    - deep clean
+    - janitorial
+    - washroom
+    - grounds maintenance
+    - ground maintenance
+    - landscaping
+    - landscape maintenance
+    - grass cutting
+    - grass mowing
+    - tree works
+    - tree surgery
+    - hedge
+    - weed control
+    - pest control
+
+  # Dropped unless the title also matches a keyword above.
+  cpv_exclude:
+    - '45'  # construction work
+    - '72'  # IT services
+    - '79'  # business services
+    - '85'  # health and social work
+    - '9050'  # refuse and waste services
+    - '9052'  # waste disposal
+    - '9070'  # environmental consultancy
+    - '9071'  # environmental management
+  # Dropped if the title contains any of these.
+  exclude_keywords:
+    - waste collection
+    - refuse
+    - recycling
+    - asbestos
+    - chemicals
+    - consultancy
+    - survey
+    - legionella
+    - ecology
+    - biodiversity
+    - drainage
+    - gully
+    - sewer
+    - cleaning products
+    - hand soap
+    - equipment
+    - high commission   # FCDO overseas posts
+    - embassy
+    - enabling office   # MoD overseas relocation
+    - fumigation        # specialist lab work
+    - bedding plants    # goods, not services
+    - dynamic market    # broad trades markets, not a cleaning or grounds contract

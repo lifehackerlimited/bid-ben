@@ -1,6 +1,7 @@
 """The Monday issue: the week's new tenders, sorted by who they suit.
 
-Each issue is three files in issues/<date>/:
+Each niche (niches/<name>.yaml) gets its own issue, listing only its trades. Each issue is three files in
+issues/<date>/ for the first niche, or issues/<niche>/<date>/ for any other:
     index.html   the page on the site
     email.html   the same thing laid out for email (the outreach autopilot sends this one to subscribers)
     issue.json   the list behind it, so the sender can put each subscriber's own areas at the top
@@ -16,6 +17,7 @@ import json
 from pathlib import Path
 
 from . import notices, places, show
+from .niches import DEFAULT, NICHES
 from .settings import COMPANY, OFFICE, SITE
 from .show import E
 
@@ -67,13 +69,19 @@ def this_monday(today: dt.date) -> dt.date:
     return today - dt.timedelta(days=today.weekday())
 
 
-def folder(monday: dt.date) -> Path:
-    return ROOT / "issues" / monday.isoformat()
+def _path(niche: str) -> str:
+    """Where a niche's issues live on the site: 'issues' for the first niche, 'issues/<niche>' for the others."""
+    return "issues" if NICHES[niche]["default"] else f"issues/{niche}"
 
 
-def due(today: dt.date) -> bool:
-    """Is this week's issue still to be built?"""
-    return not (folder(this_monday(today)) / "issue.json").exists()
+def folder(monday: dt.date, niche: str = "") -> Path:
+    return ROOT / _path(niche or DEFAULT) / monday.isoformat()
+
+
+def due(today: dt.date, niche: str = "") -> bool:
+    """Is this week's issue still to be built? (For one niche, or with none named, for any of them.)"""
+    return any(not (folder(this_monday(today), slug) / "issue.json").exists()
+               for slug in ([niche] if niche else NICHES))
 
 
 def _span(start: dt.date, end: dt.date) -> str:
@@ -82,11 +90,13 @@ def _span(start: dt.date, end: dt.date) -> str:
     return f"{start.day} {start:%B} – {end.day} {end:%B}"
 
 
-def pick(data: dict, monday: dt.date, today: dt.date) -> tuple[list, list]:
-    """(this week's new tenders that are still open, others closing within a week), each as (notice, assessment)."""
+def pick(data: dict, monday: dt.date, today: dt.date, niche: str = "") -> tuple[list, list]:
+    """(this week's new tenders that are still open, others closing within a week), each as (notice, assessment).
+    Only tenders in the niche's own trades."""
     as_of = max(monday, today)
     start, end = monday - dt.timedelta(days=7), monday - dt.timedelta(days=1)
-    everything = [(n, notices.assess(n, as_of)) for n in data["notices"].values()]
+    mine = set(NICHES[niche or DEFAULT]["trades"])
+    everything = [(n, notices.assess(n, as_of)) for n in data["notices"].values() if mine & set(n["trades"])]
     still_open = show.unique([na for na in everything if na[1]["open"]])
     new = show.by_deadline([na for na in still_open if start <= na[1]["published"] <= end])
     closing = show.by_deadline([na for na in still_open if na not in new and na[1]["section"] in ("best", "more")
@@ -185,7 +195,7 @@ EMAIL_STYLE = """
 """
 
 
-def email_html(title: str, monday: dt.date, inner: str) -> str:
+def email_html(title: str, monday: dt.date, inner: str, niche: str = "") -> str:
     start, end = monday - dt.timedelta(days=7), monday - dt.timedelta(days=1)
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
@@ -200,7 +210,7 @@ def email_html(title: str, monday: dt.date, inner: str) -> str:
 <div class="wrap">
 <header>
   <img class="logo" src="{SITE}/assets/bid-ben-logo-reversed.png" width="214" height="78" alt="Bid Ben">
-  <p class="kicker">Cleaning &amp; grounds · Monday edition</p>
+  <p class="kicker">{E(NICHES[niche or DEFAULT]["label"])} · Monday edition</p>
   <h1>{E(title)}</h1>
   <p>Monday {monday.day} {monday:%B %Y} · notices published {_span(start, end)}, sorted and explained in plain English</p>
 </header>
@@ -219,13 +229,14 @@ def email_html(title: str, monday: dt.date, inner: str) -> str:
 """
 
 
-def web_html(title: str, monday: dt.date, inner: str, count: int) -> str:
+def web_html(title: str, monday: dt.date, inner: str, count: int, niche: str = "") -> str:
     from . import site      # here, not at the top: site.py reads the issues this module writes
     start, end = monday - dt.timedelta(days=7), monday - dt.timedelta(days=1)
+    info = NICHES[niche or DEFAULT]
     body = f"""<p class="crumbs"><a href="/">Bid Ben</a> › <a href="/issues/">The Monday issue</a> › {monday.day} {monday:%B %Y}</p>
 <div class="issue">
   <div class="ihead">
-    <p class="kicker">Cleaning &amp; grounds · Monday edition</p>
+    <p class="kicker">{E(info["label"])} · Monday edition</p>
     <h1>{E(title)}</h1>
     <p>Monday {monday.day} {monday:%B %Y} · notices published {_span(start, end)}, sorted and explained in plain English</p>
   </div>
@@ -235,43 +246,67 @@ def web_html(title: str, monday: dt.date, inner: str, count: int) -> str:
 </div>
 {site.signup_box("Get this in your inbox every Monday", "The same issue by email, with the tenders nearest you at the top. The first four weeks are free.")}
 <p class="lede" style="margin-top:18px">Deadlines pass quickly. For what's open today, see <a href="/tenders/">all open tenders</a>.</p>"""
-    return site.page(f"/issues/{monday.isoformat()}/", f"Bid Ben, {monday.day} {monday:%B %Y}: {title}",
-                     f"The {monday.day} {monday:%B %Y} issue of Bid Ben: {count} new public-sector cleaning, grounds, "
-                     "tree work and pest control tenders, sorted by which suit a small firm.", body)
+    return site.page(f"/{_path(info['slug'])}/{monday.isoformat()}/", f"Bid Ben, {monday.day} {monday:%B %Y}: {title}",
+                     f"The {monday.day} {monday:%B %Y} issue of Bid Ben: {count} new public-sector {info['summary']} "
+                     "tenders, sorted by which suit a small firm.", body)
 
 
-def build(data: dict, monday: dt.date, today: dt.date, force: bool = False) -> dict:
-    out = folder(monday)
+def latest_url(niche: str) -> str:
+    return f"{SITE}/{_path(niche)}/latest.json"
+
+
+def catalogue() -> dict:
+    """What the outreach autopilot needs to know about the niches: which trades belong to which, what to call
+    them, and where each one's newest issue is. Written to issues/niches.json."""
+    return {"default": DEFAULT, "alerts": f"{SITE}/alerts/latest.json", "niches": {
+        slug: {"name": n["name"], "label": n["label"], "noun": n["noun"], "summary": n["summary"],
+               "latest": latest_url(slug),
+               "trades": {t: {"name": rules["name"], "noun": rules["noun"]} for t, rules in n["trades"].items()}}
+        for slug, n in NICHES.items()}}
+
+
+def write_catalogue() -> None:
+    path = ROOT / "issues" / "niches.json"
+    text = json.dumps(catalogue(), indent=1, ensure_ascii=False) + "\n"
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+
+
+def build(data: dict, monday: dt.date, today: dt.date, force: bool = False, niche: str = "") -> dict:
+    niche = niche or DEFAULT
+    out = folder(monday, niche)
+    where = f"{_path(niche)}/{monday.isoformat()}"
     meta_path = out / "issue.json"
     if meta_path.exists() and not force:
         old = json.loads(meta_path.read_text(encoding="utf-8"))
         return {"count": old.get("count", 0), "note": "Already published, so left alone (--force rebuilds it)."}
     as_of = max(monday, today)
-    new, closing = pick(data, monday, today)
+    new, closing = pick(data, monday, today, niche)
     title = f"{len(new)} new public tender{'s' if len(new) != 1 else ''} this week"
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(
-        web_html(title, monday, _body(new, closing, monday, as_of, False, "list"), len(new)), encoding="utf-8")
+        web_html(title, monday, _body(new, closing, monday, as_of, False, "list"), len(new), niche), encoding="utf-8")
     (out / "email.html").write_text(
-        email_html(title, monday, _body(new, closing, monday, as_of, True, "")), encoding="utf-8")
+        email_html(title, monday, _body(new, closing, monday, as_of, True, ""), niche), encoding="utf-8")
     entries = [{"title": n["title"], "buyer": n["buyer"], "url": n["url"], "areas": n["areas"],
                 "regions": n["regions"], "uk_wide": n["uk_wide"], "trades": n["trades"], "section": a["section"],
                 "fit": a["fit"], "value": show.value_text(n, a),
                 "deadline": show.when_text(a["deadline"], as_of) if a["deadline"] else ""} for n, a in new]
-    meta = {"date": monday.isoformat(), "title": title, "count": len(new),
+    meta = {"date": monday.isoformat(), "niche": niche, "title": title, "count": len(new),
             "best": sum(1 for _, a in new if a["section"] == "best"),
             "parish": sum(1 for _, a in new if a["buyer_type"] == "parish"),
             "built": as_of.isoformat(), "entries": entries,
             "areas": {slug: a["name"] for slug, a in places.AREAS.items()}}
     meta_path.write_text(json.dumps(meta, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    latest = ROOT / "issues" / "latest.json"
+    latest = ROOT / _path(niche) / "latest.json"
     try:
         newer_exists = json.loads(latest.read_text(encoding="utf-8"))["date"] > meta["date"]
     except (OSError, ValueError, KeyError):
         newer_exists = False
     if newer_exists:        # rebuilding an old issue mustn't make it "the latest"
-        return {"count": len(new), "note": f"Written to issues/{monday.isoformat()}/."}
+        return {"count": len(new), "note": f"Written to {where}/."}
     latest.write_text(json.dumps(
-        {"date": meta["date"], "title": title, "count": len(new), "email": f"{SITE}/issues/{meta['date']}/email.html",
-         "data": f"{SITE}/issues/{meta['date']}/issue.json"}, indent=1) + "\n", encoding="utf-8")
-    return {"count": len(new), "note": f"Written to issues/{monday.isoformat()}/."}
+        {"date": meta["date"], "title": title, "count": len(new), "email": f"{SITE}/{where}/email.html",
+         "data": f"{SITE}/{where}/issue.json"}, indent=1) + "\n", encoding="utf-8")
+    return {"count": len(new), "note": f"Written to {where}/."}
