@@ -1301,6 +1301,54 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/fc433cb3-2937-4529-bc28-99cda7e8017f",
    "value": null
   },
+  "cf:ocds-b5fd17-8465ff32-8d1e-46a3-80fd-f868e56548b0": {
+   "areas": [
+    "cheshire"
+   ],
+   "buyer": "The Challenge Academy Trust",
+   "buyer_code": "",
+   "buyer_postcode": "WA4 6RD",
+   "buyer_town": "Warrington",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "support@multiquote.com",
+    "telephone": "0151 482 9230"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2027-01-15T10:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The Challenge Academy Trust requires one supplier to fulfil their Building Cleaning Services requirement across thirteen sites.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18790.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18790 as the reason for registration.\nAny queries please contact MultiQuote on 020 3920 8054.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-07",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-8465ff32-8d1e-46a3-80fd-f868e56548b0",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "",
+   "postcodes": [
+    "WA4 6RD"
+   ],
+   "published": "2026-12-07",
+   "raw_title": "CA18790 - The Challenge Academy Trust - Building Cleaning Services",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "The Challenge Academy Trust - Building Cleaning Services",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-07T14:54:16Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/40600295-f065-456b-bbec-9414a8dbc0a7",
+   "value": 4200000.0
+  },
   "cf:ocds-b5fd17-851d9399-1d2a-440f-9285-f6b091b8fe01": {
    "areas": [
     "london"
@@ -2153,6 +2201,57 @@
    "uk_wide": false,
    "updated": "2026-11-18T16:12:07Z",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/b1891b50-4683-41f2-8f74-ebbebe0e4e42",
+   "value": 90000.0
+  },
+  "cf:ocds-b5fd17-d0367b3a-9ce1-4719-affb-f570cfe17c01": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "London Borough of Haringey",
+   "buyer_code": "",
+   "buyer_postcode": "N8 8DE",
+   "buyer_town": "London",
+   "calloff": true,
+   "codes": [
+    "London"
+   ],
+   "contact": {
+    "email": "lcp@haringey.gov.uk",
+    "name": "Pui Yi Lee",
+    "telephone": "07837073563"
+   },
+   "cpv": [
+    "71000000"
+   ],
+   "deadline": "2026-12-13T15:06:40Z",
+   "deadline_kind": "bid",
+   "desc": "Costs to include Traffic Management, TM drawing and TFL engagement and application process. Letter drop to affected business and residents.\\r\nDSP1 1469 Tree Works - Monkridge Frontage, Crouch End Hill N8\nAdditional information:\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "end": "2026-12-18",
+   "first_seen": "2026-12-07",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-d0367b3a-9ce1-4719-affb-f570cfe17c01",
+   "lots": [],
+   "max_end": "",
+   "method": "selective",
+   "method_text": "Call-off from a dynamic purchasing system",
+   "portal": "",
+   "postcodes": [
+    "N8 8DE"
+   ],
+   "published": "2026-12-07",
+   "raw_title": "DSP1 1469 Tree Works - Monkridge Frontage, Crouch End Hill N8",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2026-12-15",
+   "status": "open",
+   "title": "DSP1 1469 Tree Works - Monkridge Frontage, Crouch End Hill N8",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-07T15:13:45Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/90454d77-5128-43a8-8e53-2a10c727c0df",
    "value": 90000.0
   },
   "cf:ocds-b5fd17-ea5fd546-8076-4d49-9682-066ccec51028": {
@@ -15075,6 +15174,128 @@
    "updated": "2026-12-04T21:35:12Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/115363-2026",
    "value": 450000.0
+  },
+  "fts:ocds-h6vhtk-07cc75": {
+   "areas": [
+    "cheshire"
+   ],
+   "buyer": "The Challenge Academy Trust",
+   "buyer_code": "UKD61",
+   "buyer_postcode": "WA4 6RD",
+   "buyer_town": "Warrington",
+   "calloff": false,
+   "codes": [
+    "UK"
+   ],
+   "contact": {
+    "email": "e.thorley@thecpc.ac.uk"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2027-01-15T10:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The Challenge Academy Trust requires one supplier to fulfil their Building Cleaning Services requirement across thirteen sites.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-07",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cc75",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 4200000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://suppliers.multiquote.com",
+   "postcodes": [],
+   "published": "2026-12-07",
+   "raw_title": "The Challenge Academy Trust - Building Cleaning Services",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "The Challenge Academy Trust - Building Cleaning Services",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-07T14:54:05Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115695-2026",
+   "value": 4200000.0
+  },
+  "fts:ocds-h6vhtk-07cca0": {
+   "areas": [
+    "northamptonshire"
+   ],
+   "buyer": "Roade Parish Council",
+   "buyer_code": "UKF24",
+   "buyer_postcode": "NN7 9AB",
+   "buyer_town": "Northampton",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "clerk@roadeparishcouncil.gov.uk",
+    "name": "Donna Hardman, Roade Parish Council",
+    "telephone": "+441604861976"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-30T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Roade Parish Council invites quotations from suitably qualified and experienced contractors for grass cutting and associated grounds maintenance within Roade.\nThe contract will run for three years, from 1 April 2027 to 31 March 2030.\nThe six areas covered are identified on the accompanying contract map:\nRoade Village Verges\nChurchcroft Play Area\nRoade Cemetery\nCemetery Extension\nMemorial Green\nRecreation Ground\nGrass cutting and scheduling\nA guaranteed minimum of 12 cuts per season for each of the six areas is required throughout the contract. Cuts will normally be scheduled at approximately twice monthly during the main growing season, as determined by the Parish Council.\nContractors should avoid undertaking work on Tuesdays wherever reasonably practicable, as this is the village's scheduled bin collection day. Where Tuesday working is unavoidable, the contractor must liaise with the Parish Clerk in advance to agree arrangements.\nThe Council reserves the right to determine the timing, allocation and nature of work within the contract. Where grass cutting is unnecessary or unsuitable due to weather or ground conditions, the Council may instruct alternative tasks, including strimming, hedge and shrub maintenance, weed control, leaf clearance and litter removal. All alternative work must be agreed with the Parish Clerk and remain within the contract scope.\nWork may be postponed or rescheduled where conditions are unsuitable. No payment will be made for work not undertaken.\nTender pricing\nTenderers must submit a quotation covering all three financial years (2027/28, 2028/29 and 2029/30), including:\nA price for additional individual cuts for each of the six areas.\nAny other pricing information requested in the tender quotation document.\nAnnual prices must be fixed and remain unchanged throughout the contract.\nAll work must comply with this specification and be completed to the satisfaction of Roade Parish Council. The Council reserves the right to terminate the contract by giving one month's written notice.\nAreas and maintenance requirements\n1. Roade Village Verges\nMinimum 12 cuts per season, using a suitable rotary or mulching mower, normally to approximately 30mm.\nStrim around hedge bottoms, street furniture and lighting columns.\nTreat around tree bases using an appropriate approved method three times annually to prevent strimmer damage.\nAvoid damage to trees,",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-07",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cca0",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 28000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-07",
+   "raw_title": "Grass Cutting and Grounds Maintenance Tender - Roade Village",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Grass Cutting and Grounds Maintenance Tender - Roade Village",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-07T15:59:00Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115763-2026",
+   "value": 28000.0
   }
  }
 }
