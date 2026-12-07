@@ -904,7 +904,7 @@
    "areas": [
     "west-midlands"
    ],
-   "buyer": "BMet College",
+   "buyer": "Adb (UK) Limited",
    "buyer_code": "",
    "buyer_postcode": "B4 7PS",
    "buyer_town": "Birmingham",
@@ -921,14 +921,14 @@
    "deadline": "2026-12-17T10:00:00Z",
    "deadline_kind": "bid",
    "desc": "Birmingham Metropolitan College (BMET) is a College offering a wide range of courses for people of all ages across seven campuses in Birmingham. They are seeking a contractor to provide cleaning services at 4 of their sites. Cleaning of a regular and routine nature is required, together with more specific periodical cleaning outside of the term-time operation. The contract will be awarded for a period of 3 years commencing 1st October 2027 with an option to extend for a further one plus one years.\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18695.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18695 as the reason for registration.\nAny queries please contact MultiQuote on 020 3920 8054.",
-   "end": "2030-09-30",
+   "end": "2030-07-31",
    "first_seen": "2026-11-18",
    "framework": false,
    "id": "cf:ocds-b5fd17-63ed4d46-aba2-4cd1-826f-f18ead413ab2",
    "lots": [],
    "max_end": "",
-   "method": "open",
-   "method_text": "Open procedure",
+   "method": "selective",
+   "method_text": "Competitive dialogue (above threshold)",
    "portal": "",
    "postcodes": [
     "B4 7PS"
@@ -938,14 +938,14 @@
    "regions": [],
    "sme": true,
    "src": "cf",
-   "start": "2027-10-01",
+   "start": "2027-08-01",
    "status": "open",
    "title": "Birmingham Metropolitan College Tender for Cleaning Services Contract",
    "trades": [
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-11-18T10:22:14Z",
+   "updated": "2026-12-07T10:21:15Z",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/aa61d8bf-a6bc-4578-9c47-722945774723",
    "value": 2158665.0
   },
@@ -1201,6 +1201,57 @@
    "updated": "2026-10-21T13:03:44+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/1a9512f5-a1e3-4330-be0b-78ab283abacb",
    "value": 4648437.0
+  },
+  "cf:ocds-b5fd17-7607f33d-3068-41f9-92c1-8857846c96fb": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "London Borough of Haringey",
+   "buyer_code": "",
+   "buyer_postcode": "N22 7SS",
+   "buyer_town": "London",
+   "calloff": true,
+   "codes": [
+    "London"
+   ],
+   "contact": {
+    "email": "lcp@haringey.gov.uk",
+    "name": "Pui Yi Lee",
+    "telephone": "07837073563"
+   },
+   "cpv": [
+    "71000000"
+   ],
+   "deadline": "2026-12-14T10:45:32Z",
+   "deadline_kind": "bid",
+   "desc": "DSP1 1461 Park Tree Works\nAdditional information:\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "end": "2027-02-12",
+   "first_seen": "2026-12-07",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-7607f33d-3068-41f9-92c1-8857846c96fb",
+   "lots": [],
+   "max_end": "",
+   "method": "selective",
+   "method_text": "Call-off from a dynamic purchasing system",
+   "portal": "",
+   "postcodes": [
+    "N22 7SS"
+   ],
+   "published": "2026-12-07",
+   "raw_title": "DSP1 1461 Park Tree Works",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-01-04",
+   "status": "open",
+   "title": "DSP1 1461 Park Tree Works",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-07T10:37:05Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/0fce9cb2-00a3-41f3-ba75-cedf6181b119",
+   "value": 90000.0
   },
   "cf:ocds-b5fd17-7bcf2c30-e5ce-44dc-bbe0-e63213646514": {
    "areas": [
@@ -1552,6 +1603,57 @@
    "updated": "2026-12-02T16:39:07Z",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ca7bb534-1b4a-4e2a-b6fe-f6ba4e60126c",
    "value": 500000.0
+  },
+  "cf:ocds-b5fd17-937d8d48-1dc4-47c8-84de-dc21a41a4195": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "London Borough of Haringey",
+   "buyer_code": "",
+   "buyer_postcode": "N22 7TY",
+   "buyer_town": "London",
+   "calloff": true,
+   "codes": [
+    "London"
+   ],
+   "contact": {
+    "email": "lcp@haringey.gov.uk",
+    "name": "Pui Yi Lee",
+    "telephone": "07837073563"
+   },
+   "cpv": [
+    "71000000"
+   ],
+   "deadline": "2026-12-14T11:18:12Z",
+   "deadline_kind": "bid",
+   "desc": "DSP1 1452 Highway Tree Works\nAdditional information:\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "end": "2027-01-31",
+   "first_seen": "2026-12-07",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-937d8d48-1dc4-47c8-84de-dc21a41a4195",
+   "lots": [],
+   "max_end": "",
+   "method": "selective",
+   "method_text": "Call-off from a dynamic purchasing system",
+   "portal": "",
+   "postcodes": [
+    "N22 7TY"
+   ],
+   "published": "2026-12-07",
+   "raw_title": "DSP1 1452 Highway Tree Works",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-01-04",
+   "status": "open",
+   "title": "DSP1 1452 Highway Tree Works",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-07T10:38:04Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/82f701b7-7e3d-4b57-81e6-77e712097225",
+   "value": 90000.0
   },
   "cf:ocds-b5fd17-a1741112-1f79-4e15-9a81-8685804e2c11": {
    "areas": [
@@ -13039,39 +13141,39 @@
    "deadline": "2026-12-17T10:00:00Z",
    "deadline_kind": "bid",
    "desc": "Birmingham Metropolitan College (BMET) is a College offering a wide range of courses for people of all ages across seven campuses in Birmingham. They are seeking a contractor to provide cleaning services at 4 of their sites. Cleaning of a regular and routine nature is required, together with more specific periodical cleaning outside of the term-time operation. The contract will be awarded for a period of 3 years commencing 1st October 2027 with an option to extend for a further one plus one years.",
-   "end": "2030-09-30",
+   "end": "2030-07-31",
    "first_seen": "2026-11-20",
    "framework": false,
    "id": "fts:ocds-h6vhtk-07c09d",
    "lots": [
     {
-     "end": "2030-09-30",
-     "max_end": "2032-09-30",
+     "end": "2030-07-31",
+     "max_end": "2032-07-31",
      "sme": true,
-     "start": "2027-10-01",
+     "start": "2027-08-01",
      "title": "",
      "value": 2158665.0
     }
    ],
-   "max_end": "2032-09-30",
+   "max_end": "2032-07-31",
    "method": "open",
    "method_text": "Competitive flexible procedure",
    "portal": "https://suppliers.multiquote.com",
    "postcodes": [],
-   "published": "2026-11-20",
+   "published": "2026-12-07",
    "raw_title": "Birmingham Metropolitan College Tender for Cleaning Services Contract",
    "regions": [],
    "sme": true,
    "src": "fts",
-   "start": "2027-10-01",
+   "start": "2027-08-01",
    "status": "open",
    "title": "Birmingham Metropolitan College Tender for Cleaning Services Contract",
    "trades": [
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-11-20T15:30:25Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/110264-2026",
+   "updated": "2026-12-07T10:10:15Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115431-2026",
    "value": 2158665.0
   },
   "fts:ocds-h6vhtk-07c0f4": {
