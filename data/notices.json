@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-07",
+ "fetched_to": "2026-12-08",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -2933,7 +2933,7 @@
     "50870000",
     "77310000"
    ],
-   "deadline": "2027-01-06T12:00:00Z",
+   "deadline": "2027-01-11T14:00:00Z",
    "deadline_kind": "bid",
    "desc": "London Borough of Enfield (''The Authority'') is seeking to appoint a suitably qualified and experienced supplier for the provision of Hard and Soft Landscaping Contract, which is to include Minor Civil Engineering Works and Parks and Open Spaces Infrastructure Maintenance Works across the London Borough of Enfield including satellite sites outside the boundaries of London Borough of Enfield.\nThe scope of the Contract will include, but not be limited to: park and open space carriageway, car park and footpath reconstruction, drainage improvement works, play equipment inspection, repair, maintenance and replacement, public highway grass verge protection measures, the supply and installation of fencing and gates, wetland construction, flood alleviation and drainage projects, rain garden construction and planting, site investigations and trial excavations, and the supply and installation of planters, planting, turfing and topsoil. The scope will also include access through this contract to suppliers providing specialised and bespoke materials and play equipment.\nThe Supplier shall be responsible for providing all necessary management and supervision, labour, plant, equipment and materials required to deliver the works safely, efficiently and in accordance with project specific requirements.\nThe aim of this new contract is to provide opportunities to SME’s in the vicinity of the London Borough of Enfield that can provide socio-economic benefit to local people and local business.\nThe contract will provide a schedule of rates which will be used to deliver capital, revenue, and grant funding projects. The contract will cover multiple budgets and projects, and has no guaranteed contract spend. Therefore the financial breakdown changes annually and for every individual project.\nThe form of contract will be the ‘ICC Term Version August 2011 edition updated May 2015 with Special Conditions as added by the London Borough of Enfield.\nThe duration of the Contract will be 3 years with the option to extend up to 36 months or part thereof, subject to supplier performance and at the full discretion of the Authority.",
    "end": "2030-03-31",
@@ -2955,7 +2955,7 @@
    "method_text": "Open procedure",
    "portal": "https://londonboroughofenfield.my.site.com",
    "postcodes": [],
-   "published": "2026-11-09",
+   "published": "2026-12-07",
    "raw_title": "Hard and Soft Landscaping Contract",
    "regions": [],
    "sme": true,
@@ -2967,8 +2967,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-11-09T18:37:16Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/106441-2026",
+   "updated": "2026-12-07T18:33:08Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115838-2026",
    "value": 20000000.0
   },
   "fts:ocds-h6vhtk-066f75": {
@@ -15296,6 +15296,60 @@
    "updated": "2026-12-07T15:59:00Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/115763-2026",
    "value": 28000.0
+  },
+  "fts:ocds-h6vhtk-07cccb": {
+   "areas": [
+    "hertfordshire"
+   ],
+   "buyer": "North Hertfordshire District Council",
+   "buyer_code": "UKH23",
+   "buyer_postcode": "SG6 3JF",
+   "buyer_town": "Letchworth Garden City",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "alan.north@north-herts.gov.uk"
+   },
+   "cpv": [
+    "77211500"
+   ],
+   "deadline": "2027-02-11T17:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "North Hertfordshire District Council is seeking suitably qualified and experienced contractors to provide tree maintenance services across North Hertfordshire. The Council intends to appoint up to four providers to a ranked framework for the period 1 April 2027 to 31 March 2031. Batches of work will be offered in ranking order. The estimated total framework value is £600,000 excluding VAT. No volume of work is guaranteed. The procurement is being conducted under the Open Procedure.\nNorth Hertfordshire District Council uses an E-Tendering system (In-Tend). Tenders must be returned through the Supply Hertfordshire Portal at the following website: https://supplier.in-tend.co.uk/supplyhertfordshire/home",
+   "end": "2031-03-31",
+   "first_seen": "2026-12-07",
+   "framework": true,
+   "id": "fts:ocds-h6vhtk-07cccb",
+   "lots": [
+    {
+     "end": "2031-03-31",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 600000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://supplier.in-tend.co.uk/supplyhertfordshire/home",
+   "postcodes": [],
+   "published": "2026-12-07",
+   "raw_title": "Tree Maintenance Services Framework 2027-2031",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Tree Maintenance Services Framework 2027-2031",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-07T17:46:21Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115832-2026",
+   "value": 600000.0
   }
  }
 }

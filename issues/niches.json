@@ -1,0 +1,35 @@
+{
+ "default": "cleaning-grounds",
+ "alerts": "https://bidben.betttech.co.uk/alerts/latest.json",
+ "niches": {
+  "cleaning-grounds": {
+   "name": "Cleaning and grounds maintenance",
+   "label": "Cleaning & grounds",
+   "noun": "cleaning and grounds",
+   "summary": "cleaning, grounds, tree work and pest control",
+   "latest": "https://bidben.betttech.co.uk/issues/latest.json",
+   "trades": {
+    "cleaning": {
+     "name": "Cleaning",
+     "noun": "cleaning"
+    },
+    "window-cleaning": {
+     "name": "Window cleaning",
+     "noun": "window cleaning"
+    },
+    "grounds-maintenance": {
+     "name": "Grounds maintenance",
+     "noun": "grounds maintenance"
+    },
+    "tree-work": {
+     "name": "Tree work",
+     "noun": "tree work"
+    },
+    "pest-control": {
+     "name": "Pest control",
+     "noun": "pest control"
+    }
+   }
+  }
+ }
+}

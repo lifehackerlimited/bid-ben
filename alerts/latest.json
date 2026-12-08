@@ -1,0 +1,112 @@
+{
+ "built": "2026-12-08",
+ "threshold": 85,
+ "new_days": 3,
+ "site": "https://bidben.betttech.co.uk",
+ "source": "Contains public sector information licensed under the Open Government Licence v3.0. Sources: Contracts Finder and Find a Tender.",
+ "area_names": {
+  "northumberland": "Northumberland",
+  "tyne-and-wear": "Tyne and Wear",
+  "county-durham": "County Durham",
+  "teesside": "Teesside",
+  "cumbria": "Cumbria",
+  "lancashire": "Lancashire",
+  "greater-manchester": "Greater Manchester",
+  "merseyside": "Merseyside",
+  "cheshire": "Cheshire",
+  "north-yorkshire": "North Yorkshire",
+  "west-yorkshire": "West Yorkshire",
+  "south-yorkshire": "South Yorkshire",
+  "east-yorkshire": "East Yorkshire",
+  "derbyshire": "Derbyshire",
+  "nottinghamshire": "Nottinghamshire",
+  "leicestershire": "Leicestershire and Rutland",
+  "northamptonshire": "Northamptonshire",
+  "lincolnshire": "Lincolnshire",
+  "herefordshire": "Herefordshire",
+  "worcestershire": "Worcestershire",
+  "warwickshire": "Warwickshire",
+  "shropshire": "Shropshire",
+  "staffordshire": "Staffordshire",
+  "west-midlands": "West Midlands",
+  "cambridgeshire": "Cambridgeshire",
+  "norfolk": "Norfolk",
+  "suffolk": "Suffolk",
+  "essex": "Essex",
+  "hertfordshire": "Hertfordshire",
+  "bedfordshire": "Bedfordshire",
+  "london": "London",
+  "kent": "Kent",
+  "east-sussex": "East Sussex",
+  "west-sussex": "West Sussex",
+  "surrey": "Surrey",
+  "hampshire": "Hampshire",
+  "isle-of-wight": "Isle of Wight",
+  "berkshire": "Berkshire",
+  "buckinghamshire": "Buckinghamshire",
+  "oxfordshire": "Oxfordshire",
+  "bristol-and-bath": "Bristol and Bath",
+  "gloucestershire": "Gloucestershire",
+  "wiltshire": "Wiltshire",
+  "somerset": "Somerset",
+  "dorset": "Dorset",
+  "devon": "Devon",
+  "cornwall": "Cornwall",
+  "north-wales": "North Wales",
+  "mid-and-west-wales": "Mid and West Wales",
+  "south-wales": "South Wales",
+  "glasgow-and-lanarkshire": "Glasgow and Lanarkshire",
+  "edinburgh-and-lothians": "Edinburgh and the Lothians",
+  "tayside-fife-and-central": "Tayside, Fife and Central Scotland",
+  "ayrshire": "Ayrshire",
+  "south-of-scotland": "Borders, Dumfries and Galloway",
+  "aberdeen-and-aberdeenshire": "Aberdeen and Aberdeenshire",
+  "highlands-and-islands": "Highlands and Islands",
+  "northern-ireland": "Northern Ireland"
+ },
+ "alerts": [
+  {
+   "id": "fts:ocds-h6vhtk-07cca0",
+   "key": "grass cutting and grounds maintenance tender roade village|roade parish council",
+   "score": 100,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a parish or town council, the easiest first public contract",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Grass Cutting and Grounds Maintenance Tender - Roade Village",
+   "buyer": "Roade Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115763-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "northamptonshire"
+   ],
+   "regions": [],
+   "covers": [
+    "northamptonshire"
+   ],
+   "place": "Northamptonshire",
+   "what": "Roade Parish Council invites quotations from suitably qualified and experienced contractors for grass cutting and associated grounds maintenance within Roade. The contract will run for three years, from 1 April 2027 to 31 March 2030.",
+   "value": "£28,000 over 3 years (about £9k a year)",
+   "value_gbp": 28000.0,
+   "deadline": "2027-01-30T12:00:00+00:00",
+   "deadline_text": "Sat 30 Jan, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-07",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
+  }
+ ]
+}
