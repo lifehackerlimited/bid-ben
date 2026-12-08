@@ -66,6 +66,49 @@
  },
  "alerts": [
   {
+   "id": "fts:ocds-h6vhtk-07cd0c",
+   "key": "cutting of grass verges amenity areas|horncastle town council",
+   "score": 100,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a parish or town council, the easiest first public contract",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Cutting of grass verges & amenity areas",
+   "buyer": "Horncastle Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115963-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "lincolnshire"
+   ],
+   "regions": [],
+   "covers": [
+    "lincolnshire"
+   ],
+   "place": "Horncastle, Lincolnshire",
+   "what": "Scope of work to be undertaken: Grass areas to be cut as per map https://shared.xmap.cloud/?map=eaa2f616-7a6d-4633-b3d3-429d92f518cc Twelve cuts to take place each year, with two cuts per month from May to August and 1 cut per month in April, September, October and March.",
+   "value": "£65,000 over 3 years (about £22k a year)",
+   "value_gbp": 65000.0,
+   "deadline": "2027-01-08T16:00:00+00:00",
+   "deadline_text": "Fri 8 Jan, 16:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-08",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
+  },
+  {
    "id": "fts:ocds-h6vhtk-07cca0",
    "key": "grass cutting and grounds maintenance tender roade village|roade parish council",
    "score": 100,
@@ -104,6 +147,49 @@
    "deadline_text": "Sat 30 Jan, 12:00",
    "deadline_kind": "bid",
    "published": "2026-12-07",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07c155",
+   "key": "cleaning and sealing of concrete waves skatepark|newquay town council",
+   "score": 100,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a parish or town council, the easiest first public contract",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Cleaning and Sealing of Concrete Waves Skatepark",
+   "buyer": "Newquay Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115888-2026",
+   "trades": [
+    "cleaning"
+   ],
+   "trade_names": [
+    "Cleaning"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "cornwall"
+   ],
+   "regions": [],
+   "covers": [
+    "cornwall"
+   ],
+   "place": "Newquay, Cornwall",
+   "what": "The Council is seeking bids for the undertaking of cleaning, preparation and protective sealing of the concrete surfaces at Newquay Skatepark, Newquay, Cornwall.",
+   "value": "£7,000",
+   "value_gbp": 7000.0,
+   "deadline": "2027-02-26T12:00:00+00:00",
+   "deadline_text": "Fri 26 Feb, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-08",
    "sme": true,
    "note_label": "Our view",
    "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."

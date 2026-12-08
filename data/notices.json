@@ -13593,7 +13593,7 @@
    "method_text": "Below threshold - open competition",
    "portal": "https://newquay.gov.uk/opportunities/procurement-opportunities/",
    "postcodes": [],
-   "published": "2026-11-30",
+   "published": "2026-12-08",
    "raw_title": "Cleaning and Sealing of Concrete Waves Skatepark",
    "regions": [],
    "sme": true,
@@ -13605,8 +13605,8 @@
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-11-30T14:25:54Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/113093-2026",
+   "updated": "2026-12-08T09:31:43Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115888-2026",
    "value": 7000.0
   },
   "fts:ocds-h6vhtk-07c17f": {
@@ -15350,6 +15350,296 @@
    "updated": "2026-12-07T17:46:21Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/115832-2026",
    "value": 600000.0
+  },
+  "fts:ocds-h6vhtk-07ccfe": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Hastoe Homes Limited",
+   "buyer_code": "UKI75",
+   "buyer_postcode": "KT1 4BH",
+   "buyer_town": "Hampton Wick, Kingston Upon Thames",
+   "calloff": false,
+   "codes": [
+    "UKI"
+   ],
+   "contact": {
+    "email": "jake.ratcliffe@southeastconsortium.org.uk",
+    "name": "Jake Ratcliffe",
+    "telephone": "07310011873"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "The requirements of this contract will include, but are not limited to: -\nGrass Cutting:\nHedge Trimming:\nPlant Care:\nWinter Maintenance:\nLitter and Waste Management:\nRemove litter, leaves, and other debris from all areas.\nBulk Refuse and Fly-Tipping:\nWeed Management:\nGeneral Weeds: .\nApply appropriate herbicides to manage and control weeds in grassed and hardstanding areas\nInvasive Weeds: Report and manage Japanese knotweed and other notifiable weeds in accordance with the following legislation:\nThe Wildlife and Countryside Act 1981\nThe Environmental Protection Act 1990\nWaste (England and Wales) Regulations 2011\nTree Maintenance:\nLow-Level Overhangs: .\nTrunk Tidying:\nHealth and Safety Reporting:\nInvasive Growth Management:\nSelf-Seeded Trees:\nBrambles:\nIvy Management:\nHard Standing Areas Maintenance:\nDrainage:\nSafety:\nHazard Management:\nIdentification and Removal:\nAwaab’s Law Compliance: Any reports, made directly to the contractor, of damp or mould must be escalated to Hastoe using 0300 123 2250 immediately and no later than within 24 hours of identification.\nAny other Health and Safety issues reported to contractors must be also reported immediately and if making safe is possible to be carried out with before and after photos\nLegionella Management (where applicable):\nScope: Legionella testing and maintenance are required only for schemes with communal water taps. The contractor is responsible for performing regular tap flush as part of the grounds maintenance contract:\nFrequency: Run each communal tap for one full minute during every scheduled visit to ensure system flushing and reduce stagnation risk.\nDocumentation: All tap flushes must be documented, including date, time, and duration, and submitted as part of regular maintenance reports.\nReporting:\nLegionella Risk Assessment: If any issues or concerns related to legionella are identified during the flush, the contractor must report these immediately to Hastoe compliance team on 0300 123 2250. Provide detailed information on the issue and any recommended actions.\nRecord Keeping: Maintain and submit records of all legionella testing and tap flushing activities, including any anomalies or corrective actions taken.",
+   "end": "2029-05-31",
+   "first_seen": "2026-12-08",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07ccfe",
+   "lots": [
+    {
+     "end": "2029-05-31",
+     "max_end": "2031-05-31",
+     "sme": true,
+     "start": "2027-06-01",
+     "title": "",
+     "value": 320000.0
+    }
+   ],
+   "max_end": "2031-05-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://in-tendhost.co.uk/southeastconsortium/aspx/Home",
+   "postcodes": [],
+   "published": "2026-12-08",
+   "raw_title": "Hastoe Housing Association Grounds Maintenance London Region",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-06-01",
+   "status": "open",
+   "title": "Hastoe Housing Association Grounds Maintenance London Region",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-08T10:17:08Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115931-2026",
+   "value": 320000.0
+  },
+  "fts:ocds-h6vhtk-07cd05": {
+   "areas": [
+    "berkshire",
+    "buckinghamshire",
+    "hertfordshire",
+    "oxfordshire"
+   ],
+   "buyer": "Hastoe Homes Limited",
+   "buyer_code": "UKI75",
+   "buyer_postcode": "KT1 4BH",
+   "buyer_town": "Hampton Wick, Kingston Upon Thames",
+   "calloff": false,
+   "codes": [
+    "UKH23",
+    "UKJ1"
+   ],
+   "contact": {
+    "email": "jake.ratcliffe@southeastconsortium.org.uk",
+    "name": "Jake Ratcliffe",
+    "telephone": "07310011873"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "The requirements of this contract will include, but are not limited to: -\nGrass Cutting:\nHedge Trimming:\nPlant Care:\nWinter Maintenance:\nLitter and Waste Management:\nRemove litter, leaves, and other debris from all areas.\nBulk Refuse and Fly-Tipping:\nWeed Management:\nGeneral Weeds: .\nApply appropriate herbicides to manage and control weeds in grassed and hardstanding areas\nInvasive Weeds: Report and manage Japanese knotweed and other notifiable weeds in accordance with the following legislation:\nThe Wildlife and Countryside Act 1981\nThe Environmental Protection Act 1990\nWaste (England and Wales) Regulations 2011\nTree Maintenance:\nLow-Level Overhangs: .\nTrunk Tidying:\nHealth and Safety Reporting:\nInvasive Growth Management:\nSelf-Seeded Trees:\nBrambles:\nIvy Management:\nHard Standing Areas Maintenance:\nDrainage:\nSafety:\nHazard Management:\nIdentification and Removal:\nAwaab’s Law Compliance: Any reports, made directly to the contractor, of damp or mould must be escalated to Hastoe using 0300 123 2250 immediately and no later than within 24 hours of identification.\nAny other Health and Safety issues reported to contractors must be also reported immediately and if making safe is possible to be carried out with before and after photos\nLegionella Management (where applicable):\nScope: Legionella testing and maintenance are required only for schemes with communal water taps. The contractor is responsible for performing regular tap flush as part of the grounds maintenance contract:\nFrequency: Run each communal tap for one full minute during every scheduled visit to ensure system flushing and reduce stagnation risk.\nDocumentation: All tap flushes must be documented, including date, time, and duration, and submitted as part of regular maintenance reports.\nReporting:\nLegionella Risk Assessment: If any issues or concerns related to legionella are identified during the flush, the contractor must report these immediately to Hastoe compliance team on 0300 123 2250. Provide detailed information on the issue and any recommended actions.\nRecord Keeping: Maintain and submit records of all legionella testing and tap flushing activities, including any anomalies or corrective actions taken.",
+   "end": "2029-05-31",
+   "first_seen": "2026-12-08",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cd05",
+   "lots": [
+    {
+     "end": "2029-05-31",
+     "max_end": "2031-05-31",
+     "sme": true,
+     "start": "2027-06-01",
+     "title": "",
+     "value": 460000.0
+    }
+   ],
+   "max_end": "2031-05-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://in-tendhost.co.uk/southeastconsortium/aspx/Home",
+   "postcodes": [],
+   "published": "2026-12-08",
+   "raw_title": "Hastoe Housing Association Grounds Maintenance Bucks, Oxford & Herts",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-06-01",
+   "status": "open",
+   "title": "Hastoe Housing Association Grounds Maintenance Bucks, Oxford & Herts",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-08T10:28:36Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115943-2026",
+   "value": 460000.0
+  },
+  "fts:ocds-h6vhtk-07cd0c": {
+   "areas": [
+    "lincolnshire"
+   ],
+   "buyer": "Horncastle Town Council",
+   "buyer_code": "UKF30",
+   "buyer_postcode": "LN9 6NF",
+   "buyer_town": "Horncastle",
+   "calloff": false,
+   "codes": [
+    "UKF3"
+   ],
+   "contact": {
+    "email": "info@horncastletowncouncil.co.uk",
+    "telephone": "01507 522957"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-08T16:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Scope of work to be undertaken:\nGrass areas to be cut as per map https://shared.xmap.cloud/?map=eaa2f616-7a6d-4633-b3d3-429d92f518cc\nTwelve cuts to take place each year, with two cuts per month from May to August and 1 cut per month in April, September, October and March. Cutting must only to take place if grass requires cutting.\nThe Council may request to add new areas of grass to the plans at any time, and will contact the contractor in writing to request a cost for the additional areas to be cut. Changes will be agreed in writing.\nWorking arrangements:\nGrass cutting shall, in general, be carried out from Monday to Friday between the hours of 7.30am to 6.30pm with minimum inconvenience to the residents and public. The first grass cut of the season to start in April and last cut in March the following year.\nThe grass length shall be no less than 25mm but no longer than 50mm immediately following completion of cutting. No spikes of uncut grass will be permitted.\nGrass margins etc, which cannot be cut by machine, shall be trimmed by hand or mechanical means to the same standard as the main area.\nAny trees or posts in the verges must be strimmed around with care taken to avoid damage to such obstructions and in particular the bark of young trees.\nCut grass shall be deposited evenly across the cut area and not left in windrows. Clippings falling onto any road, driveway or pavement are to be swept up /blown on the day the grass is cut and spread evenly across the previously cut grass area\nStones, litter, small branches and other debris should be cleared from grassed areas before cutting and disposed of off-site by the contractor.\nAll tools, equipment, fuel, transport, rubbish bags, etc will be provided by the contractor.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-08",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cd0c",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 65000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-08",
+   "raw_title": "Cutting of grass verges & amenity areas",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Cutting of grass verges & amenity areas",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-08T10:50:06Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115963-2026",
+   "value": 65000.0
+  },
+  "fts:ocds-h6vhtk-07cd9c": {
+   "areas": [],
+   "buyer": "The Futures Trust",
+   "buyer_code": "UKG33",
+   "buyer_postcode": "CV6 4GL",
+   "buyer_town": "Coventry",
+   "calloff": false,
+   "codes": [
+    "UK"
+   ],
+   "contact": {
+    "email": "s.hossain@thecpc.ac.uk",
+    "telephone": "02476 662 416"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-15T10:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The Futures Trust is looking for a single supplier to provide their Grounds Maintenance services provision.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-08",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cd9c",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 500000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://suppliers.multiquote.com",
+   "postcodes": [],
+   "published": "2026-12-08",
+   "raw_title": "The Futures Trust - Grounds Maintenance",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "The Futures Trust - Grounds Maintenance",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": true,
+   "updated": "2026-12-08T15:09:05Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116206-2026",
+   "value": 500000.0
+  },
+  "fts:ocds-h6vhtk-07cdb2": {
+   "areas": [
+    "wiltshire"
+   ],
+   "buyer": "Royal Artillery Museum",
+   "buyer_code": "UKK15",
+   "buyer_postcode": "SP4 8QT",
+   "buyer_town": "Salisbury",
+   "calloff": false,
+   "codes": [
+    "UKK15"
+   ],
+   "contact": {
+    "email": "info@royalartillerymuseum.com",
+    "name": "Martin Harvey",
+    "telephone": "01980 653333"
+   },
+   "cpv": [
+    "71313400"
+   ],
+   "deadline": "2026-12-22T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The Royal Artillery Museum (RAM) is seeking expressions of interest from suitably qualified and experienced Ecology and Arboricultural consultants for the Guns on the Plain project at Larkhill, Salisbury. The consultant will lead the ecological and arboricultural workstream, including surveys, impact assessment, Biodiversity Net Gain, tree assessment, mitigation, enhancement, planning support and construction-stage compliance.\nThe appointment is intended to cover the Development Phase at RIBA Stages 2 and 3, with potential continuation through RIBA Stages 4 to 7. Progression beyond RIBA Stage 3 will be subject to a successful National Lottery Heritage Fund Delivery Phase application, other funding and approvals, and satisfactory performance.\nFurther details, including the scope of services, are in the Expression of Interest pdf document.",
+   "end": "2031-12-31",
+   "first_seen": "2026-12-08",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cdb2",
+   "lots": [
+    {
+     "end": "2031-12-31",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-02-01",
+     "title": "",
+     "value": 30000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://www.royalartillerymuseum.com/",
+   "postcodes": [],
+   "published": "2026-12-08",
+   "raw_title": "Ecology and Arboriculture Consultant",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-02-01",
+   "status": "open",
+   "title": "Ecology and Arboriculture Consultant",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-08T15:45:26Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116243-2026",
+   "value": 30000.0
   }
  }
 }
