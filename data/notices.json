@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-08",
+ "fetched_to": "2026-12-09",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -1754,6 +1754,53 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/96cd0e76-9529-45e8-904f-38f5965f059c",
    "value": 90000.0
   },
+  "cf:ocds-b5fd17-a307f775-6de8-4d14-ad06-70415f39b744": {
+   "areas": [
+    "east-sussex"
+   ],
+   "buyer": "Seaford Town Council",
+   "buyer_code": "",
+   "buyer_postcode": "BN251HG",
+   "buyer_town": "Seaford",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "projectsandfacilities@seafordtowncouncil.gov.uk"
+   },
+   "cpv": [
+    "77300000"
+   ],
+   "deadline": "2027-01-15T23:59:00Z",
+   "deadline_kind": "bid",
+   "desc": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio.\nThe Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy.\nThe successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance.\nThe Contractor will be expected to deliver the services in a manner that:\nMaintains healthy, thriving, and visually attractive planting at all designated sites throughout the year.\nEnhances the character and appearance of the town through thoughtful planting and seasonal interest.\nDemonstrates horticultural expertise, initiative and a commitment to high standards.\nProtects the environment through responsible and sustainable working practices.\nEnsures the safety of the public, Council staff, and the Contractor's workforce.\nComplies with all relevant legislation, regulations, Town and District Council policies.\nWhere appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators.",
+   "end": "2029-03-31",
+   "first_seen": "2026-12-09",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-a307f775-6de8-4d14-ad06-70415f39b744",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure (below threshold)",
+   "portal": "",
+   "postcodes": [
+    "BN25"
+   ],
+   "published": "2026-12-09",
+   "raw_title": "Seasonal Beds and Planting Contract",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Seasonal Beds and Planting Contract",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-09T14:40:43Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/6d67c2b7-eeca-42cb-b8f4-47792a9e923c",
+   "value": 70000.0
+  },
   "cf:ocds-b5fd17-a6c8e53c-aca4-493d-9a07-b6ec9bbf8c25": {
    "areas": [
     "leicestershire"
@@ -2839,6 +2886,7 @@
    "deadline_kind": "bid",
    "desc": "YHG are looking to appoint suitably qualified providers to deliver pest control services across a portfolio of YHG properties throughout the North West region.\nThis tender has been divided into the 5 geographical Lots: Lot 1 – Cheshire, Lot 2 – Lancashire, Lot 3 – Manchester, Lot 4 – Merseyside, Lot 5 – Wigan & Warrington.\nThe annual Contract Value for each individual Lot is expressed as a range showing the contract values for the routine bait box schedule of works as well as the value including potential ad hoc works and services, which are not guaranteed but are envisioned to be applicable to each Lot.\nLot 1 – Cheshire (£22,500.00 - £31,500.00)\nLot 2 – Lancashire (£18,000.00 - £25,500.00)\nLot 3 – Manchester (£29,000.00 - £40,500.00)\nLot 4 – Merseyside (£36,500.00 - £51,000.00)\nLot 5 – Wigan & Warrington (£29,000.00 - £40,500.00)\nTenderers can apply for up to a maximum of three (3) Lots. The maximum number of Lots able to be awarded to a single supplier will be three (3) Lots. Tenderers may apply for a minimum of 1 Lot and a maximum of 3 Lots. For the avoidance of doubt this means YHG will appoint a minimum of 2 suppliers or a maximum of 5 suppliers for the performance of these services, including any number in between.\nThe contract will be awarded for an initial period of two years, with the option to extend for further periods of 12 months each on 2 occasions, subject to satisfactory performance and business requirements. Therefore, the maximum contract term will be four years.",
    "end": "2029-03-31",
+   "ended_on": "2026-12-09",
    "first_seen": "2026-11-04",
    "framework": false,
    "id": "fts:ocds-h6vhtk-0547c3",
@@ -2895,7 +2943,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-04-01",
-   "status": "open",
+   "status": "cancelled",
    "title": "YHG Pest Control Services",
    "trades": [
     "pest-control"
@@ -13063,7 +13111,7 @@
    "cpv": [
     "77314000"
    ],
-   "deadline": "2026-12-18T12:00:00Z",
+   "deadline": "2027-01-08T12:00:00Z",
    "deadline_kind": "bid",
    "desc": "Hopwood Hall College is looking for a supplier for provision of Grounds Maintenance Services. For more information, please review tender documents.",
    "end": "2030-03-07",
@@ -13085,7 +13133,7 @@
    "method_text": "Open procedure",
    "portal": "https://suppliers.multiquote.com",
    "postcodes": [],
-   "published": "2026-11-20",
+   "published": "2026-12-09",
    "raw_title": "Hopwood Hall College - Provision of Grounds Maintenance Services",
    "regions": [],
    "sme": true,
@@ -13097,8 +13145,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-11-20T12:37:13Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/110140-2026",
+   "updated": "2026-12-09T09:24:05Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116392-2026",
    "value": 425000.0
   },
   "fts:ocds-h6vhtk-07c082": {
@@ -15596,7 +15644,7 @@
     "UKK15"
    ],
    "contact": {
-    "email": "info@royalartillerymuseum.com",
+    "email": "projects@royalartillerymuseum.com",
     "name": "Martin Harvey",
     "telephone": "01980 653333"
    },
@@ -15637,9 +15685,185 @@
     "tree-work"
    ],
    "uk_wide": false,
-   "updated": "2026-12-08T15:45:26Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116243-2026",
+   "updated": "2026-12-08T15:57:51Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116264-2026",
    "value": 30000.0
+  },
+  "fts:ocds-h6vhtk-07ce86": {
+   "areas": [
+    "east-sussex"
+   ],
+   "buyer": "Seaford Town Council",
+   "buyer_code": "UKJ22",
+   "buyer_postcode": "BN25 1HG",
+   "buyer_town": "Seaford",
+   "calloff": false,
+   "codes": [
+    "UK"
+   ],
+   "contact": {
+    "email": "projectsandfacilities@seafordtowncouncil.gov.uk"
+   },
+   "cpv": [
+    "77300000"
+   ],
+   "deadline": "2027-01-15T23:59:59Z",
+   "deadline_kind": "bid",
+   "desc": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio.\nThe Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy.\nThe successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance.\nThe Contractor will be expected to deliver the services in a manner that:\nMaintains healthy, thriving, and visually attractive planting at all designated sites throughout the year.\nEnhances the character and appearance of the town through thoughtful planting and seasonal interest.\nDemonstrates horticultural expertise, initiative and a commitment to high standards.\nProtects the environment through responsible and sustainable working practices.\nEnsures the safety of the public, Council staff, and the Contractor's workforce.\nComplies with all relevant legislation, regulations, Town and District Council policies.\nWhere appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators",
+   "end": "2029-03-31",
+   "first_seen": "2026-12-09",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07ce86",
+   "lots": [
+    {
+     "end": "2029-03-31",
+     "max_end": "2031-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 70000.0
+    }
+   ],
+   "max_end": "2031-03-31",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://www.seafordtowncouncil.gov.uk/",
+   "postcodes": [],
+   "published": "2026-12-09",
+   "raw_title": "Seasonal Beds and Planting",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Seasonal Beds and Planting",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-09T14:32:09Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116655-2026",
+   "value": 70000.0
+  },
+  "fts:ocds-h6vhtk-07ceb7": {
+   "areas": [
+    "buckinghamshire"
+   ],
+   "buyer": "Chesham Bois Parish Council",
+   "buyer_code": "UKJ13",
+   "buyer_postcode": "HP6 5ND",
+   "buyer_town": "Chesham Bois",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "clerk@cheshambois-pc.gov.uk"
+   },
+   "cpv": [
+    "03400000",
+    "77000000"
+   ],
+   "deadline": "2027-01-06T23:59:59Z",
+   "deadline_kind": "bid",
+   "desc": "Tree felling and timber handling, woodland floor management, clear pathways and reuse of felled timber.\nExpressions of interest required within 10 working days. Bidders are advised to survey the area prior to submitting a considered bid.",
+   "end": "2027-03-30",
+   "first_seen": "2026-12-09",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07ceb7",
+   "lots": [
+    {
+     "end": "2027-03-30",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-03-01",
+     "title": "",
+     "value": 42000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-09",
+   "raw_title": "Tree Works",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-03-01",
+   "status": "open",
+   "title": "Tree Works",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-09T15:55:34Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116746-2026",
+   "value": 42000.0
+  },
+  "fts:ocds-h6vhtk-07ceba": {
+   "areas": [
+    "shropshire"
+   ],
+   "buyer": "Borough of Telford & Wrekin",
+   "buyer_code": "UKG21",
+   "buyer_postcode": "TF3 4JA",
+   "buyer_town": "Telford, Shropshire",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "procurement@telford.gov.uk"
+   },
+   "cpv": [
+    "50000000",
+    "77314000"
+   ],
+   "deadline": "2027-01-08T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "The Council is seeking to procure a service to deliver maintenance and improvement works across the Public Rights of Way network within the Borough of Telford & Wrekin.\nThe nature, scope and location of individual works will vary throughout the Contract Period.\nTenderers will therefore be expected to demonstrate a flexible approach and the ability to adapt to the specific requirements of each project while ensuring works are completed safely, efficiently and to the required standard.",
+   "end": "2030-02-28",
+   "first_seen": "2026-12-09",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07ceba",
+   "lots": [
+    {
+     "end": "2030-02-28",
+     "max_end": "2032-02-29",
+     "sme": true,
+     "start": "2027-03-01",
+     "title": "",
+     "value": 1000000.0
+    }
+   ],
+   "max_end": "2032-02-29",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://supplier.in-tend.co.uk/telford/home",
+   "postcodes": [],
+   "published": "2026-12-09",
+   "raw_title": "Public Rights of Way Improvements and Maintenance",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-03-01",
+   "status": "open",
+   "title": "Public Rights of Way Improvements and Maintenance",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-09T15:58:19Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116751-2026",
+   "value": 1000000.0
   }
  }
 }
