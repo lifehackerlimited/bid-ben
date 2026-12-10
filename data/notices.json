@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-09",
+ "fetched_to": "2026-12-10",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -652,6 +652,55 @@
    "updated": "2026-10-12T16:25:50+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/94f3087a-9077-493c-aac3-5b67f856fa17",
    "value": 57000.0
+  },
+  "cf:ocds-b5fd17-48031ed5-506c-48a3-b7f5-81e606292f3b": {
+   "areas": [
+    "gloucestershire"
+   ],
+   "buyer": "Brockworth Parish Council",
+   "buyer_code": "",
+   "buyer_postcode": "GL34ET",
+   "buyer_town": "Gloucester",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "clerk@brockworth-pc.gov.uk",
+    "name": "Lianne Eve",
+    "telephone": "01452863123"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-28T09:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Brockworth Parish Council invites tenders for the grounds maintenance of a range of sites in Brockworth, Gloucestershire, for a three-year period commencing on 1 April 2027 and ending on 31 March 2030.\nThe works principally comprise grass cutting, hedge cutting and the associated maintenance of parks, playing fields, football pitches, play areas, the cemetery, highway verges, embankments, amenity land and other green spaces within the parish.\nTenderers are asked to read all parts of this document carefully before submitting a tender. The Conditions of Contract and Specification set out the requirements and standards expected of the successful contractor.\nThe Council may award the contract to one contractor or may divide the work between more than one contractor, including by individual site or groups of sites. Tenderers should therefore provide a separate price for each site as requested in the Form of Tender.\nContract period\nThe contract will run for three years:\n• Year 1: 1 April 2027 to 31 March 2028.\n• Year 2: 1 April 2028 to 31 March 2029.\n• Year 3: 1 April 2029 to 31 March 2030.\nTenderers must provide a separate price for each contract year and each site. Tenderers may allow for anticipated increases in their operating costs when pricing Years 2 and 3. Once submitted and accepted, the price for each individual contract year will remain fixed for that year and will not be subject to further adjustment during that year.\nCompleting the Form of Tender\nTenderers must ensure that their tender is carefully calculated with reference to the full tender document, including the Conditions of Contract and Specification.\nThe Form of Tender must be completed in full, signed and dated by a person authorised to submit the tender on behalf of the tenderer.\nTenderers must:\n• Enter a price for each site for each of the three contract years.\n• Provide the three-year total for each site.\n• Provide a separate rate for an additional cut of the football pitches, as described in Clause 14.2 of the Specification.\n• Confirm that all staff employed to work on the contract will be paid a living wage.\n• Enclose evidence of public liability insurance of at least £5 million and employers' liability insurance.\n• Enclose two references from previous or current clients for whom the tenderer has undertaken relevant grounds maintenance or similar work.\nThe Council intends to contact all r",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-10",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-48031ed5-506c-48a3-b7f5-81e606292f3b",
+   "lots": [],
+   "max_end": "",
+   "method": "limited",
+   "method_text": "Competitive quotation (below threshold)",
+   "portal": "",
+   "postcodes": [
+    "GL3 4ET"
+   ],
+   "published": "2026-12-10",
+   "raw_title": "Grounds Maintenance Contract 2027-2030",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Grounds Maintenance Contract 2027-2030",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-10T13:20:54Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/772cf0ac-ed28-499c-a9c0-938d833f9db0",
+   "value": 65000.0
   },
   "cf:ocds-b5fd17-49efcc3c-8968-4fcf-ab42-a9c52b83b150": {
    "areas": [
@@ -1999,6 +2048,54 @@
    "updated": "2026-10-23T13:15:06+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/3826b6b3-bc90-4606-bb07-ce9d421deccf",
    "value": 2205603.3
+  },
+  "cf:ocds-b5fd17-ae61228f-8d96-4b37-a03a-dd473090074c": {
+   "areas": [
+    "essex"
+   ],
+   "buyer": "Clearsprings Group (Ready Homes)",
+   "buyer_code": "",
+   "buyer_postcode": "SS6 7XJ",
+   "buyer_town": "Rayleigh",
+   "calloff": false,
+   "codes": [
+    "South West"
+   ],
+   "contact": {
+    "email": "crhtenders@clearsprings.co.uk",
+    "telephone": "+44000000000"
+   },
+   "cpv": [
+    "90911100"
+   ],
+   "deadline": "2027-01-15T00:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Regency Hall is a 99 bedroom self-contained property in Cheltenham. The building comprises: •Ground Floor.. One Security Office, One Welfare Office, Plant Room, Laundry Room, Comms Room, Services Room. •99 ensuite bedrooms spread across 4 floors; •Each floor includes 3 kitchen units spaces for food preparation equipped with cooking appliances; •Floor 5 - Self-contained warden's flat connected by one staircase , one lift and a plant room.",
+   "end": "2028-12-31",
+   "first_seen": "2026-12-10",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-ae61228f-8d96-4b37-a03a-dd473090074c",
+   "lots": [],
+   "max_end": "",
+   "method": "",
+   "method_text": "",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-10",
+   "raw_title": "Accommodation Cleaning - Regency Hall",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-02-22",
+   "status": "open",
+   "title": "Accommodation Cleaning - Regency Hall",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-10T14:10:02Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/391faed5-4417-4d64-a3c7-c1a21c3d5fab",
+   "value": null
   },
   "cf:ocds-b5fd17-b52efa2b-a940-4304-a4b2-9b83003e7313": {
    "areas": [
@@ -13623,6 +13720,7 @@
    "deadline_kind": "bid",
    "desc": "The Council is seeking bids for the undertaking of cleaning, preparation and protective sealing of the concrete surfaces at Newquay Skatepark, Newquay, Cornwall.\nThe purpose of the works is to improve the appearance of the skatepark, remove biological contamination and surface soiling, and provide a protective concrete sealer to enhance durability and reduce future contamination.\nThe Contractor shall allow for all labour, plant, materials, access equipment, traffic/pedestrian management, waste disposal, health and safety measures, and supervision necessary to complete the works.",
    "end": "2027-04-30",
+   "ended_on": "2026-12-10",
    "first_seen": "2026-11-23",
    "framework": false,
    "id": "fts:ocds-h6vhtk-07c155",
@@ -13647,7 +13745,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-04-19",
-   "status": "open",
+   "status": "cancelled",
    "title": "Cleaning and Sealing of Concrete Waves Skatepark",
    "trades": [
     "cleaning"
@@ -13826,7 +13924,7 @@
    "method_text": "Open procedure",
    "portal": "",
    "postcodes": [],
-   "published": "2026-12-04",
+   "published": "2026-12-10",
    "raw_title": "Public Conveniences Cleaning and Securing Services Contract",
    "regions": [],
    "sme": true,
@@ -13838,8 +13936,8 @@
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-12-04T15:47:42Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/115303-2026",
+   "updated": "2026-12-10T16:49:38Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117318-2026",
    "value": 475000.0
   },
   "fts:ocds-h6vhtk-07c2b5": {
@@ -13886,7 +13984,7 @@
    "method_text": "Open procedure",
    "portal": "https://www.mytenders.co.uk/",
    "postcodes": [],
-   "published": "2026-11-27",
+   "published": "2026-12-10",
    "raw_title": "Trowbridge Town Council Grounds Maintenance and Street Cleansing",
    "regions": [],
    "sme": true,
@@ -13898,8 +13996,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-11-27T13:46:08Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/112617-2026",
+   "updated": "2026-12-10T08:45:46Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116867-2026",
    "value": 6500000.0
   },
   "fts:ocds-h6vhtk-07c33a": {
@@ -15307,7 +15405,7 @@
    "cpv": [
     "77314000"
    ],
-   "deadline": "2027-01-30T12:00:00Z",
+   "deadline": "2027-01-31T12:00:00Z",
    "deadline_kind": "bid",
    "desc": "Roade Parish Council invites quotations from suitably qualified and experienced contractors for grass cutting and associated grounds maintenance within Roade.\nThe contract will run for three years, from 1 April 2027 to 31 March 2030.\nThe six areas covered are identified on the accompanying contract map:\nRoade Village Verges\nChurchcroft Play Area\nRoade Cemetery\nCemetery Extension\nMemorial Green\nRecreation Ground\nGrass cutting and scheduling\nA guaranteed minimum of 12 cuts per season for each of the six areas is required throughout the contract. Cuts will normally be scheduled at approximately twice monthly during the main growing season, as determined by the Parish Council.\nContractors should avoid undertaking work on Tuesdays wherever reasonably practicable, as this is the village's scheduled bin collection day. Where Tuesday working is unavoidable, the contractor must liaise with the Parish Clerk in advance to agree arrangements.\nThe Council reserves the right to determine the timing, allocation and nature of work within the contract. Where grass cutting is unnecessary or unsuitable due to weather or ground conditions, the Council may instruct alternative tasks, including strimming, hedge and shrub maintenance, weed control, leaf clearance and litter removal. All alternative work must be agreed with the Parish Clerk and remain within the contract scope.\nWork may be postponed or rescheduled where conditions are unsuitable. No payment will be made for work not undertaken.\nTender pricing\nTenderers must submit a quotation covering all three financial years (2027/28, 2028/29 and 2029/30), including:\nA price for additional individual cuts for each of the six areas.\nAny other pricing information requested in the tender quotation document.\nAnnual prices must be fixed and remain unchanged throughout the contract.\nAll work must comply with this specification and be completed to the satisfaction of Roade Parish Council. The Council reserves the right to terminate the contract by giving one month's written notice.\nAreas and maintenance requirements\n1. Roade Village Verges\nMinimum 12 cuts per season, using a suitable rotary or mulching mower, normally to approximately 30mm.\nStrim around hedge bottoms, street furniture and lighting columns.\nTreat around tree bases using an appropriate approved method three times annually to prevent strimmer damage.\nAvoid damage to trees,",
    "end": "2030-03-31",
@@ -15329,7 +15427,7 @@
    "method_text": "Below threshold - open competition",
    "portal": "",
    "postcodes": [],
-   "published": "2026-12-07",
+   "published": "2026-12-10",
    "raw_title": "Grass Cutting and Grounds Maintenance Tender - Roade Village",
    "regions": [],
    "sme": true,
@@ -15341,8 +15439,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-07T15:59:00Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/115763-2026",
+   "updated": "2026-12-10T08:11:12Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116852-2026",
    "value": 28000.0
   },
   "fts:ocds-h6vhtk-07cccb": {
@@ -15864,6 +15962,61 @@
    "updated": "2026-12-09T15:58:19Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/116751-2026",
    "value": 1000000.0
+  },
+  "fts:ocds-h6vhtk-07cfbe": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "British Council",
+   "buyer_code": "UKI41",
+   "buyer_postcode": "E20 1JQ",
+   "buyer_town": "London",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "Rajiv.Gupta1@britishcouncil.org",
+    "name": "Rajiv Gupta"
+   },
+   "cpv": [
+    "90910000"
+   ],
+   "deadline": "2027-01-06T10:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "ITT1036905 Housekeeping cleaning Services for Vietnam Hoi Chi Min & Hanoi. 2.1 The project intends to appoint a supplier under a service contract to provide Housekeeping cleaning Services for its offices and teaching centres in Ho Chi Minh City & Hanoi.",
+   "end": "2031-03-31",
+   "first_seen": "2026-12-10",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07cfbe",
+   "lots": [
+    {
+     "end": "2031-03-31",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 304000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://tap.tcsapps.com/tap2/#/bc-supplier-registration",
+   "postcodes": [],
+   "published": "2026-12-10",
+   "raw_title": "Housekeeping cleaning Services for Vietnam HCMN & Hanoi",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Housekeeping cleaning Services for Vietnam HCMN & Hanoi",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-10T15:33:36Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117250-2026",
+   "value": 304000.0
   }
  }
 }
