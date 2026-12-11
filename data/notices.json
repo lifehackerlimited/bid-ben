@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-10",
+ "fetched_to": "2026-12-11",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -1846,7 +1846,7 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-09T14:40:43Z",
+   "updated": "2026-12-11T10:20:45Z",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/6d67c2b7-eeca-42cb-b8f4-47792a9e923c",
    "value": 70000.0
   },
@@ -2396,6 +2396,57 @@
    "uk_wide": false,
    "updated": "2026-12-07T15:13:45Z",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/90454d77-5128-43a8-8e53-2a10c727c0df",
+   "value": 90000.0
+  },
+  "cf:ocds-b5fd17-db8046e9-c59e-46c4-aa3c-34c5b05c0741": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "London Borough of Haringey",
+   "buyer_code": "",
+   "buyer_postcode": "N22 7TY",
+   "buyer_town": "London",
+   "calloff": true,
+   "codes": [
+    "London"
+   ],
+   "contact": {
+    "email": "lcp@haringey.gov.uk",
+    "name": "Pui Yi Lee",
+    "telephone": "07837073563"
+   },
+   "cpv": [
+    "71000000"
+   ],
+   "deadline": "2027-01-14T11:10:53Z",
+   "deadline_kind": "bid",
+   "desc": "DSP1 1450 - Duckett and Green Gate Common Tree Works\\r\nAdditional information:\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "end": "2027-03-03",
+   "first_seen": "2026-12-11",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-db8046e9-c59e-46c4-aa3c-34c5b05c0741",
+   "lots": [],
+   "max_end": "",
+   "method": "selective",
+   "method_text": "Call-off from a dynamic purchasing system",
+   "portal": "",
+   "postcodes": [
+    "N22 7TY"
+   ],
+   "published": "2026-12-11",
+   "raw_title": "DSP1 1450 - Duckett and Green Gate Common Tree Works",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-02-01",
+   "status": "open",
+   "title": "DSP1 1450 - Duckett and Green Gate Common Tree Works",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-11T11:36:12Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a97fbdef-00f4-4115-92c9-254d73c86b31",
    "value": 90000.0
   },
   "cf:ocds-b5fd17-ea5fd546-8076-4d49-9682-066ccec51028": {
@@ -8718,6 +8769,7 @@
    "deadline_kind": "bid",
    "desc": "South Hams District Council and West Devon Borough councils are local authorities in Devon, England. They are responsible for delivering a wide range of public services to residents across a largely rural and coastal area. The council focuses on maintaining high-quality services such as waste collection, planning, housing, and environmental protection. It places strong emphasis on sustainability, community empowerment, and digital inclusion, aiming to support both economic growth and environmental stewardship.\nFollowing the end of the Council's current cleaning contract which is due to expire March 31st 2027, the Council is inviting tenders to bid on a new contract for this going forward.",
    "end": "2029-03-31",
+   "ended_on": "2026-12-11",
    "first_seen": "2026-10-19",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078b1b",
@@ -8742,7 +8794,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-04-01",
-   "status": "open",
+   "status": "awarded",
    "title": "SHWD Cleaning",
    "trades": [
     "cleaning"
@@ -9233,6 +9285,7 @@
    "deadline_kind": "bid",
    "desc": "St Helens Council is looking for a potential contractor to provide rates for the supply of vehicle chassis, body & ancillary equipment steam cleaning services.\nA definitive forecast of future vehicle cleaning requirements cannot be supplied. The Council cannot guarantee the number of requests suppliers may or may not receive, but a list of approximate wash types is included within the pricing schedule document.\nThe Council has a diverse fleet of approximately 200 vehicles ranging from cars to 32,000 kg roll on / off vehicles, 25 plus refuse collection vehicles with another 25 plus recycling collection vehicles, coach built adapted buses to tractors and many more.\nApproximately 80 of these vehicles require around 6 steam cleans per year.\nNormal working hours for most of the fleet are Monday to Friday 6.00am to 6pm, although due to the nature of the various services some weekend and bank holiday work is undertaken. Whilst most vehicles can be made available during these periods some will need to be completed either after 6pm or at weekends.\nThe vehicles will need to be washed at Hardshaw Brook Depot WA9 1JR, the depot is open 24hours 365(6) days per year and access arrangements both during and outside normal working hours are via the depot security barrier.\nVehicle cleaning will take place in the designated vehicle wash bay area, and the successful provider will be responsible for keeping this area clean, along with the vehicle wash ramp and wash ramp recessed area.",
    "end": "2030-01-03",
+   "ended_on": "2026-12-11",
    "first_seen": "2026-10-20",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078c3b",
@@ -9257,7 +9310,7 @@
    "sme": false,
    "src": "fts",
    "start": "2027-01-04",
-   "status": "open",
+   "status": "cancelled",
    "title": "Vehicle Wash Cleaning Contract",
    "trades": [
     "cleaning"
@@ -15805,7 +15858,7 @@
    "cpv": [
     "77300000"
    ],
-   "deadline": "2027-01-15T23:59:59Z",
+   "deadline": "2027-01-15T23:59:00Z",
    "deadline_kind": "bid",
    "desc": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio.\nThe Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy.\nThe successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance.\nThe Contractor will be expected to deliver the services in a manner that:\nMaintains healthy, thriving, and visually attractive planting at all designated sites throughout the year.\nEnhances the character and appearance of the town through thoughtful planting and seasonal interest.\nDemonstrates horticultural expertise, initiative and a commitment to high standards.\nProtects the environment through responsible and sustainable working practices.\nEnsures the safety of the public, Council staff, and the Contractor's workforce.\nComplies with all relevant legislation, regulations, Town and District Council policies.\nWhere appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators",
    "end": "2029-03-31",
@@ -15827,7 +15880,7 @@
    "method_text": "Below threshold - open competition",
    "portal": "https://www.seafordtowncouncil.gov.uk/",
    "postcodes": [],
-   "published": "2026-12-09",
+   "published": "2026-12-11",
    "raw_title": "Seasonal Beds and Planting",
    "regions": [],
    "sme": true,
@@ -15839,8 +15892,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-09T14:32:09Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116655-2026",
+   "updated": "2026-12-11T10:19:21Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117446-2026",
    "value": 70000.0
   },
   "fts:ocds-h6vhtk-07ceb7": {

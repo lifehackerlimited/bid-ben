@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "threshold": 85,
  "new_days": 3,
  "site": "https://bidben.betttech.co.uk",
@@ -152,6 +152,49 @@
    "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
   },
   {
+   "id": "fts:ocds-h6vhtk-07ce86",
+   "key": "seasonal beds and planting|seaford town council",
+   "score": 100,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a parish or town council, the easiest first public contract",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Seasonal Beds and Planting",
+   "buyer": "Seaford Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117446-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "east-sussex"
+   ],
+   "regions": [],
+   "covers": [
+    "east-sussex"
+   ],
+   "place": "Seaford, East Sussex",
+   "what": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio.",
+   "value": "£70,000 over 2 years (about £35k a year)",
+   "value_gbp": 70000.0,
+   "deadline": "2027-01-15T23:59:00+00:00",
+   "deadline_text": "Fri 15 Jan",
+   "deadline_kind": "bid",
+   "published": "2026-12-11",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
+  },
+  {
    "id": "cf:ocds-b5fd17-a307f775-6de8-4d14-ad06-70415f39b744",
    "key": "seasonal beds and planting contract|seaford town council",
    "score": 100,
@@ -187,49 +230,6 @@
    "value": "£70,000 over 2 years (about £35k a year)",
    "value_gbp": 70000.0,
    "deadline": "2027-01-15T23:59:00+00:00",
-   "deadline_text": "Fri 15 Jan",
-   "deadline_kind": "bid",
-   "published": "2026-12-09",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
-  },
-  {
-   "id": "fts:ocds-h6vhtk-07ce86",
-   "key": "seasonal beds and planting|seaford town council",
-   "score": 100,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a parish or town council, the easiest first public contract",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Seasonal Beds and Planting",
-   "buyer": "Seaford Town Council",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116655-2026",
-   "trades": [
-    "grounds-maintenance"
-   ],
-   "trade_names": [
-    "Grounds maintenance"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "east-sussex"
-   ],
-   "regions": [],
-   "covers": [
-    "east-sussex"
-   ],
-   "place": "Seaford, East Sussex",
-   "what": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio.",
-   "value": "£70,000 over 2 years (about £35k a year)",
-   "value_gbp": 70000.0,
-   "deadline": "2027-01-15T23:59:59+00:00",
    "deadline_text": "Fri 15 Jan",
    "deadline_kind": "bid",
    "published": "2026-12-09",
