@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-11",
+ "fetched_to": "2026-12-12",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -16070,6 +16070,120 @@
    "updated": "2026-12-10T15:33:36Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/117250-2026",
    "value": 304000.0
+  },
+  "fts:ocds-h6vhtk-07d11d": {
+   "areas": [
+    "hertfordshire"
+   ],
+   "buyer": "Yavneh College (RM&C)",
+   "buyer_code": "UKH23",
+   "buyer_postcode": "WD6 1HL",
+   "buyer_town": "Borehamwood",
+   "calloff": false,
+   "codes": [
+    "UKH23"
+   ],
+   "contact": {
+    "email": "businessmanager@yavnehcollege.org"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-06T13:00:00+00:00",
+   "deadline_kind": "interest",
+   "desc": "Yavneh College is located in Borehamwood and is putting its cleaning contract out to tender with a contract start date of 1st May 2027.",
+   "end": "2030-04-30",
+   "first_seen": "2026-12-12",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d11d",
+   "lots": [
+    {
+     "end": "2030-04-30",
+     "max_end": "2032-04-30",
+     "sme": true,
+     "start": "2027-05-01",
+     "title": "",
+     "value": null
+    }
+   ],
+   "max_end": "2032-04-30",
+   "method": "selective",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://www.mytenders.co.uk",
+   "postcodes": [],
+   "published": "2026-12-12",
+   "raw_title": "Yavneh College Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-05-01",
+   "status": "open",
+   "title": "Yavneh College Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-12T11:35:09Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117876-2026",
+   "value": null
+  },
+  "fts:ocds-h6vhtk-07d11f": {
+   "areas": [
+    "essex"
+   ],
+   "buyer": "Maldon Town Council",
+   "buyer_code": "UKH36",
+   "buyer_postcode": "CM9 4RL",
+   "buyer_town": "Maldon",
+   "calloff": false,
+   "codes": [
+    "UKH"
+   ],
+   "contact": {
+    "email": "environment@maldontowncouncil.gov.uk",
+    "name": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+    "telephone": "01621857373"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-15T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging baskets, mangers, troughs, tubs and fixed planters.\n- Maintenance of 21 High Street perennial planters and the two-tiered Maldon Town Sign.\n- Protection of heritage assets, promotion of biodiversity and implementation of environmentally sustainable grounds maintenance practices.\nThe procurement comprises a single contract with two award scenarios:\n**Scenario A - Core Services Only**\nMaintenance of the sites and assets identified as Core Services within the tender documentation.\n**Scenario B - Core Services plus Optional Managed Areas**\nCore Services together with additional maintenance activities on the Poets Estate and Managed Grass Verges and Open Spaces currently maintained by the Town Council under existing arrangements.\nTenderers are required to submit prices for both scenarios, with separate pricing for the Core Services and Optional Managed Areas as specified in the Pricing Workbook.\nThe inclusion of the Optional Managed Areas in the final contract is subject to satisfactory written arrangements being secured for full funding of the associated maintenance costs. The Council reserves the right to award the contract under either scenario. The final scope will be determined prior to contract award, independently of the relative ranking of tenderers.\nTenders will be evaluated to identify the Most Advantageous Tender, based on 60% price and 40% quality, in accordance with the published evaluation methodology.\nFull details of the service requirements, locations, quantities, maintenance frequencies, contractual conditions and tender submission arrangements are provided in th",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-12",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d11f",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 315000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://www.maldontowncouncil.gov.uk/",
+   "postcodes": [],
+   "published": "2026-12-12",
+   "raw_title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-12T15:37:13Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117878-2026",
+   "value": 315000.0
   }
  }
 }
