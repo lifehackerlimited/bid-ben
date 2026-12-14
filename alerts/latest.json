@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12",
+ "built": "2026-12-14",
  "threshold": 85,
  "new_days": 3,
  "site": "https://bidben.betttech.co.uk",
@@ -66,49 +66,6 @@
  },
  "alerts": [
   {
-   "id": "fts:ocds-h6vhtk-07ceb7",
-   "key": "tree works|chesham bois parish council",
-   "score": 100,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a parish or town council, the easiest first public contract",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Tree Works",
-   "buyer": "Chesham Bois Parish Council",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116746-2026",
-   "trades": [
-    "tree-work"
-   ],
-   "trade_names": [
-    "Tree work"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "buckinghamshire"
-   ],
-   "regions": [],
-   "covers": [
-    "buckinghamshire"
-   ],
-   "place": "Chesham Bois, Buckinghamshire",
-   "what": "Tree felling and timber handling, woodland floor management, clear pathways and reuse of felled timber. Expressions of interest required within 10 working days. Bidders are advised to survey the area prior to submitting a considered bid.",
-   "value": "£42,000",
-   "value_gbp": 42000.0,
-   "deadline": "2027-01-06T23:59:59+00:00",
-   "deadline_text": "Wed 6 Jan",
-   "deadline_kind": "bid",
-   "published": "2026-12-09",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
-  },
-  {
    "id": "fts:ocds-h6vhtk-07ce86",
    "key": "seasonal beds and planting|seaford town council",
    "score": 100,
@@ -147,135 +104,6 @@
    "deadline_text": "Fri 15 Jan",
    "deadline_kind": "bid",
    "published": "2026-12-11",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
-  },
-  {
-   "id": "cf:ocds-b5fd17-a307f775-6de8-4d14-ad06-70415f39b744",
-   "key": "seasonal beds and planting contract|seaford town council",
-   "score": 100,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a parish or town council, the easiest first public contract",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Seasonal Beds and Planting Contract",
-   "buyer": "Seaford Town Council",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/6d67c2b7-eeca-42cb-b8f4-47792a9e923c",
-   "trades": [
-    "grounds-maintenance"
-   ],
-   "trade_names": [
-    "Grounds maintenance"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "east-sussex"
-   ],
-   "regions": [],
-   "covers": [
-    "east-sussex"
-   ],
-   "place": "Seaford, East Sussex",
-   "what": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio.",
-   "value": "£70,000 over 2 years (about £35k a year)",
-   "value_gbp": 70000.0,
-   "deadline": "2027-01-15T23:59:00+00:00",
-   "deadline_text": "Fri 15 Jan",
-   "deadline_kind": "bid",
-   "published": "2026-12-09",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
-  },
-  {
-   "id": "cf:ocds-b5fd17-48031ed5-506c-48a3-b7f5-81e606292f3b",
-   "key": "grounds maintenance contract 2027 2030|brockworth parish council",
-   "score": 100,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a parish or town council, the easiest first public contract",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Grounds Maintenance Contract 2027-2030",
-   "buyer": "Brockworth Parish Council",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/772cf0ac-ed28-499c-a9c0-938d833f9db0",
-   "trades": [
-    "grounds-maintenance"
-   ],
-   "trade_names": [
-    "Grounds maintenance"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "gloucestershire"
-   ],
-   "regions": [],
-   "covers": [
-    "gloucestershire"
-   ],
-   "place": "Gloucestershire",
-   "what": "Brockworth Parish Council invites tenders for the grounds maintenance of a range of sites in Brockworth, Gloucestershire, for a three-year period commencing on 1 April 2027 and ending on 31 March 2030.",
-   "value": "£65,000 over 3 years (about £22k a year)",
-   "value_gbp": 65000.0,
-   "deadline": "2027-01-28T09:00:00+00:00",
-   "deadline_text": "Thu 28 Jan, 09:00",
-   "deadline_kind": "bid",
-   "published": "2026-12-10",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
-  },
-  {
-   "id": "fts:ocds-h6vhtk-07cca0",
-   "key": "grass cutting and grounds maintenance tender roade village|roade parish council",
-   "score": 100,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a parish or town council, the easiest first public contract",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Grass Cutting and Grounds Maintenance Tender - Roade Village",
-   "buyer": "Roade Parish Council",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116852-2026",
-   "trades": [
-    "grounds-maintenance"
-   ],
-   "trade_names": [
-    "Grounds maintenance"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "northamptonshire"
-   ],
-   "regions": [],
-   "covers": [
-    "northamptonshire"
-   ],
-   "place": "Northamptonshire",
-   "what": "Roade Parish Council invites quotations from suitably qualified and experienced contractors for grass cutting and associated grounds maintenance within Roade. The contract will run for three years, from 1 April 2027 to 31 March 2030.",
-   "value": "£28,000 over 3 years (about £9k a year)",
-   "value_gbp": 28000.0,
-   "deadline": "2027-01-31T12:00:00+00:00",
-   "deadline_text": "Sun 31 Jan, 12:00",
-   "deadline_kind": "bid",
-   "published": "2026-12-10",
    "sme": true,
    "note_label": "Our view",
    "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
