@@ -107,6 +107,267 @@
    "sme": true,
    "note_label": "Our view",
    "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d1f9",
+   "key": "cannock chase council tree planting winter 2026 27|cannock chase district council",
+   "score": 90,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a local public body",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Cannock Chase Council Tree Planting - Winter 2026-27",
+   "buyer": "Cannock Chase District Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118261-2026",
+   "trades": [
+    "grounds-maintenance",
+    "tree-work"
+   ],
+   "trade_names": [
+    "Grounds maintenance",
+    "Tree work"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "staffordshire"
+   ],
+   "regions": [],
+   "covers": [
+    "staffordshire"
+   ],
+   "place": "Cannock, Staffordshire",
+   "what": "Cannock Chase Council is seeking a suitable contractor to plant a total of 230 trees, split across 34 sites throughout the district on Council owned land.",
+   "value": "£30,000 over 2 months",
+   "value_gbp": 30000.0,
+   "deadline": "2027-01-04T12:00:00+00:00",
+   "deadline_text": "Mon 4 Jan, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-14",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d1a3",
+   "key": "witley house landscape improvement works|south london and maudsley nhs foundation trust",
+   "score": 90,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a local public body",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Witley House Landscape Improvement Works",
+   "buyer": "South London and Maudsley NHS Foundation Trust",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118120-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "london"
+   ],
+   "regions": [],
+   "covers": [
+    "london"
+   ],
+   "place": "Beckenham, London",
+   "what": "To develop a friendly sensory landscape that provide safe and therapeutic environment that cater for improved patient care and experience.",
+   "value": "£120,000 over 2 months",
+   "value_gbp": 120000.0,
+   "deadline": "2027-01-11T12:00:00+00:00",
+   "deadline_text": "Mon 11 Jan, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-14",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d20d",
+   "key": "communal cleaning|ashfield district council",
+   "score": 90,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a local public body",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Communal Cleaning",
+   "buyer": "Ashfield District Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118293-2026",
+   "trades": [
+    "cleaning"
+   ],
+   "trade_names": [
+    "Cleaning"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "nottinghamshire"
+   ],
+   "regions": [],
+   "covers": [
+    "nottinghamshire"
+   ],
+   "place": "Kirkby in Ashfield, Nottinghamshire",
+   "what": "Nottinghamshire County Council on behalf of Ashfield District Council is seeking to form a contract with one Contractor to undertake the cleaning to communal areas as per schedule of rates, each site is required to be cleaned each month, all sites are owned by Ashfield District…",
+   "value": "£200,000 over 3 years (about £67k a year)",
+   "value_gbp": 200000.0,
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline_text": "Fri 15 Jan, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-14",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-079242",
+   "key": "bradford crematoria landscape maintenance|city of bradford metropolitan district council",
+   "score": 90,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a local public body",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Bradford Crematoria - Landscape Maintenance",
+   "buyer": "City of Bradford Metropolitan District Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118096-2026",
+   "trades": [
+    "grounds-maintenance",
+    "tree-work"
+   ],
+   "trade_names": [
+    "Grounds maintenance",
+    "Tree work"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "west-yorkshire"
+   ],
+   "regions": [],
+   "covers": [
+    "west-yorkshire"
+   ],
+   "place": "Bradford, West Yorkshire",
+   "what": "Grounds maintenance work to maintain a quality first impression of the crematories sites in Bradford District Council.",
+   "value": "£120,000 over 3 years (about £40k a year)",
+   "value_gbp": 120000.0,
+   "deadline": "2027-01-15T23:00:00+00:00",
+   "deadline_text": "Fri 15 Jan, 23:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-14",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d17f",
+   "key": "grounds maintenance|the police and crime commissioner for northumbria",
+   "score": 90,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a local public body",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Grounds Maintenance",
+   "buyer": "The Police and Crime Commissioner for Northumbria",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118061-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "tyne-and-wear"
+   ],
+   "regions": [],
+   "covers": [
+    "tyne-and-wear"
+   ],
+   "place": "Newcastle, Tyne and Wear",
+   "what": "Northumbria Police (\"the Employer\") is seeking to appoint a Contractor to provide planned and reactive Grounds Maintenance Services across its property portfolio.",
+   "value": "£210,000 over 3 years (about £70k a year)",
+   "value_gbp": 210000.0,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "deadline_text": "Fri 29 Jan, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-14",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d224",
+   "key": "grounds maintenance grass cutting pruning weed control|hillhead housing association 2000",
+   "score": 85,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a housing provider",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
+   "buyer": "Hillhead Housing Association 2000",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "glasgow-and-lanarkshire"
+   ],
+   "regions": [],
+   "covers": [
+    "glasgow-and-lanarkshire"
+   ],
+   "place": "Kirkintilloch, Glasgow and Lanarkshire",
+   "what": "Grass cutting of open spaces and private gardens, hedge and shrub cut/prune and weed control",
+   "value": "£140,000",
+   "value_gbp": 140000.0,
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline_text": "Fri 22 Jan, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-14",
+   "sme": false,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
   }
  ]
 }

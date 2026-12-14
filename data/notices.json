@@ -2296,6 +2296,55 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/7bfcf80b-3ad4-4676-a528-b12b9af5160d",
    "value": 90000.0
   },
+  "cf:ocds-b5fd17-cafe8a3b-d375-41b8-8e0f-61ec25cc4018": {
+   "areas": [
+    "greater-manchester"
+   ],
+   "buyer": "The Co-operative Academy of Manchester",
+   "buyer_code": "",
+   "buyer_postcode": "M60 0AG",
+   "buyer_town": "Manchester",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "support@multiquote.com",
+    "name": "Jonathan Whittle",
+    "telephone": "0151 482 9230"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2027-01-25T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Cleaning tender for Co-op Academies;\nBeckfield (Bradford)\nPrinceville (Bradford)\nPriesthorpe (Leeds)\nSouthfield 6th Form (Bradford)\nTo access this competition:\nRegistered:\nLogin to https://suppliers.multiquote.com and view the opportunity CA18692.\nNot registered:\nVisit https://suppliers.multiquote.com then register and quote CA18692 as the reason for registration.\nAny queries please contact MultiQuote on 020 3920 8054.",
+   "end": "2029-10-16",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-cafe8a3b-d375-41b8-8e0f-61ec25cc4018",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "",
+   "postcodes": [
+    "M60 0AG"
+   ],
+   "published": "2026-12-14",
+   "raw_title": "CA18692 - Co-op Academies Trust - Cleaning tender for 4 schools",
+   "regions": [],
+   "sme": true,
+   "src": "cf",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Co-op Academies Trust - Cleaning tender for 4 schools",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T17:12:09Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c8e9d830-cb5f-4768-b27f-e3daa30a9561",
+   "value": 900000.0
+  },
   "cf:ocds-b5fd17-cbb69f9b-991f-49c4-b1d7-d43842c34d07": {
    "areas": [
     "london"
@@ -4657,6 +4706,7 @@
    "deadline_kind": "bid",
    "desc": "Grounds Maintenance services for WMFRA 2026 - 2030",
    "end": "2028-11-30",
+   "ended_on": "2026-12-14",
    "first_seen": "2026-10-02",
    "framework": false,
    "id": "fts:ocds-h6vhtk-0774cc",
@@ -4681,7 +4731,7 @@
    "sme": false,
    "src": "fts",
    "start": "2026-12-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Grounds Maintenance at WMFRA Sites 2026 - 2030",
    "trades": [
     "grounds-maintenance"
@@ -8595,6 +8645,7 @@
    "deadline_kind": "bid",
    "desc": "Norse Grounds, a trading division of Norse Eastern Ltd undertake a programme of routine ground maintenance including grass cutting services in the Norwich area. Norse Grounds are seeking suitably qualified bids for the supply Grass cutting services.",
    "end": "2028-02-29",
+   "ended_on": "2026-12-14",
    "first_seen": "2026-10-19",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078abe",
@@ -8619,7 +8670,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-02-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Norwich City Verges Mowing 2026",
    "trades": [
     "grounds-maintenance"
@@ -9342,6 +9393,7 @@
    "deadline_kind": "bid",
    "desc": "North West Leicestershire District Council is seeking to appoint a suitably qualified Supplier to provide a service to help keep North West Leicestershire district free from pests. It will be used to support the in-house service which is provided by 1 part-time member of staff that carries out approximately 20 treatment visits per week.",
    "end": "2028-11-30",
+   "ended_on": "2026-12-14",
    "first_seen": "2026-10-20",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078c3d",
@@ -9366,7 +9418,7 @@
    "sme": true,
    "src": "fts",
    "start": "2026-12-01",
-   "status": "open",
+   "status": "cancelled",
    "title": "Pest Control Services",
    "trades": [
     "pest-control"
@@ -9805,6 +9857,65 @@
    "updated": "2026-10-26T13:37:36Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/101028-2026",
    "value": null
+  },
+  "fts:ocds-h6vhtk-079242": {
+   "areas": [
+    "west-yorkshire"
+   ],
+   "buyer": "City of Bradford Metropolitan District Council",
+   "buyer_code": "UKE41",
+   "buyer_postcode": "BD1 1HX",
+   "buyer_town": "Bradford",
+   "calloff": false,
+   "codes": [
+    "UK"
+   ],
+   "contact": {
+    "email": "Procurement.Enquiries@bradford.gov.uk"
+   },
+   "cpv": [
+    "71421000",
+    "77314000",
+    "77342000"
+   ],
+   "deadline": "2027-01-15T23:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Grounds maintenance work to maintain a quality first impression of the crematories sites in Bradford District Council.",
+   "end": "2030-02-28",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-079242",
+   "lots": [
+    {
+     "end": "2030-02-28",
+     "max_end": "2032-02-27",
+     "sme": true,
+     "start": "2027-03-01",
+     "title": "",
+     "value": 120000.0
+    }
+   ],
+   "max_end": "2032-02-27",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://ypo2.my.site.com/s/Welcome]",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Bradford Crematoria - Landscape Maintenance",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-03-01",
+   "status": "open",
+   "title": "Bradford Crematoria - Landscape Maintenance",
+   "trades": [
+    "grounds-maintenance",
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T13:01:32Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118096-2026",
+   "value": 120000.0
   },
   "fts:ocds-h6vhtk-0792c3": {
    "areas": [
@@ -13376,34 +13487,34 @@
     "77200000",
     "77300000"
    ],
-   "deadline": "2026-12-15T15:00:00Z",
+   "deadline": "2027-01-05T15:00:00Z",
    "deadline_kind": "bid",
    "desc": "Stroud District Council is seeking a qualified Supplier to provide Arboricultural Works within the Stroud District. The Authority requires the successful Supplier to perform both planned and reactive services, including the provision of an emergency call-out service where required. Various departments within the Authority will request services through this agreement, primarily as a result of prior surveys, inspections and risk assessment recommendations. Please see the procurement documents for further information",
-   "end": "2030-01-02",
+   "end": "2030-02-07",
    "first_seen": "2026-11-20",
    "framework": false,
    "id": "fts:ocds-h6vhtk-07c091",
    "lots": [
     {
-     "end": "2030-01-02",
-     "max_end": "2031-01-02",
+     "end": "2030-02-07",
+     "max_end": "2031-02-07",
      "sme": true,
-     "start": "2027-01-03",
+     "start": "2027-02-08",
      "title": "",
      "value": 283333.0
     }
    ],
-   "max_end": "2031-01-02",
+   "max_end": "2031-02-07",
    "method": "open",
    "method_text": "Open procedure",
    "portal": "",
    "postcodes": [],
-   "published": "2026-11-20",
+   "published": "2026-12-14",
    "raw_title": "Arboricultural Works for Stroud District Council",
    "regions": [],
    "sme": true,
    "src": "fts",
-   "start": "2027-01-03",
+   "start": "2027-02-08",
    "status": "open",
    "title": "Arboricultural Works for Stroud District Council",
    "trades": [
@@ -13411,8 +13522,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-11-20T15:07:29Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/110248-2026",
+   "updated": "2026-12-14T10:27:49Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117959-2026",
    "value": 283333.0
   },
   "fts:ocds-h6vhtk-07c09d": {
@@ -13861,7 +13972,7 @@
    "method_text": "Open procedure",
    "portal": "https://centralswindonnorth-pc.gov.uk/",
    "postcodes": [],
-   "published": "2026-11-23",
+   "published": "2026-12-14",
    "raw_title": "Grounds Maintenance and Street Cleansing Services",
    "regions": [],
    "sme": true,
@@ -13873,8 +13984,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-11-23T15:16:11Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/110678-2026",
+   "updated": "2026-12-14T06:53:36Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117889-2026",
    "value": 11200000.0
   },
   "fts:ocds-h6vhtk-07c18d": {
@@ -14548,6 +14659,7 @@
    "deadline_kind": "bid",
    "desc": "CLOSED competition.\nThis Invitation to Tender (the ITT) relates to a mini competition to procure a Supplier under Lot 3 of the NMWTRA Tree Works Services Framework 2025 to manage, supply and use equipment, and undertake tree work as defined in the Scope on the A483 within Wrexham County Borough (the Contract Area).",
    "end": "2027-03-31",
+   "ended_on": "2026-12-14",
    "first_seen": "2026-12-01",
    "framework": false,
    "id": "fts:ocds-h6vhtk-07c7f6",
@@ -14572,7 +14684,7 @@
    "sme": false,
    "src": "fts",
    "start": "2027-01-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Proc-25-336-2-4 | A483 Additional Tree Works 2026/2027",
    "trades": [
     "tree-work"
@@ -16169,7 +16281,7 @@
    "method_text": "Open procedure",
    "portal": "https://www.maldontowncouncil.gov.uk/",
    "postcodes": [],
-   "published": "2026-12-12",
+   "published": "2026-12-14",
    "raw_title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
    "regions": [],
    "sme": true,
@@ -16181,9 +16293,476 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-12T15:37:13Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/117878-2026",
+   "updated": "2026-12-14T16:19:16Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118303-2026",
    "value": 315000.0
+  },
+  "fts:ocds-h6vhtk-07d17f": {
+   "areas": [
+    "tyne-and-wear"
+   ],
+   "buyer": "The Police and Crime Commissioner for Northumbria",
+   "buyer_code": "UKC22",
+   "buyer_postcode": "NE12 8EW",
+   "buyer_town": "Newcastle",
+   "calloff": false,
+   "codes": [
+    "UKC"
+   ],
+   "contact": {
+    "email": "procurement@northumbria.police.uk"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-29T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Northumbria Police (\"the Employer\") is seeking to appoint a Contractor to provide planned and reactive Grounds Maintenance Services across its property portfolio.\nThe sites included within this Contract are situated throughout the Northumbria Police force area, extending from Houghton-le-Spring in the south to Berwick-upon-Tweed in the north and westwards beyond Hexham.\nWhilst many sites are located within urban environments, some premises are situated in rural or remote locations. The Contractor shall make adequate provision for servicing all sites contained within the Contract.\nThe Services shall include, but not be limited to:\n• Grass cutting and maintenance\n• Shrub maintenance\n• Hedge maintenance\n• Weed control\n• Cleansing of landscape and hard surface areas\n• Tree inspections and minor tree maintenance\n• Reactive grounds maintenance works\n• Reporting and condition inspections\n• Emergency response works\nThe Contractor shall provide all labour, management, supervision, plant, vehicles, equipment, materials, consumables and all other resources necessary for the proper execution of the Services.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d17f",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 210000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://atamis-7459.my.site.com/s/Welcome",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Grounds Maintenance",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Grounds Maintenance",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T12:18:07Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118061-2026",
+   "value": 210000.0
+  },
+  "fts:ocds-h6vhtk-07d1a3": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "South London and Maudsley NHS Foundation Trust",
+   "buyer_code": "UKI61",
+   "buyer_postcode": "BR3 3BX",
+   "buyer_town": "Beckenham",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "helpdesk@smarttogetherlondon.nhs.uk",
+    "telephone": "020 7188 85331"
+   },
+   "cpv": [
+    "45112700",
+    "71421000"
+   ],
+   "deadline": "2027-01-11T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "To develop a friendly sensory landscape that provide safe and therapeutic environment that cater for improved patient care and experience.",
+   "end": "2027-03-31",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d1a3",
+   "lots": [
+    {
+     "end": "2027-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-01-18",
+     "title": "",
+     "value": 120000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://health-family.force.com/s/Welcome",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Witley House Landscape Improvement Works",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-01-18",
+   "status": "open",
+   "title": "Witley House Landscape Improvement Works",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T13:42:56Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118120-2026",
+   "value": 120000.0
+  },
+  "fts:ocds-h6vhtk-07d1b4": {
+   "areas": [
+    "surrey"
+   ],
+   "buyer": "Chobham Parish Council",
+   "buyer_code": "UKJ25",
+   "buyer_postcode": "GU24 8AJ",
+   "buyer_town": "Chobham, Woking",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "admin@chobhamparishcouncil.org",
+    "name": "Vikki Dawson",
+    "telephone": "+441276856633"
+   },
+   "cpv": [
+    "45111240",
+    "45112400",
+    "45212200",
+    "45310000",
+    "45340000"
+   ],
+   "deadline": "2027-01-08T23:59:00Z",
+   "deadline_kind": "bid",
+   "desc": "Description of Works - Refurbishment of All-Weather Sports Pitch (AWS/MUGA), Chobham Recreation Ground\nChobham Recreation Ground Charitable Trust, managed by Chobham Parish Council as Sole Managing Trustee, is seeking suitably experienced and qualified contractors to undertake the refurbishment and improvement of the existing All-Weather Sports Pitch (AWS/MUGA) at Chobham Recreation Ground, Station Road, Chobham, Surrey.\nThe project involves the refurbishment of the existing multi-use sports facility to provide a modern, durable and accessible outdoor sporting space for the local community.\nThe works are anticipated to include, but are not necessarily limited to:\nPreparation and clearance of the existing site and removal and disposal of existing surface materials where required.\nGroundworks and preparation of the sub-base to provide a suitable foundation for the new sports surface.\nInstallation of an appropriate drainage system to ensure effective surface water management.\nSupply and installation of a new all-weather synthetic sports surface suitable for multi-sport use.\nInstallation or refurbishment of perimeter and rebound fencing.\nSupply and installation of appropriate sports equipment and associated fixtures to facilitate a range of sporting activities.\nInstallation of LED sports lighting, including associated electrical works.\nAll necessary finishing works, testing, commissioning and making good following completion.\nThe refurbished facility is intended to accommodate a range of community sporting activities, potentially including football, basketball, netball and pickleball.\nThe appointed contractor will be responsible for delivering the works in accordance with the Council/Trust's specification, relevant industry standards, health and safety requirements and applicable legislation.\nContractors will be expected to demonstrate relevant experience in the delivery of similar outdoor sports facility projects, provide details of their proposed methodology and programme, and demonstrate their ability to complete the works to the required quality and within the agreed timescale.\nThe contractor will also be responsible for coordinating the works on site, maintaining appropriate site security, managing health and safety, and minimising disruption to users of the recreation ground and the surrounding community.\nFurther details, including the full specification, ",
+   "end": "2027-12-31",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d1b4",
+   "lots": [
+    {
+     "end": "2027-12-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-02-01",
+     "title": "",
+     "value": 300000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Refurbishment and extension of the existing All Weather Sports Pitch/MUGA.",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-02-01",
+   "status": "open",
+   "title": "Refurbishment and extension of the existing All Weather Sports Pitch/MUGA.",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T13:58:26Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118138-2026",
+   "value": 300000.0
+  },
+  "fts:ocds-h6vhtk-07d1db": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Partnership Learning Trust",
+   "buyer_code": "UKI52",
+   "buyer_postcode": "RM9 5QS",
+   "buyer_town": "Dagenham",
+   "calloff": false,
+   "codes": [
+    "UKI"
+   ],
+   "contact": {
+    "email": "dansimpson@litmuspartnership.co.uk",
+    "name": "Dan Simpson",
+    "telephone": "01276 673896"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "The contract value in current year is forecast at £532k pa between the three schools.\nThe successful Supplier will be required to provide cleaning services. There are three schools participating in this tender, as below, and all threes schools belong to the Partnership Learning Trust\nEastbury Primary School – ‘We aim to provide a wonderful environment for all of our children to succeed and thrive in. We are a warm welcoming community, set in beautiful buildings and grounds which enhance our children’s learning.\nWe are a 4-form entry school with 677 pupils from Reception through to year 6. Additionally, Nursery has a further 53 pupils on roll) Our community includes a Deaf ARP and Special Needs Provision with a staff of around 122.’\nJames Cambell Primary School – ‘James Cambell is an inclusive and friendly primary school in the London Borough of Barking and Dagenham, determined to provide the best possible education for our children. The school comprises of an Infant and Junior school over one site including a Behaviour ARP.\nWe are a 3-form school with 518 pupils reception – Year 6. We currently have around 80 members of staff.\nThames View Primary School-‘Thames View Junior School is a four-form-entry school for children in Years 3 to 6. We are based in Barking, within the London Borough of Barking and Dagenham. Despite being a large junior school, we pride ourselves on maintaining the caring, friendly and welcoming atmosphere often associated with smaller schools.\nNOR is in excess of 600 reception – year 6 with around 100 members of staff.\nPlease see PSQ Document for more information.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://litmustms.co.uk/tenders/UK-UK-Dagenham:-School-cleaning-services./2QFTZ5D534\nTo respond to this opportunity, please click here:\nhttps://litmustms.co.uk/respond/2QFTZ5D534",
+   "end": "2030-07-31",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d1db",
+   "lots": [
+    {
+     "end": "2030-07-31",
+     "max_end": "2032-07-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 2660000.0
+    }
+   ],
+   "max_end": "2032-07-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://litmustms.co.uk/respond/2QFTZ5D534",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Partnership Learning Trust ~ Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Partnership Learning Trust ~ Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T14:59:17Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118202-2026",
+   "value": 2660000.0
+  },
+  "fts:ocds-h6vhtk-07d1f9": {
+   "areas": [
+    "staffordshire"
+   ],
+   "buyer": "Cannock Chase District Council",
+   "buyer_code": "UKG24",
+   "buyer_postcode": "WS11 1BG",
+   "buyer_town": "Cannock",
+   "calloff": false,
+   "codes": [
+    "UKG24"
+   ],
+   "contact": {
+    "email": "Procurement@cannockchasedc.gov.uk"
+   },
+   "cpv": [
+    "45112710"
+   ],
+   "deadline": "2027-01-04T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Cannock Chase Council is seeking a suitable contractor to plant a total of 230 trees, split across 34 sites throughout the district on Council owned land.\nOf the 230 trees, 176 trees are new locations and the contractor will be responsible for the planting and supply and installation of two wooden stakes, two ties, a 75 litre watering bag and irrigation pipe, metal mesh guard and 75cm circle of bark mulch per tree.\nOf the 230 trees, 54 are to replace trees that have failed over previous years. The existing stakes, ties and mesh guards can be reused, with a new 75cm circle of bark mulch applied per tree.\nThe trees will be supplied by the Council. Typically, they will be deciduous 8/10cm girth container grown trees, supplied in 45 litre grow bags.\nThe Council's objective is to increase the tree cover across the district as part of the Council's Urban Forestry Strategy.",
+   "end": "2027-02-26",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d1f9",
+   "lots": [
+    {
+     "end": "2027-02-26",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-01-11",
+     "title": "",
+     "value": 30000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://www.cannockchasedc.gov.uk/",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Cannock Chase Council Tree Planting - Winter 2026-27",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-01-11",
+   "status": "open",
+   "title": "Cannock Chase Council Tree Planting - Winter 2026-27",
+   "trades": [
+    "grounds-maintenance",
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T15:43:29Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118261-2026",
+   "value": 30000.0
+  },
+  "fts:ocds-h6vhtk-07d20d": {
+   "areas": [
+    "nottinghamshire"
+   ],
+   "buyer": "Ashfield District Council",
+   "buyer_code": "UKF15",
+   "buyer_postcode": "NG17 8DA",
+   "buyer_town": "Kirkby in Ashfield",
+   "calloff": false,
+   "codes": [
+    "UKF1"
+   ],
+   "contact": {
+    "email": "ashfieldnotices@ashfield.gov.uk"
+   },
+   "cpv": [
+    "90910000"
+   ],
+   "deadline": "2027-01-15T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Nottinghamshire County Council on behalf of Ashfield District Council is seeking to form a contract with one Contractor to undertake the cleaning to communal areas as per schedule of rates, each site is required to be cleaned each month, all sites are owned by Ashfield District Council.\nThe volume and quantities of work that will be completed during the Contract period cannot be accurately calculated or specified at this time. The Council cannot guarantee the allocation of any works quoted throughout the duration of the contract.\nThis contract is monitored by the completion of post work inspections and on occasions ADC may undertake Tenant surveys. Contractors shall make every effort to achieve the highest possible standard of work and customer satisfaction as the results of monitoring processes will form the basis for the continued allocation of work under this contract.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d20d",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 200000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://app.panacea-software.com/sourceeastmidlands/eRFX/Requirements/OpenReq.aspx?requirementId=066a0412-8893-4e1f-8730-517811cda335",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Communal Cleaning",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Communal Cleaning",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T16:09:06Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118293-2026",
+   "value": 200000.0
+  },
+  "fts:ocds-h6vhtk-07d223": {
+   "areas": [
+    "glasgow-and-lanarkshire"
+   ],
+   "buyer": "Hillhead Housing Association 2000",
+   "buyer_code": "UKM81",
+   "buyer_postcode": "G66 2LA",
+   "buyer_town": "Kirkintilloch",
+   "calloff": false,
+   "codes": [
+    "UKM81"
+   ],
+   "contact": {
+    "email": "admin@hillheadhousing.org",
+    "telephone": "+44 1415780200"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-22T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Grass cutting of open spaces and private gardens, hedge and shrub cut/prune and weed control",
+   "end": "",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d223",
+   "lots": [
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "",
+     "value": null
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "http://www.publiccontractsscotland.gov.uk",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "",
+   "status": "open",
+   "title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T16:51:31Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118335-2026",
+   "value": 140000.0
+  },
+  "fts:ocds-h6vhtk-07d224": {
+   "areas": [
+    "glasgow-and-lanarkshire"
+   ],
+   "buyer": "Hillhead Housing Association 2000",
+   "buyer_code": "UKM81",
+   "buyer_postcode": "G66 2LA",
+   "buyer_town": "Kirkintilloch",
+   "calloff": false,
+   "codes": [
+    "UKM81"
+   ],
+   "contact": {
+    "email": "admin@hillheadhousing.org",
+    "telephone": "+44 1415780200"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-22T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Grass cutting of open spaces and private gardens, hedge and shrub cut/prune and weed control",
+   "end": "",
+   "first_seen": "2026-12-14",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d224",
+   "lots": [
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "",
+     "value": null
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "http://www.publiccontractsscotland.gov.uk",
+   "postcodes": [],
+   "published": "2026-12-14",
+   "raw_title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "",
+   "status": "open",
+   "title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-14T16:51:58Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026",
+   "value": 140000.0
   }
  }
 }
