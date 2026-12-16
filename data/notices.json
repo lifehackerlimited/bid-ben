@@ -4686,6 +4686,67 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/097382-2026",
    "value": 1000000.0
   },
+  "fts:ocds-h6vhtk-06fa81": {
+   "areas": [
+    "glasgow-and-lanarkshire"
+   ],
+   "buyer": "University of Strathclyde",
+   "buyer_code": "UKM82",
+   "buyer_postcode": "G1 1XU",
+   "buyer_town": "Glasgow",
+   "calloff": false,
+   "codes": [
+    "UKM82"
+   ],
+   "contact": {
+    "email": "amanda.mcfarlane@strath.ac.uk",
+    "name": "Amanda McFarlane, Senior Procurement Specialist"
+   },
+   "cpv": [
+    "90911000",
+    "90911100",
+    "90911200",
+    "90911300"
+   ],
+   "deadline": "2027-01-20T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "This Contract Notice relates to a project to establish a Contract for the Provision of Window Cleaning, Reactive Cleaning & Associated Services (2026-30) (UOS-45472-2026).",
+   "end": "",
+   "first_seen": "2026-12-16",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-06fa81",
+   "lots": [
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "",
+     "value": null
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/esop/pts-host/public/pts/web/login.html",
+   "postcodes": [],
+   "published": "2026-12-16",
+   "raw_title": "Provision of Window Cleaning, Reactive Cleaning & Associated Services (2026-30)",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "",
+   "status": "open",
+   "title": "Window Cleaning, Reactive Cleaning & Associated Services (2026-30)",
+   "trades": [
+    "cleaning",
+    "window-cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-16T15:19:51Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119333-2026",
+   "value": 1302282.0
+  },
   "fts:ocds-h6vhtk-0774cc": {
    "areas": [
     "west-midlands"
@@ -8381,6 +8442,7 @@
    "deadline_kind": "bid",
    "desc": "Cottenham Parish Council is seeking a suitably experienced and reliable contractor to provide grounds maintenance, grass cutting and general village maintenance services throughout Cottenham, Cambridgeshire.\nThe contract will include routine grass cutting across designated areas of the village, including specialist cutting regimes for ecological and biodiversity areas, and comprehensive grounds maintenance at Cottenham Recreation Ground.\nThe Recreation Ground accommodates seasonal football and cricket pitches, children's playgrounds, a skatepark and a Multi-Use Games Area (MUGA). It is also home to Cottenham Village Hall, the sports pavilion, a pre-school and a nursery facility.\nThe contractor will be responsible for maintaining sports pitches to the standards required by the Parish Council, local sports clubs and their respective governing bodies. Works will include regular grass cutting, football pitch line marking, cricket outfield maintenance, seasonal pitch preparation and other associated maintenance. Experience of PitchPower assessments and implementing the resulting maintenance recommendations would be advantageous.\nGeneral village maintenance will include emptying designated public refuse bins, litter picking, cleaning bus shelters and noticeboards, and maintaining designated verges, green spaces and other public areas. The contract may also include seasonal maintenance, weed control and other routine environmental tasks specified by the Parish Council.\nThe successful contractor will be expected to:\nDeliver services in accordance with agreed schedules, seasonal requirements and specified maintenance standards.\nApply appropriate maintenance regimes to sports pitches, amenity grassland and ecological areas, supporting biodiversity while maintaining safe, accessible and attractive public spaces.\nPlan works around sporting fixtures, facility bookings and community activities, minimising disruption to users and visitors.\nProvide suitably trained and competent staff, appropriate machinery, equipment and materials.\nComply with relevant health and safety legislation, risk assessments, safe working practices, environmental requirements and waste disposal regulations.\nMaintain effective communication with the Parish Council and promptly report defects, hazards, vandalism or other issues identified during site visits.\nMaintain accurate records of completed wor",
    "end": "2027-12-31",
+   "ended_on": "2026-12-16",
    "first_seen": "2026-10-17",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078a32",
@@ -8421,7 +8483,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-01-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Grounds maintenance",
    "trades": [
     "grounds-maintenance"
@@ -8763,6 +8825,7 @@
    "deadline_kind": "bid",
    "desc": "Pest Controls services for Yorkshire Housing managed properties and communal spaces across Yorkshire",
    "end": "2029-01-31",
+   "ended_on": "2026-12-16",
    "first_seen": "2026-10-19",
    "framework": true,
    "id": "fts:ocds-h6vhtk-078b19",
@@ -8787,7 +8850,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-02-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Pest Control Services",
    "trades": [
     "pest-control"
@@ -13373,7 +13436,7 @@
    "cpv": [
     "77314000"
    ],
-   "deadline": "2027-01-08T12:00:00Z",
+   "deadline": "2027-01-29T12:00:00Z",
    "deadline_kind": "bid",
    "desc": "Hopwood Hall College is looking for a supplier for provision of Grounds Maintenance Services. For more information, please review tender documents.",
    "end": "2030-03-07",
@@ -13395,7 +13458,7 @@
    "method_text": "Open procedure",
    "portal": "https://suppliers.multiquote.com",
    "postcodes": [],
-   "published": "2026-12-09",
+   "published": "2026-12-16",
    "raw_title": "Hopwood Hall College - Provision of Grounds Maintenance Services",
    "regions": [],
    "sme": true,
@@ -13407,8 +13470,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-09T09:24:05Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116392-2026",
+   "updated": "2026-12-16T13:42:07Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119215-2026",
    "value": 425000.0
   },
   "fts:ocds-h6vhtk-07c082": {
@@ -16643,7 +16706,7 @@
    "method_text": "Below threshold - open competition",
    "portal": "https://www.cannockchasedc.gov.uk/",
    "postcodes": [],
-   "published": "2026-12-14",
+   "published": "2026-12-16",
    "raw_title": "Cannock Chase Council Tree Planting - Winter 2026-27",
    "regions": [],
    "sme": true,
@@ -16656,8 +16719,8 @@
     "tree-work"
    ],
    "uk_wide": false,
-   "updated": "2026-12-14T15:43:29Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118261-2026",
+   "updated": "2026-12-16T14:35:03Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119264-2026",
    "value": 30000.0
   },
   "fts:ocds-h6vhtk-07d20d": {
@@ -17243,6 +17306,118 @@
    "updated": "2026-12-15T18:42:35Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/118898-2026",
    "value": 480000.0
+  },
+  "fts:ocds-h6vhtk-07d440": {
+   "areas": [
+    "bedfordshire"
+   ],
+   "buyer": "Bedford Borough Council",
+   "buyer_code": "UKH24",
+   "buyer_postcode": "MK42 9AP",
+   "buyer_town": "Bedford",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "Commercial.Hub@bedford.gov.uk"
+   },
+   "cpv": [
+    "90611000",
+    "90900000",
+    "90910000"
+   ],
+   "deadline": "2027-01-16T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "A contractor is required to provide waste clearance services and regular site cleaning on the Council’s two gypsy and traveller sites",
+   "end": "2028-02-29",
+   "first_seen": "2026-12-16",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d440",
+   "lots": [
+    {
+     "end": "2028-02-29",
+     "max_end": "2030-02-28",
+     "sme": false,
+     "start": "2027-03-01",
+     "title": "",
+     "value": 200000.0
+    }
+   ],
+   "max_end": "2030-02-28",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://supplier.in-tend.co.uk/bedford/",
+   "postcodes": [],
+   "published": "2026-12-16",
+   "raw_title": "Gypsy & Traveller Site Waste Removal and Cleaning",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-03-01",
+   "status": "open",
+   "title": "Gypsy & Traveller Site Waste Removal and Cleaning",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-16T14:29:53Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119261-2026",
+   "value": 200000.0
+  },
+  "fts:ocds-h6vhtk-07d471": {
+   "areas": [
+    "mid-and-west-wales"
+   ],
+   "buyer": "Pembrokeshire County Council",
+   "buyer_code": "UKL14",
+   "buyer_postcode": "SA61 1TP",
+   "buyer_town": "Pembrokeshire",
+   "calloff": false,
+   "codes": [
+    "UKL14"
+   ],
+   "contact": {
+    "email": "Procurement@pembrokeshire.gov.uk"
+   },
+   "cpv": [
+    "90680000"
+   ],
+   "deadline": "2027-02-01T14:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Pembrokeshire County Council (the Council) invites you to submit a bid (called a “tender”) to provide comprehensive beach cleaning & management, waste bin emptying, and fly-tipping removal services across all designated public amenity beaches and adjacent areas within Pembrokeshire. The primary objective is to uphold high environmental and aesthetic standards, ensuring that beaches and surrounding environments are safe, clean, and welcoming for residents and visitors.\nThe contract will be for a 3 year period with an option to extend for a further period of up to 24 months.",
+   "end": "2030-09-30",
+   "first_seen": "2026-12-16",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d471",
+   "lots": [
+    {
+     "end": "2030-09-30",
+     "max_end": "2032-09-30",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 525000.0
+    }
+   ],
+   "max_end": "2032-09-30",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://etenderwales.ukp.app.jaggaer.com/home.html",
+   "postcodes": [],
+   "published": "2026-12-16",
+   "raw_title": "Provision of Beach Cleaning in Pembrokeshire",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Beach Cleaning in Pembrokeshire",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-16T15:30:42Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119354-2026",
+   "value": 525000.0
   }
  }
 }
