@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-14",
+ "fetched_to": "2026-12-16",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -8234,6 +8234,7 @@
    "deadline_kind": "bid",
    "desc": "The University Estates department seeks tenders for the provision of Window Cleaning Services across the following campus locations – City (NG1 4FQ), Confetti College (NG1 3LL), Clifton (NG11 8NS) and Brackenhurst (NG25 0QF). This shall include scheduled and unscheduled on request cleans to numerous multi-storey modern and period buildings. Internal partitions and external signage shall form part of the schedule. Full details are provided as part of the technical specification (Schedule 7).\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://neupc.delta-esourcing.com/tenders/UK-UK-Nottingham:-Window-cleaning-services./R2N85QRA9C\nTo respond to this opportunity, please click here:\nhttps://neupc.delta-esourcing.com/respond/R2N85QRA9C",
    "end": "2029-01-11",
+   "ended_on": "2026-12-15",
    "first_seen": "2026-10-16",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078971",
@@ -8258,7 +8259,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-01-12",
-   "status": "open",
+   "status": "awarded",
    "title": "Window Cleaning Services",
    "trades": [
     "window-cleaning"
@@ -15894,6 +15895,71 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/116206-2026",
    "value": 500000.0
   },
+  "fts:ocds-h6vhtk-07cda4": {
+   "areas": [
+    "lancashire"
+   ],
+   "buyer": "Romero Catholic Academy Trust",
+   "buyer_code": "UKD46",
+   "buyer_postcode": "BB127NG",
+   "buyer_town": "Padiham, Burnely",
+   "calloff": false,
+   "codes": [
+    "UKD"
+   ],
+   "contact": {
+    "email": "weilan.lam@astreaacademytrust.org",
+    "name": "Cimple Team"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Romero Catholic Academy Trust is seeking to establish a cleaning services framework to provide reliable, high-quality cleaning services across its schools, including routine cleaning, deep cleaning and additional cleaning requirements",
+   "end": "2031-02-16",
+   "first_seen": "2026-12-15",
+   "framework": true,
+   "id": "fts:ocds-h6vhtk-07cda4",
+   "lots": [
+    {
+     "end": "2031-02-16",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-02-17",
+     "title": "Primary School cleaning services",
+     "value": 5000000.0
+    },
+    {
+     "end": "2031-02-16",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-02-17",
+     "title": "Secondary School cleaning services",
+     "value": 5000000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://cimple.uk/detail/556893",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "Romero Catholic Trust Cleaning Framework",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-02-17",
+   "status": "open",
+   "title": "Romero Catholic Trust Cleaning Framework",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T12:27:29Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118599-2026",
+   "value": 10000000.0
+  },
   "fts:ocds-h6vhtk-07cdb2": {
    "areas": [
     "wiltshire"
@@ -16281,7 +16347,7 @@
    "method_text": "Open procedure",
    "portal": "https://www.maldontowncouncil.gov.uk/",
    "postcodes": [],
-   "published": "2026-12-14",
+   "published": "2026-12-15",
    "raw_title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
    "regions": [],
    "sme": true,
@@ -16293,8 +16359,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-14T16:19:16Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118303-2026",
+   "updated": "2026-12-15T18:21:47Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118896-2026",
    "value": 315000.0
   },
   "fts:ocds-h6vhtk-07d17f": {
@@ -16615,26 +16681,26 @@
    "deadline": "2027-01-15T12:00:00Z",
    "deadline_kind": "bid",
    "desc": "Nottinghamshire County Council on behalf of Ashfield District Council is seeking to form a contract with one Contractor to undertake the cleaning to communal areas as per schedule of rates, each site is required to be cleaned each month, all sites are owned by Ashfield District Council.\nThe volume and quantities of work that will be completed during the Contract period cannot be accurately calculated or specified at this time. The Council cannot guarantee the allocation of any works quoted throughout the duration of the contract.\nThis contract is monitored by the completion of post work inspections and on occasions ADC may undertake Tenant surveys. Contractors shall make every effort to achieve the highest possible standard of work and customer satisfaction as the results of monitoring processes will form the basis for the continued allocation of work under this contract.",
-   "end": "2030-03-31",
+   "end": "2028-03-31",
    "first_seen": "2026-12-14",
    "framework": false,
    "id": "fts:ocds-h6vhtk-07d20d",
    "lots": [
     {
-     "end": "2030-03-31",
-     "max_end": "2032-03-31",
+     "end": "2028-03-31",
+     "max_end": "2030-03-31",
      "sme": true,
      "start": "2027-04-01",
      "title": "",
      "value": 200000.0
     }
    ],
-   "max_end": "2032-03-31",
+   "max_end": "2030-03-31",
    "method": "open",
    "method_text": "Open procedure",
    "portal": "https://app.panacea-software.com/sourceeastmidlands/eRFX/Requirements/OpenReq.aspx?requirementId=066a0412-8893-4e1f-8730-517811cda335",
    "postcodes": [],
-   "published": "2026-12-14",
+   "published": "2026-12-15",
    "raw_title": "Communal Cleaning",
    "regions": [],
    "sme": true,
@@ -16646,8 +16712,8 @@
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-12-14T16:09:06Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118293-2026",
+   "updated": "2026-12-15T10:32:54Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118482-2026",
    "value": 200000.0
   },
   "fts:ocds-h6vhtk-07d223": {
@@ -16763,6 +16829,420 @@
    "updated": "2026-12-14T16:51:58Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026",
    "value": 140000.0
+  },
+  "fts:ocds-h6vhtk-07d272": {
+   "areas": [
+    "shropshire"
+   ],
+   "buyer": "Newport (Shropshire) Town Council",
+   "buyer_code": "UKG21",
+   "buyer_postcode": "TF10 7AR",
+   "buyer_town": "Newport",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "enquiries@newportshropshire-tc.gov.uk",
+    "name": "Louise Tunks",
+    "telephone": "+441952814338"
+   },
+   "cpv": [
+    "77000000"
+   ],
+   "deadline": "2027-01-22T15:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Provision of grounds maintenance services at Newport General Cemetery, Audley Avenue, Newport, Shropshire, TF10 7DS.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-15",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d272",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 40000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://www.newportshropshire-tc.gov.uk/the-council/contracts-and-tenders/",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "Newport Cemetery Grounds Maintenance Contract 1st April 2027 to 31st March 2030",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Newport Cemetery Grounds Maintenance Contract 1st April 2027 to 31st March 2030",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T10:29:05Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118477-2026",
+   "value": 40000.0
+  },
+  "fts:ocds-h6vhtk-07d2a8": {
+   "areas": [
+    "surrey"
+   ],
+   "buyer": "Burhill Primary School (RM&C)",
+   "buyer_code": "UKJ25",
+   "buyer_postcode": "KT12 4HQ",
+   "buyer_town": "Hersham",
+   "calloff": false,
+   "codes": [
+    "UKJ25"
+   ],
+   "contact": {
+    "email": "sbm@burhill.surrey.sch.uk"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-05T13:00:00+00:00",
+   "deadline_kind": "interest",
+   "desc": "Burhill Primary School is located in Hersham, Surrey and is putting its cleaning contract out to tender with a contract start date of 1st April 2027.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-15",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d2a8",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 200000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "selective",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://www.mytenders.co.uk",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "Burhill Primary School Cleaning Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Burhill Primary School Cleaning Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T11:49:33Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118562-2026",
+   "value": 200000.0
+  },
+  "fts:ocds-h6vhtk-07d2ab": {
+   "areas": [
+    "north-yorkshire"
+   ],
+   "buyer": "City of York Council",
+   "buyer_code": "UKE21",
+   "buyer_postcode": "YO1 6GA",
+   "buyer_town": "York",
+   "calloff": false,
+   "codes": [
+    "UKE21"
+   ],
+   "contact": {
+    "email": "procurement@york.gov.uk"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-02-02T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "City of York Council are seeking a contractor to deliver the 'Ground Maintenance Services: Lowfield Green' contract.",
+   "end": "2029-03-31",
+   "first_seen": "2026-12-15",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d2ab",
+   "lots": [
+    {
+     "end": "2029-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 48000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://uk.eu-supply.com/ctm/supplier/publictenders?B=YORTENDER",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "Ground Maintenance Services: Lowfield Green",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Ground Maintenance Services: Lowfield Green",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T11:57:13Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118566-2026",
+   "value": 48000.0
+  },
+  "fts:ocds-h6vhtk-07d2b5": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Historic England",
+   "buyer_code": "UKK14",
+   "buyer_postcode": "SN22EH",
+   "buyer_town": "Swindon",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "procurement-he@historicengland.org.uk",
+    "name": "Lauren Cox"
+   },
+   "cpv": [
+    "85142300",
+    "90600000",
+    "90900000",
+    "90910000",
+    "90919000",
+    "90919100",
+    "90919200"
+   ],
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "To provide daily and periodic cleaning services at Historic England’s London office, including the cleaning of office areas, meeting rooms, communal spaces, kitchens, washrooms and reception areas. The contract will also include the provision and servicing of sanitary hygiene bins, with twice-monthly collection and disposal, the supply and maintenance of air fresheners, and the provision and replenishment of all required cleaning and washroom consumables. In year 2+3 of contract, this will include the cleaning of new terrace area.",
+   "end": "2030-03-04",
+   "first_seen": "2026-12-15",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d2b5",
+   "lots": [
+    {
+     "end": "2030-03-04",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-03-05",
+     "title": "",
+     "value": 156000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://supplier.in-tend.co.uk/historicengland/home",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "ITT - Cleaning Services at Historic England, London office - UID 387 - Open advertised",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-03-05",
+   "status": "open",
+   "title": "ITT - Cleaning Services at Historic England, London office - UID 387 - Open advertised",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T12:14:35Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118583-2026",
+   "value": 156000.0
+  },
+  "fts:ocds-h6vhtk-07d311": {
+   "areas": [
+    "east-sussex"
+   ],
+   "buyer": "Wealden District Council",
+   "buyer_code": "UKJ22",
+   "buyer_postcode": "BN27 2AX",
+   "buyer_town": "Hailsham",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "esph@wealden.gov.uk",
+    "name": "Jack Berry"
+   },
+   "cpv": [
+    "90910000",
+    "90911000",
+    "90911200",
+    "90911300",
+    "90919200"
+   ],
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Wealden District Council are seeking to appoint a suitably qualified and experienced contractor to provide a cleaning service for all the Council offices, Crematorium and Public conveniences within the Wealden area.\nFull details are available in the tender documents.",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-15",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d311",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2031-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 600000.0
+    }
+   ],
+   "max_end": "2031-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://supplier.in-tend.co.uk/esph/home",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "WDC JB Office, Crematorium and Public Convenience Cleaning (ESPH810 LM)",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "WDC JB Office, Crematorium and Public Convenience Cleaning (ESPH810 LM)",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T15:10:20Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118750-2026",
+   "value": 600000.0
+  },
+  "fts:ocds-h6vhtk-07d35f": {
+   "areas": [
+    "greater-manchester"
+   ],
+   "buyer": "The Co-operative Academy of Manchester",
+   "buyer_code": "UKD33",
+   "buyer_postcode": "M60 0AG",
+   "buyer_town": "Manchester",
+   "calloff": false,
+   "codes": [
+    "UK"
+   ],
+   "contact": {
+    "email": "tenders@whittlepartnerships.co.uk",
+    "name": "Jonathan Whittle",
+    "telephone": "0000 000 0000"
+   },
+   "cpv": [
+    "90911200"
+   ],
+   "deadline": "2027-01-25T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Cleaning tender for Co-op Academies;\nBeckfield (Bradford)\nPrinceville (Bradford)\nPriesthorpe (Leeds)\nSouthfield 6th Form (Bradford)",
+   "end": "2029-10-16",
+   "first_seen": "2026-12-15",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d35f",
+   "lots": [
+    {
+     "end": "2029-10-16",
+     "max_end": "2030-10-16",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 900000.0
+    }
+   ],
+   "max_end": "2030-10-16",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://suppliers.multiquote.com",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "Co-op Academies Trust - Cleaning tender for 4 schools",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Co-op Academies Trust - Cleaning tender for 4 schools",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T16:45:29Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118870-2026",
+   "value": 900000.0
+  },
+  "fts:ocds-h6vhtk-07d36b": {
+   "areas": [
+    "west-midlands"
+   ],
+   "buyer": "Bishop Vesey’s Grammar School",
+   "buyer_code": "UKG31",
+   "buyer_postcode": "B74 2NH",
+   "buyer_town": "Birmingham",
+   "calloff": false,
+   "codes": [
+    "UKG31"
+   ],
+   "contact": {
+    "email": "tenders@litmuspartnership.co.uk",
+    "name": "Dan Simpson",
+    "telephone": "01276 673896"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-07-09T12:00:00+01:00",
+   "deadline_kind": "bid",
+   "desc": "The successful tenderer will be required to provide grounds maintenance services at Bishop Vesey's Grammar School in\nSutton Coldfield.\nThe contract being tendered is for three years, from 1st January 2028 until 31st December 2031, with an option for a further extension\nperiod at the end of the contract term for a further term of three years.\nThis tender project is seeking to appoint a suitably qualified Supplier whose experience, initiative and innovation will be an asset to\nBishop Vesey’s Grammar School in enhancing the appearance of the grounds and general campus along with all pitches used for\nfootball, rugby and cricket.\nThe contract will be fixed price in nature, with the Supplier invoicing the Client for one-twelfth of the annual cost on a monthly basis.\nWhilst the monthly charge will represent one-twelfth of the contract cost, reconciliation will take place annually to reconcile the\nachievement of input hours and delivery of the specification of the contract. The Client requires that the tendered specification is\nundertaken at all times and the successful Supplier is expected to have a system in place to cover for both planned and unplanned\nabsence of the staff dedicated to the contract and also the resource to meet the season needs of the contract.\nThe value of the current contract is in the region of £80,000 plus Vat.\nThe scope of the contract and specification will include but not be limited to:\n1. Maintenance of grassed areas\n2. Sports pitch marking and maintenance\n3. Maintenance of shrub and plant borders\n4. Hedge and tree maintenance\n5. Weed control\nPlease see PSQ Document for more information.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://litmustms.co.uk/tenders/UK-UK-Birmingham:-Grounds-maintenance-services./V7T6KY98C4\nTo respond to this opportunity, please click here:\nhttps://litmustms.co.uk/respond/V7T6KY98C4",
+   "end": "2031-12-31",
+   "first_seen": "2026-12-15",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d36b",
+   "lots": [
+    {
+     "end": "2031-12-31",
+     "max_end": "2034-12-31",
+     "sme": true,
+     "start": "2028-01-01",
+     "title": "",
+     "value": 480000.0
+    }
+   ],
+   "max_end": "2034-12-31",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://litmustms.co.uk/respond/V7T6KY98C4",
+   "postcodes": [],
+   "published": "2026-12-15",
+   "raw_title": "Bishop Vesey’s Grammar School ~ Grounds Maintenance Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2028-01-01",
+   "status": "open",
+   "title": "Bishop Vesey’s Grammar School ~ Grounds Maintenance Tender",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-15T18:42:35Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118898-2026",
+   "value": 480000.0
   }
  }
 }

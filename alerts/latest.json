@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14",
+ "built": "2026-12-16",
  "threshold": 85,
  "new_days": 3,
  "site": "https://bidben.betttech.co.uk",
@@ -66,8 +66,8 @@
  },
  "alerts": [
   {
-   "id": "fts:ocds-h6vhtk-07ce86",
-   "key": "seasonal beds and planting|seaford town council",
+   "id": "fts:ocds-h6vhtk-07d272",
+   "key": "newport cemetery grounds maintenance contract 1st april 2027 to 31st march 2030|newport shropshire town council",
    "score": 100,
    "why": [
     "modest size, open to any firm",
@@ -77,9 +77,9 @@
     "two weeks or more to bid",
     "in one area"
    ],
-   "title": "Seasonal Beds and Planting",
-   "buyer": "Seaford Town Council",
-   "url": "https://www.find-tender.service.gov.uk/Notice/117446-2026",
+   "title": "Newport Cemetery Grounds Maintenance Contract 1st April 2027 to 31st March 2030",
+   "buyer": "Newport (Shropshire) Town Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118477-2026",
    "trades": [
     "grounds-maintenance"
    ],
@@ -90,20 +90,20 @@
     "cleaning-grounds"
    ],
    "areas": [
-    "east-sussex"
+    "shropshire"
    ],
    "regions": [],
    "covers": [
-    "east-sussex"
+    "shropshire"
    ],
-   "place": "Seaford, East Sussex",
-   "what": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio.",
-   "value": "£70,000 over 2 years (about £35k a year)",
-   "value_gbp": 70000.0,
-   "deadline": "2027-01-15T23:59:00+00:00",
-   "deadline_text": "Fri 15 Jan",
+   "place": "Newport, Shropshire",
+   "what": "Provision of grounds maintenance services at Newport General Cemetery, Audley Avenue, Newport, Shropshire, TF10 7DS.",
+   "value": "£40,000 over 3 years (about £13k a year)",
+   "value_gbp": 40000.0,
+   "deadline": "2027-01-22T15:00:00+00:00",
+   "deadline_text": "Fri 22 Jan, 15:00",
    "deadline_kind": "bid",
-   "published": "2026-12-11",
+   "published": "2026-12-15",
    "sme": true,
    "note_label": "Our view",
    "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
@@ -197,49 +197,6 @@
    "note": "Modest value and open to any firm."
   },
   {
-   "id": "fts:ocds-h6vhtk-07d20d",
-   "key": "communal cleaning|ashfield district council",
-   "score": 90,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a local public body",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Communal Cleaning",
-   "buyer": "Ashfield District Council",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118293-2026",
-   "trades": [
-    "cleaning"
-   ],
-   "trade_names": [
-    "Cleaning"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "nottinghamshire"
-   ],
-   "regions": [],
-   "covers": [
-    "nottinghamshire"
-   ],
-   "place": "Kirkby in Ashfield, Nottinghamshire",
-   "what": "Nottinghamshire County Council on behalf of Ashfield District Council is seeking to form a contract with one Contractor to undertake the cleaning to communal areas as per schedule of rates, each site is required to be cleaned each month, all sites are owned by Ashfield District…",
-   "value": "£200,000 over 3 years (about £67k a year)",
-   "value_gbp": 200000.0,
-   "deadline": "2027-01-15T12:00:00+00:00",
-   "deadline_text": "Fri 15 Jan, 12:00",
-   "deadline_kind": "bid",
-   "published": "2026-12-14",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "Modest value and open to any firm."
-  },
-  {
    "id": "fts:ocds-h6vhtk-079242",
    "key": "bradford crematoria landscape maintenance|city of bradford metropolitan district council",
    "score": 90,
@@ -323,6 +280,134 @@
    "deadline_text": "Fri 29 Jan, 12:00",
    "deadline_kind": "bid",
    "published": "2026-12-14",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d2ab",
+   "key": "ground maintenance services lowfield green|city of york council",
+   "score": 90,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a local public body",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Ground Maintenance Services: Lowfield Green",
+   "buyer": "City of York Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118566-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "north-yorkshire"
+   ],
+   "regions": [],
+   "covers": [
+    "north-yorkshire"
+   ],
+   "place": "North Yorkshire",
+   "what": "City of York Council are seeking a contractor to deliver the 'Ground Maintenance Services: Lowfield Green' contract.",
+   "value": "£48,000 over 2 years (about £24k a year)",
+   "value_gbp": 48000.0,
+   "deadline": "2027-02-02T12:00:00+00:00",
+   "deadline_text": "Tue 2 Feb, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-15",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d2a8",
+   "key": "burhill primary school cleaning tender|burhill primary school rm c",
+   "score": 85,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a school or housing provider",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "Burhill Primary School Cleaning Tender",
+   "buyer": "Burhill Primary School (RM&C)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118562-2026",
+   "trades": [
+    "cleaning"
+   ],
+   "trade_names": [
+    "Cleaning"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "surrey"
+   ],
+   "regions": [],
+   "covers": [
+    "surrey"
+   ],
+   "place": "Hersham, Surrey",
+   "what": "Burhill Primary School is located in Hersham, Surrey and is putting its cleaning contract out to tender with a contract start date of 1st April 2027.",
+   "value": "£200,000 over 3 years (about £67k a year)",
+   "value_gbp": 200000.0,
+   "deadline": "2027-01-05T13:00:00+00:00",
+   "deadline_text": "Tue 5 Jan, 13:00",
+   "deadline_kind": "interest",
+   "published": "2026-12-15",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm. It's a staged process, usually starting with a short questionnaire."
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d2b5",
+   "key": "itt cleaning services at historic england london office uid 387 open advertised|historic england",
+   "score": 85,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "ITT - Cleaning Services at Historic England, London office - UID 387 - Open advertised",
+   "buyer": "Historic England",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118583-2026",
+   "trades": [
+    "cleaning"
+   ],
+   "trade_names": [
+    "Cleaning"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "london"
+   ],
+   "regions": [],
+   "covers": [
+    "london"
+   ],
+   "place": "London",
+   "what": "To provide daily and periodic cleaning services at Historic England’s London office, including the cleaning of office areas, meeting rooms, communal spaces, kitchens, washrooms and reception areas.",
+   "value": "£156,000 over 3 years (about £52k a year)",
+   "value_gbp": 156000.0,
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline_text": "Fri 15 Jan, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-15",
    "sme": true,
    "note_label": "Our view",
    "note": "Modest value and open to any firm."
