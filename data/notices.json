@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-16",
+ "fetched_to": "2026-12-17",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -17418,6 +17418,64 @@
    "updated": "2026-12-16T15:30:42Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/119354-2026",
    "value": 525000.0
+  },
+  "fts:ocds-h6vhtk-07d506": {
+   "areas": [
+    "dorset"
+   ],
+   "buyer": "St Peter's Catholic Voluntary Academy Trust",
+   "buyer_code": "UKK24",
+   "buyer_postcode": "BH6 4AH",
+   "buyer_town": "Bournemouth",
+   "calloff": false,
+   "codes": [
+    "UKK25"
+   ],
+   "contact": {
+    "email": "tenders@minervapcs.com",
+    "name": "Ben Jones",
+    "telephone": "01256467107"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-28T17:00:00+00:00",
+   "deadline_kind": "interest",
+   "desc": "St Peter's Catholic Voluntary Academy Trust is currently out to tender for the provision of a full daily cleaning service.\nThe contract is being offered for three years with the option to extend for a further two periods of 12 months. The contract commencement date is 01 August 2027.\nThe contract is for a full daily cleaning service during term time and periodic cleaning outside of term time.\nTUPE is expected to apply, details of which can be found in the tender documentation.",
+   "end": "2030-07-31",
+   "first_seen": "2026-12-17",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d506",
+   "lots": [
+    {
+     "end": "2030-07-31",
+     "max_end": "2032-07-31",
+     "sme": true,
+     "start": "2027-08-01",
+     "title": "",
+     "value": 1390000.0
+    }
+   ],
+   "max_end": "2032-07-31",
+   "method": "selective",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://in-tendhost.co.uk/minervapcs/aspx/Home",
+   "postcodes": [],
+   "published": "2026-12-17",
+   "raw_title": "St Peter's Catholic Voluntary Academy Trust - Cleaning Services",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-08-01",
+   "status": "open",
+   "title": "St Peter's Catholic Voluntary Academy Trust - Cleaning Services",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-17T10:49:01Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119610-2026",
+   "value": 1390000.0
   }
  }
 }
