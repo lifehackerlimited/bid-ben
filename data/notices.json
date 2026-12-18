@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-17",
+ "fetched_to": "2026-12-18",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -9261,6 +9261,7 @@
    "deadline_kind": "bid",
    "desc": "Penrith Town Council are seeking tenders from qualified and experienced contractors to undertake grass cutting, hedge cutting, strimming, litter collection, weed spraying, minor tree works (termed Grounds Maintenance) services within the Penrith Parish.",
    "end": "2031-02-28",
+   "ended_on": "2026-12-17",
    "first_seen": "2026-10-20",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078c15",
@@ -9285,7 +9286,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-03-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Grounds Maintenance Contract 2027-2031",
    "trades": [
     "grounds-maintenance"
@@ -16706,7 +16707,7 @@
    "method_text": "Below threshold - open competition",
    "portal": "https://www.cannockchasedc.gov.uk/",
    "postcodes": [],
-   "published": "2026-12-16",
+   "published": "2026-12-17",
    "raw_title": "Cannock Chase Council Tree Planting - Winter 2026-27",
    "regions": [],
    "sme": true,
@@ -16719,8 +16720,8 @@
     "tree-work"
    ],
    "uk_wide": false,
-   "updated": "2026-12-16T14:35:03Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/119264-2026",
+   "updated": "2026-12-17T13:46:38Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119796-2026",
    "value": 30000.0
   },
   "fts:ocds-h6vhtk-07d20d": {
@@ -17476,6 +17477,236 @@
    "updated": "2026-12-17T10:49:01Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/119610-2026",
    "value": 1390000.0
+  },
+  "fts:ocds-h6vhtk-07d54f": {
+   "areas": [
+    "northern-ireland"
+   ],
+   "buyer": "Department of Justice",
+   "buyer_code": "UKN06",
+   "buyer_postcode": "BT4 3SG",
+   "buyer_town": "Belfast",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "Justice.CPD@finance-ni.gov.uk"
+   },
+   "cpv": [
+    "77000000",
+    "77100000",
+    "77300000",
+    "77311000",
+    "77314000"
+   ],
+   "deadline": "2027-02-01T15:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "The RUC GC Foundation has responsibility for the upkeep and management of the RUC GC Memorial Garden which is situated at the Headquarters of the Police Service of Northern Ireland at ‘Brooklyn’, 65 Knock Road, Belfast. BT5 6LE. The RUC GC Foundation requires a Contractor to provide a Grounds Maintenance Service for the Memorial Garden.",
+   "end": "2032-03-31",
+   "first_seen": "2026-12-17",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d54f",
+   "lots": [
+    {
+     "end": "2032-03-31",
+     "max_end": "",
+     "sme": false,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 110000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://etendersni.gov.uk/epps",
+   "postcodes": [],
+   "published": "2026-12-17",
+   "raw_title": "ID 6779671 - DOJ - RUCGC Foundation - Memorial Garden Grounds Maintenance Contract 2027-2032",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "DOJ - RUCGC Foundation - Memorial Garden Grounds Maintenance Contract 2027-2032",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-17T12:33:13Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119737-2026",
+   "value": 110000.0
+  },
+  "fts:ocds-h6vhtk-07d5a4": {
+   "areas": [
+    "highlands-and-islands"
+   ],
+   "buyer": "Highlands and Islands Enterprise",
+   "buyer_code": "UKM6",
+   "buyer_postcode": "IV2 5NA",
+   "buyer_town": "Inverness",
+   "calloff": false,
+   "codes": [
+    "UKM6"
+   ],
+   "contact": {
+    "email": "hieprocurement@hient.co.uk",
+    "telephone": "+44 1463245245"
+   },
+   "cpv": [
+    "90919200"
+   ],
+   "deadline": "2027-01-13T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Highlands and Islands Enterprise (HIE) requires a suitably qualified and experienced\nsupplier to provide cleaning services at Kinloch House, Taigh Cheann a' Locha,\nLionacleit, Isle of Benbecula, HS7 5PJ. The Services are required to maintain the areas\ncovered by the Contract in a clean, hygienic, safe and presentable condition of staff,\noccupants and visitors. The detailed areas, cleaning tasks, service standards and\nfrequencies are set out in the Scope of Services and its appendices.",
+   "end": "",
+   "first_seen": "2026-12-17",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d5a4",
+   "lots": [
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "",
+     "value": 35000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "http://www.publiccontractsscotland.gov.uk",
+   "postcodes": [],
+   "published": "2026-12-17",
+   "raw_title": "FCS0134 Cleaning Services- Benbecula",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "",
+   "status": "open",
+   "title": "Cleaning Services- Benbecula",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-17T15:08:16Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119880-2026",
+   "value": 35000.0
+  },
+  "fts:ocds-h6vhtk-07d5c7": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "The Latymer School",
+   "buyer_code": "UKI54",
+   "buyer_postcode": "N9 9TN",
+   "buyer_town": "Edmonton",
+   "calloff": false,
+   "codes": [
+    "UKI54"
+   ],
+   "contact": {
+    "email": "kunaratnamt@latymer.co.uk"
+   },
+   "cpv": [
+    "90910000",
+    "90911200",
+    "90919100",
+    "90919300"
+   ],
+   "deadline": "2027-01-18T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "SSC Partnership (the Agent) on behalf of The Latymer School (the Authority) are currently out to tender for the provision of Cleaning Services.\nThis procurement is being run under the open procedure, which is a formal bidding procedure, under which the contract is advertised, and all interested organisation/consortium can bid. The Invitation to Tender (ITT) provides further details of the proposal and process for submitting bids.\nAll Bidders are required to complete the ITT associated documents in order to submit their completed Bid. Bids must comprise both the Procurement Specific Questionnaire (PSQ) and ITT response documents. All aspects of the ITT should be completed in full and submitted as part of a Bid.\nThe ITT aims to:\nProvide information to Bidders on the Procurement and the opportunities available;\nSet out clearly the Authority’s requirements;\nProvide information on the Authority’s approach to the open procedure process;\nSet out the deliverables required from Bidders; and\nSet out the evaluation criteria and weightings that the Authority will use to assess Bids.\nFollowing the submission of Bids, the Authority expects to undertake an evaluation process to identify which Bid is the most advantageous tender (MAT) and will be put forward for consideration to be awarded the Contract.\nThe Agent on behalf of the Authority is using the In-Tend portal for the Procurement Process. https://in-tendhost.co.uk/sscpartnership (“the Procurement Portal”).\nSuppliers that would like to take part in this tender process are invited to \"Express Interest\" upon which they will be given access to the full tender documentation delivery through this e-tendering system.\nWhen the tender documents have been made available involved suppliers will receive notification via email and the tender documents can be accessed from the \"My Tenders\" area of this website and selecting the \"View Details\" button of this project.\nThe deadline for submissions of the tender will be 18th January 2027 at 12 noon.\nArrangements will be made for Companies to visit The Latymer School, Haselbury Road, Edmonton, E9 9TN and view the current facilities to obtain a better understanding of the layout and any other relevant information to help in putting together tender bids. The site visit is planned to take place on Tuesday 5th January 2027 at 15:45. Please note that the site visit is not mandatory to submi",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-17",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d5c7",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 2200000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://in-tendhost.co.uk/sscpartnership",
+   "postcodes": [],
+   "published": "2026-12-17",
+   "raw_title": "The Latymer School - Cleaning Services",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "The Latymer School - Cleaning Services",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-17T16:04:45Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119938-2026",
+   "value": 2200000.0
+  },
+  "fts:ocds-h6vhtk-07d619": {
+   "areas": [
+    "cornwall"
+   ],
+   "buyer": "Council of the Isles of Scilly",
+   "buyer_code": "UKK30",
+   "buyer_postcode": "TR210JD",
+   "buyer_town": "Hugh Town",
+   "calloff": false,
+   "codes": [
+    "UKK30"
+   ],
+   "contact": {
+    "email": "procurement@scilly.gov.uk"
+   },
+   "cpv": [
+    "90911000"
+   ],
+   "deadline": "2027-02-22T16:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Regular cleaning of Corproate Property sites for 2 years +1",
+   "end": "2029-03-31",
+   "first_seen": "2026-12-18",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d619",
+   "lots": [
+    {
+     "end": "2029-03-31",
+     "max_end": "2030-03-31",
+     "sme": true,
+     "start": "2027-03-08",
+     "title": "",
+     "value": 210000.0
+    }
+   ],
+   "max_end": "2030-03-31",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-18",
+   "raw_title": "Corporate Properties Cleaning",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-03-08",
+   "status": "open",
+   "title": "Corporate Properties Cleaning",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-18T09:42:03Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120101-2026",
+   "value": 210000.0
   }
  }
 }
