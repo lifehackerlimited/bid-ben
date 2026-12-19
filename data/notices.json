@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-18",
+ "fetched_to": "2026-12-19",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -47,6 +47,57 @@
    "updated": "2026-10-01T08:19:45+01:00",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/95e596ab-9aab-4d48-b574-c74fe81141b5",
    "value": null
+  },
+  "cf:ocds-b5fd17-0d7060d8-4c52-481d-aaf2-9f774bb310a9": {
+   "areas": [
+    "west-yorkshire"
+   ],
+   "buyer": "Leeds Teaching Hospitals NHS Trust",
+   "buyer_code": "",
+   "buyer_postcode": "LS9 7TF",
+   "buyer_town": "Leeds",
+   "calloff": false,
+   "codes": [
+    "England"
+   ],
+   "contact": {
+    "email": "thomas.bradley1@nhs.net",
+    "name": "Tom Bradley",
+    "telephone": "0113 243 3144"
+   },
+   "cpv": [
+    "90910000"
+   ],
+   "deadline": "2027-02-15T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Specification for the Provision of Sterile Services for Reusable Medical Devices for LTHT and BTHFT\nAdditional information:\nThe Tender will be live on 21/12/2026.\nTo express interest and participate in the tender, please register and apply via Atamis e-sourcing portal https://health-family.force.com/s/Welcome.\nShould Tenderers have any queries, or having problems using the portal, they should contact Helpdesk at:\nPhone: 0800 9956035\nE-mail: support-health@atamis.co.uk",
+   "end": "2042-05-07",
+   "first_seen": "2026-12-18",
+   "framework": false,
+   "id": "cf:ocds-b5fd17-0d7060d8-4c52-481d-aaf2-9f774bb310a9",
+   "lots": [],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure (above threshold)",
+   "portal": "",
+   "postcodes": [
+    "LS9 7TF"
+   ],
+   "published": "2026-12-18",
+   "raw_title": "Decontamination Managed Services for BTHFT & LTHT",
+   "regions": [],
+   "sme": false,
+   "src": "cf",
+   "start": "2027-05-08",
+   "status": "open",
+   "title": "Decontamination Managed Services for BTHFT & LTHT",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-18T13:06:47Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/017e7bdc-a2d6-48db-8905-388a067c91d3",
+   "value": 383120861.0
   },
   "cf:ocds-b5fd17-135a8df7-bfdf-48b2-bd77-4e023f140df1": {
    "areas": [
@@ -7077,6 +7128,7 @@
    "deadline_kind": "bid",
    "desc": "Peabody is seeking to appoint suitably qualified and experienced suppliers to provide Pest Control and Hygiene Services across Peabody trust and Peabody community foundation sites\nThe procurement is divided into two Lots:\nLot 1 - Pest Control Services: provision of planned, preventative and reactive pest control services, including the treatment and management of rodents, insects, birds and other pests, together with monitoring, reporting and associated pest management activities.\nLot 2 - Hygiene Services: provision, servicing and management of hygiene products and equipment across Peabody locations, including feminine hygiene units, male incontinence bins, nappy disposal units, air fresheners, vending units and associated washroom hygiene products.\nBidders may tender for one or both Lots, and Peabody reserves the right to award the Lots to the same or different suppliers.\nThe initial contract term will be 36 months, with the option for Peabody to extend for up to a further 24 months, in 12-month increments.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://www.delta-esourcing.com/tenders/UK-UK-London:-Hygiene-services./62M7738YX4\nTo respond to this opportunity, please click here:\nhttps://www.delta-esourcing.com/respond/62M7738YX4",
    "end": "2029-12-05",
+   "ended_on": "2026-12-18",
    "first_seen": "2026-10-08",
    "framework": false,
    "id": "fts:ocds-h6vhtk-0783d3",
@@ -7109,7 +7161,7 @@
    "sme": true,
    "src": "fts",
    "start": "2026-12-08",
-   "status": "open",
+   "status": "awarded",
    "title": "Pest Control and Hygiene Services",
    "trades": [
     "pest-control"
@@ -10812,19 +10864,19 @@
    "cpv": [
     "77314000"
    ],
-   "deadline": "2027-01-08T12:00:00+00:00",
+   "deadline": "2027-01-18T12:00:00+00:00",
    "deadline_kind": "bid",
    "desc": "This tender opportunity has been issued by Aspire Academy Trust (the Trust) and Tenderers are invited to tender for the provision of grounds maintenance services (the Service). Full details of all contract requirements are given in document - Document 2. Specification of Requirement. The Trust requires the Contractor to deliver the Service in full compliance with horticultural best practice, the Service Specification, and all associated tender documentation and ensure that service delivery is consistent across all sites. The Contractor shall be responsible for the provision of appropriately qualified and experienced horticultural personnel to undertake the Service.",
-   "end": "2030-02-14",
+   "end": "2030-03-31",
    "first_seen": "2026-11-02",
    "framework": false,
    "id": "fts:ocds-h6vhtk-079604",
    "lots": [
     {
-     "end": "2030-02-14",
-     "max_end": "2032-02-14",
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
      "sme": true,
-     "start": "2027-02-15",
+     "start": "2027-04-01",
      "title": "Lot 1 - Atlantic (N)",
      "value": 625000.0
     },
@@ -10837,25 +10889,25 @@
      "value": 625000.0
     }
    ],
-   "max_end": "2032-02-14",
+   "max_end": "2032-03-31",
    "method": "open",
    "method_text": "Open procedure",
    "portal": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=109465&TID100114508&B=",
    "postcodes": [],
-   "published": "2026-12-03",
+   "published": "2026-12-18",
    "raw_title": "Aspire Academy Trust - Provision of Grounds Maintenance Services",
    "regions": [],
    "sme": true,
    "src": "fts",
-   "start": "2027-02-15",
+   "start": "2027-04-01",
    "status": "open",
    "title": "Aspire Academy Trust - Provision of Grounds Maintenance Services",
    "trades": [
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-03T09:03:44Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114419-2026",
+   "updated": "2026-12-18T15:02:44Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120459-2026",
    "value": 1250000.0
   },
   "fts:ocds-h6vhtk-07962c": {
@@ -14153,7 +14205,7 @@
    "method_text": "Open procedure",
    "portal": "",
    "postcodes": [],
-   "published": "2026-12-10",
+   "published": "2026-12-18",
    "raw_title": "Public Conveniences Cleaning and Securing Services Contract",
    "regions": [],
    "sme": true,
@@ -14165,8 +14217,8 @@
     "cleaning"
    ],
    "uk_wide": false,
-   "updated": "2026-12-10T16:49:38Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/117318-2026",
+   "updated": "2026-12-18T18:09:32Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120620-2026",
    "value": 475000.0
   },
   "fts:ocds-h6vhtk-07c2b5": {
@@ -16411,7 +16463,7 @@
    "method_text": "Open procedure",
    "portal": "https://www.maldontowncouncil.gov.uk/",
    "postcodes": [],
-   "published": "2026-12-15",
+   "published": "2026-12-18",
    "raw_title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
    "regions": [],
    "sme": true,
@@ -16423,8 +16475,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-15T18:21:47Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118896-2026",
+   "updated": "2026-12-18T17:52:39Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120615-2026",
    "value": 315000.0
   },
   "fts:ocds-h6vhtk-07d17f": {
@@ -17707,6 +17759,111 @@
    "updated": "2026-12-18T09:42:03Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/120101-2026",
    "value": 210000.0
+  },
+  "fts:ocds-h6vhtk-07d676": {
+   "areas": [
+    "aberdeen-and-aberdeenshire"
+   ],
+   "buyer": "Aberdeenshire Council",
+   "buyer_code": "UKM50",
+   "buyer_postcode": "AB16 5GB",
+   "buyer_town": "Aberdeen",
+   "calloff": false,
+   "codes": [
+    "UKM50"
+   ],
+   "contact": {
+    "email": "cpscityshire@aberdeencity.gov.uk",
+    "telephone": "+44 1467539600"
+   },
+   "cpv": [
+    "90910000"
+   ],
+   "deadline": "2027-01-29T10:30:00Z",
+   "deadline_kind": "bid",
+   "desc": "To provide reactive cleaning services to council house accomodation throughout the Aberdeenshire region",
+   "end": "",
+   "first_seen": "2026-12-18",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d676",
+   "lots": [
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "BBU (Banff and Buchan 1) and MAR1 (Marr North)",
+     "value": null
+    },
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "BBU2 (Banff and Buchan 2)",
+     "value": null
+    },
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "BCHN (Buchan)",
+     "value": null
+    },
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "FOR 1 (Formartine North)",
+     "value": null
+    },
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "For 2 (Formartine South)",
+     "value": null
+    },
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "GRCH (Garioch)",
+     "value": null
+    },
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "MAR (Marr South) and KMRN (Kincardine and Mearns)",
+     "value": null
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "http://www.publiccontractsscotland.gov.uk",
+   "postcodes": [],
+   "published": "2026-12-18",
+   "raw_title": "Housing Reactive Repair - Cleaning",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "",
+   "status": "open",
+   "title": "Housing Reactive Repair - Cleaning",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-18T12:06:51Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120264-2026",
+   "value": 750000.0
   }
  }
 }
