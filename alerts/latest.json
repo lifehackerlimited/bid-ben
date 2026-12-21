@@ -64,5 +64,49 @@
   "highlands-and-islands": "Highlands and Islands",
   "northern-ireland": "Northern Ireland"
  },
- "alerts": []
+ "alerts": [
+  {
+   "id": "fts:ocds-h6vhtk-07d791",
+   "key": "the restoration of worden park fountain|south ribble borough council",
+   "score": 90,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a local public body",
+    "the buyer marked it suitable for small firms",
+    "two weeks or more to bid",
+    "in one area"
+   ],
+   "title": "The Restoration of Worden Park Fountain",
+   "buyer": "South Ribble Borough Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120776-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "lancashire"
+   ],
+   "regions": [],
+   "covers": [
+    "lancashire"
+   ],
+   "place": "Leyland, Lancashire",
+   "what": "The Restoration of Worden Park Fountain. The fountain is set within the centre of the sunken lawn of Worden Parks formal gardens, which are located to the south of the remaining buildings of Worden Hall.",
+   "value": "£130,000 over 2 months",
+   "value_gbp": 130000.0,
+   "deadline": "2027-02-01T12:00:00+00:00",
+   "deadline_text": "Mon 1 Feb, 12:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-21",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "Modest value and open to any firm."
+  }
+ ]
 }

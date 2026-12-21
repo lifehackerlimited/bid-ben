@@ -8819,6 +8819,7 @@
    "deadline_kind": "bid",
    "desc": "Folkestone and Hythe District Council (FHDC) on behalf of itself and Dover District Council and Thanet District Council wishes to select and appoint a suitable supplier for the provision of pest control services and invites organisations to submit a tender to meet the councils' requirements.\nThis tender will be conducted as a 'special regime contract' in accordance with section 10 (6) (a) of the Procurement Act 2023.\nThis is a joint tender exercise between Folkestone and Hythe District Council, Dover District Council, and Thanet District Council. A single shared supplier will be selected for all three councils, but awarded a separate contract by each council individually.\nThe contract is anticipated to start 4 January 2027 and continue for a period of 3 years (with the option to extend for two further periods of 12 months each i.e. 3+1+1 years).\nThe estimated contract values for the initial 3-year term excluding VAT are £123,000 for Dover District Council, £69,000 for Folkestone and Hythe District Council, and £129,000 for Thanet District Council (total £321,000 excl. VAT).\nThe estimated contract values for the full 5-year term (including allowance for inflation) excluding VAT are £229,600 for Dover District Council, £128,800 for Folkestone and Hythe District Council, and £240,800 for Thanet District Council (total rounded to £600,000 excl. VAT).",
    "end": "2030-01-03",
+   "ended_on": "2026-12-21",
    "first_seen": "2026-10-19",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078b02",
@@ -8843,7 +8844,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-01-04",
-   "status": "open",
+   "status": "awarded",
    "title": "Pest Control Services Concession 2027-30",
    "trades": [
     "pest-control"
@@ -16134,6 +16135,71 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/116264-2026",
    "value": 30000.0
   },
+  "fts:ocds-h6vhtk-07cdfc": {
+   "areas": [
+    "tyne-and-wear"
+   ],
+   "buyer": "Gentoo Group",
+   "buyer_code": "UKC23",
+   "buyer_postcode": "SR3 3XR",
+   "buyer_town": "Sunderland",
+   "calloff": false,
+   "codes": [
+    "UKC23"
+   ],
+   "contact": {
+    "email": "067389@logon.tothedomain.com",
+    "name": "Neil Dixon"
+   },
+   "cpv": [
+    "90900000"
+   ],
+   "deadline": "2027-01-25T10:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "Gentoo Group are inviting tenders for our Cleaning and Clearance Services tender opportunity.\nThe tender will comprise of 2 lots\nLot 1 - Cleaning - Operational Buildings\nLot 2 - Housing and Residential Building Communal Areas (including window cleaning)\nOne supplier will be appointed per lot. The contract will be for a 24 month period, with an option to extend for a further 2 x 12 month period",
+   "end": "2029-05-31",
+   "first_seen": "2026-12-21",
+   "framework": true,
+   "id": "fts:ocds-h6vhtk-07cdfc",
+   "lots": [
+    {
+     "end": "2029-05-31",
+     "max_end": "2031-05-31",
+     "sme": true,
+     "start": "2027-06-01",
+     "title": "Cleaning & Clearance Services - Facilities",
+     "value": 2000000.0
+    },
+    {
+     "end": "2029-05-31",
+     "max_end": "2031-05-31",
+     "sme": true,
+     "start": "2027-06-01",
+     "title": "Cleaning & Clearance Services - Housing",
+     "value": 2000000.0
+    }
+   ],
+   "max_end": "2031-05-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://app.panacea-software.com/gentoo/eRFX-Suppliers/OpenReq.aspx?requirementId=f401a3be-34e3-4859-893c-36d2f5c26a62",
+   "postcodes": [],
+   "published": "2026-12-21",
+   "raw_title": "Cleaning & Clearance Services; 2027 - 2031",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-06-01",
+   "status": "open",
+   "title": "Cleaning & Clearance Services; 2027 - 2031",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-21T10:13:05Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120730-2026",
+   "value": 4000000.0
+  },
   "fts:ocds-h6vhtk-07ce86": {
    "areas": [
     "east-sussex"
@@ -17864,6 +17930,120 @@
    "updated": "2026-12-18T12:06:51Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/120264-2026",
    "value": 750000.0
+  },
+  "fts:ocds-h6vhtk-07d772": {
+   "areas": [
+    "north-wales"
+   ],
+   "buyer": "Betsi Cadwaladr University Health Board",
+   "buyer_code": "UKL12",
+   "buyer_postcode": "LL57 2PW",
+   "buyer_town": "Bangor Gwynedd",
+   "calloff": false,
+   "codes": [
+    "UKL12"
+   ],
+   "contact": {
+    "email": "holly.jones10@wales.nhs.uk",
+    "name": "Holly jones"
+   },
+   "cpv": [
+    "45000000"
+   ],
+   "deadline": "2027-01-18T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Betsi Cadwaladr University Health Board (BCUHB) requires a suitably qualified and experienced contractor to undertake refurbishment and reconfiguration works to the first floor of Samaritans Ward at Wrexham Maelor Hospital, Croesnewydd Road, Wrexham.\nThe works comprise the refurbishment and reconfiguration of the existing ward accommodation to provide cohort accommodation, two single-bed side rooms, associated clinical support spaces, and all necessary architectural, mechanical and electrical (M&E) alterations. The works shall be delivered in accordance with the compiled design information, which is based on a segregation/cohort model of patient accommodation. Pressure-based isolation suites do not form part of the approved design principle.\nIt is intended that the works will be procured and delivered under the JCT Intermediate Building Contract 2024.",
+   "end": "2027-08-28",
+   "first_seen": "2026-12-21",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d772",
+   "lots": [
+    {
+     "end": "2027-08-28",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-03-29",
+     "title": "",
+     "value": 640000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://etenderwales.ukp.app.jaggaer.com/home.html",
+   "postcodes": [],
+   "published": "2026-12-21",
+   "raw_title": "BCU-ITT-64940 - Safe Clean Care – Cohort Ward",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-03-29",
+   "status": "open",
+   "title": "Safe Clean Care – Cohort Ward",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-21T09:50:58Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120701-2026",
+   "value": 640000.0
+  },
+  "fts:ocds-h6vhtk-07d791": {
+   "areas": [
+    "lancashire"
+   ],
+   "buyer": "South Ribble Borough Council",
+   "buyer_code": "UKD45",
+   "buyer_postcode": "PR25 1DH",
+   "buyer_town": "Leyland",
+   "calloff": false,
+   "codes": [
+    "UKD45"
+   ],
+   "contact": {
+    "email": "procurement@southribble.gov.uk"
+   },
+   "cpv": [
+    "45000000",
+    "77313000"
+   ],
+   "deadline": "2027-02-01T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The Restoration of Worden Park Fountain. The fountain is set within the centre of the sunken lawn of Worden Parks formal gardens, which are located to the south of the remaining buildings of Worden Hall. The former estate of Worden Hall is now a large county park, Grade II listed on the Register of Parks and Gardens of Special Historic Interest, which attracts many visitors each year. The address for Worden Park is; Worden Lane, Leyland, PR25 3DH. Full details of the of the required works are given in the enclosed specification document.\nNo tender documents will be sent to you - you need to download the documents from the Chest portal website.\nIf you have any questions regarding this opportunity - please post them on the messaging facility on the Chest. Messages sent outside of the Chest will not be responded to.\nALL BIDS MUST BE SUBMITTED THROUGH THE CHEST PORTAL. Bids sent via any other method will not be accepted.\nPlease ensure that you leave enough time to upload your documents before the closing date/time, as late or incomplete submissions may not be accepted.",
+   "end": "2027-05-31",
+   "first_seen": "2026-12-21",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d791",
+   "lots": [
+    {
+     "end": "2027-05-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-05",
+     "title": "",
+     "value": 130000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "https://www.the-chest.org.uk/",
+   "postcodes": [],
+   "published": "2026-12-21",
+   "raw_title": "The Restoration of Worden Park Fountain",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-05",
+   "status": "open",
+   "title": "The Restoration of Worden Park Fountain",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-21T10:54:07Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120776-2026",
+   "value": 130000.0
   }
  }
 }
