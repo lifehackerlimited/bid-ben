@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-21",
+ "fetched_to": "2026-12-22",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -14266,7 +14266,7 @@
    "method_text": "Open procedure",
    "portal": "https://www.mytenders.co.uk/",
    "postcodes": [],
-   "published": "2026-12-10",
+   "published": "2026-12-21",
    "raw_title": "Trowbridge Town Council Grounds Maintenance and Street Cleansing",
    "regions": [],
    "sme": true,
@@ -14278,8 +14278,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-10T08:45:46Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116867-2026",
+   "updated": "2026-12-21T13:13:46Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120903-2026",
    "value": 6500000.0
   },
   "fts:ocds-h6vhtk-07c33a": {
@@ -14662,7 +14662,7 @@
    ],
    "deadline": "2026-12-23T11:00:00Z",
    "deadline_kind": "bid",
-   "desc": "Manchester City Council is seeking to appoint a contractor to provide bowling green maintenance services across 11 bowling greens located within parks throughout Manchester. The contract includes the provision of routine and specialist bowling green maintenance operations, associated grounds maintenance activities, and the supply of all labour, machinery, equipment, materials and supervision necessary to maintain the sites to the required standards throughout the contract term.\nThe Council is using the e-business portal known as the Chest. Applicants will need to register their details at the following link www.the-chest.org.uk . Once registered, applicants will be emailed a log-in and password which will allow them to gain access to the documentation relating to this opportunity.",
+   "desc": "Manchester City Council is seeking to appoint a contractor to provide bowling green maintenance services across 12 bowling greens located within parks throughout Manchester. The contract includes the provision of routine and specialist bowling green maintenance operations, associated grounds maintenance activities, and the supply of all labour, machinery, equipment, materials and supervision necessary to maintain the sites to the required standards throughout the contract term.\nThe Council is using the e-business portal known as the Chest. Applicants will need to register their details at the following link www.the-chest.org.uk . Once registered, applicants will be emailed a log-in and password which will allow them to gain access to the documentation relating to this opportunity.",
    "end": "2029-02-28",
    "first_seen": "2026-11-27",
    "framework": false,
@@ -14682,7 +14682,7 @@
    "method_text": "Open procedure",
    "portal": "https://procontract.due-north.com/Procurer/Advert/View?advertId=613d69e5-b1e9-f111-8142-6045bdf14b1f&fromAdvertEvent=True",
    "postcodes": [],
-   "published": "2026-11-27",
+   "published": "2026-12-21",
    "raw_title": "Bowling Green Maintenance",
    "regions": [],
    "sme": true,
@@ -14694,8 +14694,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-11-27T16:52:51Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/112777-2026",
+   "updated": "2026-12-21T12:31:49Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120866-2026",
    "value": 459375.0
   },
   "fts:ocds-h6vhtk-07c7e3": {
@@ -16711,7 +16711,7 @@
    "method_text": "Below threshold - open competition",
    "portal": "",
    "postcodes": [],
-   "published": "2026-12-14",
+   "published": "2026-12-21",
    "raw_title": "Refurbishment and extension of the existing All Weather Sports Pitch/MUGA.",
    "regions": [],
    "sme": true,
@@ -16723,8 +16723,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-14T13:58:26Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118138-2026",
+   "updated": "2026-12-21T15:58:20Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121057-2026",
    "value": 300000.0
   },
   "fts:ocds-h6vhtk-07d1db": {
@@ -18044,6 +18044,193 @@
    "updated": "2026-12-21T10:54:07Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/120776-2026",
    "value": 130000.0
+  },
+  "fts:ocds-h6vhtk-07d7dc": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Russet House School",
+   "buyer_code": "UKI54",
+   "buyer_postcode": "EN1 4JA",
+   "buyer_town": "Middlesex",
+   "calloff": false,
+   "codes": [
+    "UKI54"
+   ],
+   "contact": {
+    "email": "finance@russethouse.enfield.sch.uk"
+   },
+   "cpv": [
+    "90910000",
+    "90911200",
+    "90919300"
+   ],
+   "deadline": "2027-01-20T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "SSC Partnership (the Agent) on behalf of Russet House School are currently out to tender for the provision of Cleaning Services.\nThis procurement is being run under the open procedure, which is a formal bidding procedure, under which the contract is advertised, and all interested organisation/consortium can bid. This ITT provides further details of the proposal and process for submitting bids.\nAll Bidders are required to complete the ITT document in order to submit their completed Bid. Bids must comprise both the Procurement Specific Questionnaire (PSQ) and ITT response documents . All aspects of the ITT should be completed in full and submitted as part of a Bid.\nThe ITT aims to:\nProvide information to Bidders on the Procurement and the opportunities available;\nSet out clearly the Authority’s requirements;\nProvide information on the Authority’s approach to the open procedure process;\nSet out the deliverables required from Bidders; and\nSet out the evaluation criteria and weightings that the Authority will use to assess Bids.\nFollowing the submission of Bids, the Authority expects to undertake an evaluation process to identify which Bid is the most advantageous tender (MAT) and will be put forward for consideration to be awarded the Contract.\nThe Agent on behalf of the Authority is using the In-Tend portal for the Procurement Process. https://in-tendhost.co.uk/sscpartnership (“the Procurement Portal”).\nSuppliers that would like to take part in this tender process are invited to \"Express Interest\" upon which they will be given access to the full tender documentation delivery through this e-tendering system.\nWhen the tender documents have been made available involved suppliers will receive notification via email and the tender documents can be accessed from the \"My Tenders\" area of this website and selecting the \"View Details\" button of this project.\nThe deadline for submissions of the tender will be 20th January at 12 noon.\nArrangements will be made for Companies to visit Russet House School, 11 Autumn Close, Enfield EN1 4JA and view the current facilities to obtain a better understanding of the layout and any other relevant information to help in putting together tender bids. The site visit is planned to take place on Tuesday 12th January 2027 at 15:15. Please note that the site visit is not mandatory to submit a bid.\nPlease allow sufficient time to make your ",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-21",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d7dc",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "2032-03-31",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 700000.0
+    }
+   ],
+   "max_end": "2032-03-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://in-tendhost.co.uk/sscpartnership",
+   "postcodes": [],
+   "published": "2026-12-21",
+   "raw_title": "Russet House School",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Russet House School",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-21T13:32:52Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120913-2026",
+   "value": 700000.0
+  },
+  "fts:ocds-h6vhtk-07d853": {
+   "areas": [],
+   "buyer": "Stonewater Limited",
+   "buyer_code": "UKF22",
+   "buyer_postcode": "LE8 6EP",
+   "buyer_town": "Leicester",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "Emma.Thomas@stonewater.org",
+    "name": "Emma Thomas",
+    "telephone": "01234 889494"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Grounds Maintenance services to be procured to cover Stonewaters properties across 5 Localities - North & East, West, Central, South West and South East. Details of the Location areas and specification requirements will be published in the Tender documents.\nBidders can offer bids for all 5 Localities, but a Maximum of 2 Localities will be awarded to any one bidder - further details are included in the ITT documents in the tender.\nFor more information about this opportunity, please visit the eSourcing portal at:\nhttps://www.delta-esourcing.com/tenders/UK-UK-Leicester:-Grounds-maintenance-services./WCC6V8296X\nTo respond to this opportunity, please click here:\nhttps://www.delta-esourcing.com/respond/WCC6V8296X",
+   "end": "2030-08-31",
+   "first_seen": "2026-12-21",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d853",
+   "lots": [
+    {
+     "end": "2030-08-31",
+     "max_end": "2032-08-31",
+     "sme": true,
+     "start": "2027-09-01",
+     "title": "",
+     "value": 29413102.0
+    }
+   ],
+   "max_end": "2032-08-31",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://www.delta-esourcing.com/respond/WCC6V8296X",
+   "postcodes": [],
+   "published": "2026-12-21",
+   "raw_title": "Grounds Maintenance 2027",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-09-01",
+   "status": "open",
+   "title": "Grounds Maintenance 2027",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": true,
+   "updated": "2026-12-21T21:45:21Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121128-2026",
+   "value": 29413102.0
+  },
+  "fts:ocds-h6vhtk-07d8b7": {
+   "areas": [
+    "lancashire"
+   ],
+   "buyer": "Rossendale Borough Council",
+   "buyer_code": "UKD46",
+   "buyer_postcode": "OL13 0BB",
+   "buyer_town": "Bacup",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "davidmcchesney@rossendalebc.gov.uk",
+    "name": "David McChesney"
+   },
+   "cpv": [
+    "45112712",
+    "45212140",
+    "77211300"
+   ],
+   "deadline": "2027-01-22T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The improvement works encompass landscaping tasks like the removal of vegetation and fencing, arboricultural works, footpath creation and re-surfacing, pointing ledgers, installation of bollards, seating, signage and fencing, wildflower and hedgerow planting. This scheme will increase the sites biodiversity, heritage value and usability for local residents.",
+   "end": "2027-04-30",
+   "first_seen": "2026-12-22",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d8b7",
+   "lots": [
+    {
+     "end": "2027-04-30",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-02-22",
+     "title": "",
+     "value": 70000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "https://www.rossendale.gov.uk/downloads/download/12095/invitation-to-tender-for-improvements-to-the-garden-area-off-lane-head-lane-bacup",
+   "postcodes": [],
+   "published": "2026-12-22",
+   "raw_title": "Improvements to the garden area off Lane Head Lane",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-02-22",
+   "status": "open",
+   "title": "Improvements to the garden area off Lane Head Lane",
+   "trades": [
+    "tree-work"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-22T11:32:10Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121299-2026",
+   "value": 70000.0
   }
  }
 }
