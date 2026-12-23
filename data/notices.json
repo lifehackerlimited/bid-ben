@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-22",
+ "fetched_to": "2026-12-23",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -3933,6 +3933,7 @@
    "deadline_kind": "bid",
    "desc": "Peterborough City Council manages and maintains a significant and diverse tree stock in line with the Council's Trees and Woodland Strategy. This currently comprises approximately 40,000 specimen trees across a wide range of locations within the unitary authority boundary, including highways, parks, open spaces, cemeteries, churchyards, allotments, schools and the Crematorium, together with other public assets.\nThe Council is committed to maintaining a safe, healthy and sustainable urban forest that contributes positively to the environment, biodiversity, climate resilience and the wellbeing of residents. The Council is therefore seeking a competent Arboricultural Association (ARB) Approved contractor to deliver a range of arboricultural services within the Peterborough area, to support this endeavour.\nThe contract duties will include:\n- Tree pruning and crown management.\n- Tree felling and dismantling operations.\n- Emergency call-out and storm response services.\n- Stump removal and management.\n- Young tree maintenance and establishment.\n- Highway and public realm tree maintenance.\n- Woodland and shelterbelt management.\n- Management of pests, diseases and invasive species where required.\nThe purpose of the contract will be to support the delivery of these objectives through planned and reactive arboricultural maintenance services.\nThe anticipated contract commencement is 1st April 2027 with an initial term of 5 years and the option for a further five optional extensions of 12 months each.",
    "end": "2032-03-31",
+   "ended_on": "2026-12-22",
    "first_seen": "2026-09-28",
    "framework": false,
    "id": "fts:ocds-h6vhtk-06dce3",
@@ -3957,7 +3958,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-04-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Arboricultural Services for Peterborough",
    "trades": [
     "tree-work"
@@ -9628,6 +9629,7 @@
    "deadline_kind": "bid",
    "desc": "Folkestone & Hythe District Council (F&HDC) wishes to select and appoint a suitable supplier for the provision of seasonal labour for grounds maintenance work and invites organisations to submit a tender to meet F&HDC's requirements.\nThe roles include Seasonal Gardeners, Seasonal Mobile Toilet Cleaners, Seasonal Park Keepers, Seasonal Sports Attendants and any other additional seasonal roles as required by the Grounds Maintenance department. The annual season begins by Easter each year until end of October.\nThe contract is anticipated to start 1 January 2027 and continue for a period of 3 years (with the option to extend for a further period (or periods) of up to 24 months months).\nInterested suppliers can visit the Kent Business Portal (https://www.kentbusinessportal.org.uk/respond/GFY35JJVWQ). To quote you must complete and return the \"Invitation to Tender Response Document\" via the portal.",
    "end": "2029-12-31",
+   "ended_on": "2026-12-22",
    "first_seen": "2026-10-21",
    "framework": false,
    "id": "fts:ocds-h6vhtk-078cb8",
@@ -9652,7 +9654,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-01-01",
-   "status": "open",
+   "status": "awarded",
    "title": "Seasonal Grounds Maintenance Staff",
    "trades": [
     "grounds-maintenance"
@@ -14266,7 +14268,7 @@
    "method_text": "Open procedure",
    "portal": "https://www.mytenders.co.uk/",
    "postcodes": [],
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "raw_title": "Trowbridge Town Council Grounds Maintenance and Street Cleansing",
    "regions": [],
    "sme": true,
@@ -14278,8 +14280,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-21T13:13:46Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/120903-2026",
+   "updated": "2026-12-22T12:25:41Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121357-2026",
    "value": 6500000.0
   },
   "fts:ocds-h6vhtk-07c33a": {
@@ -14370,6 +14372,7 @@
    "deadline_kind": "bid",
    "desc": "Synchronicity Care Ltd require a supplier to provide a comprehensive office cleaning service to maintain a clean, safe, hygienic, and presentable environment at all designated premises.\nThe service shall include, but not be limited to:\n• Daily office cleaning\n• Washroom cleaning and replenishment\n• Kitchen and welfare area cleaning\n• Meeting room cleaning\n• Internal glazing\n• Waste collection and disposal\n• Periodic deep cleaning services\nThis will be required at: The Whitehouse, Peterlee, SR8 2RU.",
    "end": "2030-03-31",
+   "ended_on": "2026-12-22",
    "first_seen": "2026-11-25",
    "framework": false,
    "id": "fts:ocds-h6vhtk-07c367",
@@ -14396,7 +14399,7 @@
    "sme": true,
    "src": "fts",
    "start": "2027-04-01",
-   "status": "open",
+   "status": "cancelled",
    "title": "Cleaning Contract for the Whitehouse",
    "trades": [
     "cleaning"
@@ -16529,7 +16532,7 @@
    "method_text": "Open procedure",
    "portal": "https://www.maldontowncouncil.gov.uk/",
    "postcodes": [],
-   "published": "2026-12-18",
+   "published": "2026-12-22",
    "raw_title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
    "regions": [],
    "sme": true,
@@ -16541,8 +16544,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-18T17:52:39Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/120615-2026",
+   "updated": "2026-12-22T16:20:19Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121619-2026",
    "value": 315000.0
   },
   "fts:ocds-h6vhtk-07d17f": {
@@ -18231,6 +18234,118 @@
    "updated": "2026-12-22T11:32:10Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/121299-2026",
    "value": 70000.0
+  },
+  "fts:ocds-h6vhtk-07d8f6": {
+   "areas": [
+    "cambridgeshire"
+   ],
+   "buyer": "Bar Hill Parish Council",
+   "buyer_code": "UKH12",
+   "buyer_postcode": "CB23 8EH",
+   "buyer_town": "Cambridge",
+   "calloff": false,
+   "codes": [
+    "UKH1"
+   ],
+   "contact": {
+    "email": "clerk@barhill-pc.gov.uk"
+   },
+   "cpv": [
+    "77310000"
+   ],
+   "deadline": "2027-01-21T12:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "BAR HILL VILLAGE GRASS CUTTING CONTRACT\n2027-2029 inclusive\nThe contract will be effective from 1 March 2027 and grass cutting season goes through to early November each year\nPlease note: Abstract - The full text is in the main document.\nIntroduction\nBar Hill Parish Council invites tenders for the provision of grass-cutting and associated grounds-maintenance services throughout Bar Hill Village. The work covers the grassed areas identified on the Parish Council's grass-cutting map and described in this specification. Contractors are strongly encouraged to inspect the site before submitting a tender so that they understand the nature, extent and accessibility of the areas included within the contract. The successful contractor will be expected to provide the necessary labour, supervision, machinery, equipment and materials to complete the works safely and to the standard specified in this document.\nContract Areas and Cutting Schedule\nThe areas covered by the contract are shown on the Parish Council's grass-cutting map.\nArea A (Perimeter Road & Village Core): All grass within the Perimeter Road, including the Village Green, play areas, Thruffle Way at the entrance, and The Fairway at the Perimeter Road entrance and down each side of the road. Frequency: Once every two weeks during the grass-cutting season (Indicative annual number of cuts: 16).\nArea B (Wider Village Areas): All areas shown on the grass-cutting map outside the Perimeter Road, excluding Thruffle Way and The Fairway. Frequency: Every other month during the grass-cutting season (Indicative annual number of cuts: 4).\nArea C (Amenity Land): Amenity land opposite the Fox Public House, known as Saxon Park. Frequency: Once a month during the grass cutting season (Indicative annual number of cuts: 8).\nArea D (Nature Reserve): The Nature Reserve on the south side of the village requires a specific management approach, including a mid-season operation to clear around the bench and maintain an access pathway, and a major cut once during the late season (September/October). It shall be managed in accordance with biodiversity, ecological, and wildlife protection requirements.\nGeneral Standard of Work and Measurable Specifications\nThe contractor shall carry out all works safely, competently and professionally, with suitable and properly maintained equipment, reasonable regard to residents, and in accordance w",
+   "end": "2029-12-31",
+   "first_seen": "2026-12-22",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d8f6",
+   "lots": [
+    {
+     "end": "2029-12-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-03-01",
+     "title": "",
+     "value": 26000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-22",
+   "raw_title": "Bar Hill Village Grass Cutting Contract 2027-2029",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-03-01",
+   "status": "open",
+   "title": "Bar Hill Village Grass Cutting Contract 2027-2029",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-22T13:19:37Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121401-2026",
+   "value": 26000.0
+  },
+  "fts:ocds-h6vhtk-07d9a0": {
+   "areas": [
+    "lancashire"
+   ],
+   "buyer": "Hyndburn Borough Council",
+   "buyer_code": "UKD46",
+   "buyer_postcode": "BB50PF",
+   "buyer_town": "Accrington",
+   "calloff": false,
+   "codes": [
+    "UKD4"
+   ],
+   "contact": {
+    "email": "tpp@hyndburnbc.gov.uk"
+   },
+   "cpv": [
+    "45112720"
+   ],
+   "deadline": "2027-02-01T14:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The installation of land drains as per the design and specification prepared by the Sports Turf Research Institute (STRI) and the establishment of sports pitches . The existing land is flat but poorly drained and currently accommodates a range of football and rugby pitches. Work to commence no later than May 2027 completion of seeding by September 2027 to provide payable pitches for August 2028 season.",
+   "end": "2028-09-01",
+   "first_seen": "2026-12-23",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d9a0",
+   "lots": [
+    {
+     "end": "2028-09-01",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-05-01",
+     "title": "",
+     "value": 483600.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Below threshold - open competition",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-23",
+   "raw_title": "Sports pitch drainage at Wilson Playing Fields Clayton-le-moors",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-05-01",
+   "status": "open",
+   "title": "Sports pitch drainage at Wilson Playing Fields Clayton-le-moors",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-23T09:49:35Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121754-2026",
+   "value": 483600.0
   }
  }
 }
