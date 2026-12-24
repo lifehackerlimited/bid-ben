@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-23",
+ "fetched_to": "2026-12-24",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -16714,7 +16714,7 @@
    "method_text": "Below threshold - open competition",
    "portal": "",
    "postcodes": [],
-   "published": "2026-12-21",
+   "published": "2026-12-23",
    "raw_title": "Refurbishment and extension of the existing All Weather Sports Pitch/MUGA.",
    "regions": [],
    "sme": true,
@@ -16726,8 +16726,8 @@
     "grounds-maintenance"
    ],
    "uk_wide": false,
-   "updated": "2026-12-21T15:58:20Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/121057-2026",
+   "updated": "2026-12-23T14:18:56Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121997-2026",
    "value": 300000.0
   },
   "fts:ocds-h6vhtk-07d1db": {
@@ -18346,6 +18346,62 @@
    "updated": "2026-12-23T09:49:35Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/121754-2026",
    "value": 483600.0
+  },
+  "fts:ocds-h6vhtk-07d9e8": {
+   "areas": [
+    "london"
+   ],
+   "buyer": "Vanguard Learning Trust",
+   "buyer_code": "UKI74",
+   "buyer_postcode": "HA4 9PQ",
+   "buyer_town": "Ruislip",
+   "calloff": false,
+   "codes": [],
+   "contact": {
+    "email": "sbeavers@vlt.org.uk",
+    "name": "Scott Beavers",
+    "telephone": "01895 367909"
+   },
+   "cpv": [
+    "77314000"
+   ],
+   "deadline": "2027-02-05T12:00:00+00:00",
+   "deadline_kind": "bid",
+   "desc": "Single supplier to provide a ground maintenance service across our 6 schools Trust on a 3+2 year contract",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-23",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07d9e8",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 450000.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://www.delta-esourcing.com/delta/respondToList.html?accessCode=G76CAJ442W",
+   "postcodes": [],
+   "published": "2026-12-23",
+   "raw_title": "Trust-Wide Grounds Maintenance Services",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Trust-Wide Grounds Maintenance Services",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-23T11:55:41Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121875-2026",
+   "value": 450000.0
   }
  }
 }
