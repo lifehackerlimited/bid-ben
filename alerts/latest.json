@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "threshold": 85,
  "new_days": 3,
  "site": "https://bidben.betttech.co.uk",
@@ -64,92 +64,5 @@
   "highlands-and-islands": "Highlands and Islands",
   "northern-ireland": "Northern Ireland"
  },
- "alerts": [
-  {
-   "id": "fts:ocds-h6vhtk-07d8f6",
-   "key": "bar hill village grass cutting contract 2027 2029|bar hill parish council",
-   "score": 100,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a parish or town council, the easiest first public contract",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Bar Hill Village Grass Cutting Contract 2027-2029",
-   "buyer": "Bar Hill Parish Council",
-   "url": "https://www.find-tender.service.gov.uk/Notice/121401-2026",
-   "trades": [
-    "grounds-maintenance"
-   ],
-   "trade_names": [
-    "Grounds maintenance"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "cambridgeshire"
-   ],
-   "regions": [],
-   "covers": [
-    "cambridgeshire"
-   ],
-   "place": "Cambridgeshire",
-   "what": "BAR HILL VILLAGE GRASS CUTTING CONTRACT 2027-2029 inclusive The contract will be effective from 1 March 2027 and grass cutting season goes through to early November each year Please note: Abstract - The full text is in the main document.",
-   "value": "£26,000 over 3 years (about £9k a year)",
-   "value_gbp": 26000.0,
-   "deadline": "2027-01-21T12:00:00+00:00",
-   "deadline_text": "Thu 21 Jan, 12:00",
-   "deadline_kind": "bid",
-   "published": "2026-12-22",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
-  },
-  {
-   "id": "fts:ocds-h6vhtk-07d8b7",
-   "key": "improvements to the garden area off lane head lane|rossendale borough council",
-   "score": 90,
-   "why": [
-    "modest size, open to any firm",
-    "the value is stated",
-    "a local public body",
-    "the buyer marked it suitable for small firms",
-    "two weeks or more to bid",
-    "in one area"
-   ],
-   "title": "Improvements to the garden area off Lane Head Lane",
-   "buyer": "Rossendale Borough Council",
-   "url": "https://www.find-tender.service.gov.uk/Notice/121299-2026",
-   "trades": [
-    "tree-work"
-   ],
-   "trade_names": [
-    "Tree work"
-   ],
-   "niches": [
-    "cleaning-grounds"
-   ],
-   "areas": [
-    "lancashire"
-   ],
-   "regions": [],
-   "covers": [
-    "lancashire"
-   ],
-   "place": "Bacup, Lancashire",
-   "what": "The improvement works encompass landscaping tasks like the removal of vegetation and fencing, arboricultural works, footpath creation and re-surfacing, pointing ledgers, installation of bollards, seating, signage and fencing, wildflower and hedgerow planting.",
-   "value": "£70,000 over 2 months",
-   "value_gbp": 70000.0,
-   "deadline": "2027-01-22T12:00:00+00:00",
-   "deadline_text": "Fri 22 Jan, 12:00",
-   "deadline_kind": "bid",
-   "published": "2026-12-22",
-   "sme": true,
-   "note_label": "Our view",
-   "note": "Modest value and open to any firm."
-  }
- ]
+ "alerts": []
 }
