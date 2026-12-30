@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "threshold": 85,
  "new_days": 3,
  "site": "https://bidben.betttech.co.uk",
@@ -64,5 +64,48 @@
   "highlands-and-islands": "Highlands and Islands",
   "northern-ireland": "Northern Ireland"
  },
- "alerts": []
+ "alerts": [
+  {
+   "id": "fts:ocds-h6vhtk-07dbad",
+   "key": "garden maintenance tender|tupton parish council",
+   "score": 95,
+   "why": [
+    "modest size, open to any firm",
+    "the value is stated",
+    "a parish or town council, the easiest first public contract",
+    "the buyer marked it suitable for small firms",
+    "in one area"
+   ],
+   "title": "Garden Maintenance Tender",
+   "buyer": "Tupton Parish Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122616-2026",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "trade_names": [
+    "Grounds maintenance"
+   ],
+   "niches": [
+    "cleaning-grounds"
+   ],
+   "areas": [
+    "derbyshire"
+   ],
+   "regions": [],
+   "covers": [
+    "derbyshire"
+   ],
+   "place": "Chesterfield, Derbyshire",
+   "what": "The Maintenance and care of the community garden and the environs of Tupton Village Hall in the parish of Tupton including mowing, strimming and brush cutting, general gardening and maintenance and hedge trimming and cutting",
+   "value": "£5,500 over 3 years (about £2k a year)",
+   "value_gbp": 5500.0,
+   "deadline": "2027-01-11T17:00:00+00:00",
+   "deadline_text": "Mon 11 Jan, 17:00",
+   "deadline_kind": "bid",
+   "published": "2026-12-30",
+   "sme": true,
+   "note_label": "Our view",
+   "note": "A parish or town council job of modest size. These usually skip the long questionnaires, which makes them a good first public contract."
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_to": "2026-12-29",
+ "fetched_to": "2026-12-30",
  "notices": {
   "cf:ocds-b5fd17-00983290-593e-4cc5-a4e0-9faa9e384f31": {
    "areas": [
@@ -18402,6 +18402,195 @@
    "updated": "2026-12-23T11:55:41Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/121875-2026",
    "value": 450000.0
+  },
+  "fts:ocds-h6vhtk-07dba5": {
+   "areas": [
+    "derbyshire"
+   ],
+   "buyer": "Tupton Parish Council",
+   "buyer_code": "UKF12",
+   "buyer_postcode": "S425JQ",
+   "buyer_town": "Chesterfield",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "clerk@tupton-pc.gov.uk",
+    "name": "Elizabeth Ruth Price",
+    "telephone": "+44 7587107122"
+   },
+   "cpv": [
+    "50000000",
+    "50800000"
+   ],
+   "deadline": "2027-01-11T17:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The maintenance and care of Northside Recreation Area, Ford Street Playground area, the Community Hub environs, and public areas throughout the parish of Tupton including commercial mowing, mulch mowing, strimming and brush cutting, fine mowing and hedge trimming and cutting",
+   "end": "",
+   "first_seen": "2026-12-30",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07dba5",
+   "lots": [
+    {
+     "end": "",
+     "max_end": "",
+     "sme": false,
+     "start": "",
+     "title": "",
+     "value": 48000.0
+    }
+   ],
+   "max_end": "",
+   "method": "selective",
+   "method_text": "Competitive procedure with negotiation",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-30",
+   "raw_title": "Grounds Maintenance",
+   "regions": [],
+   "sme": false,
+   "src": "fts",
+   "start": "",
+   "status": "open",
+   "title": "Grounds Maintenance",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-30T10:34:59Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122601-2026",
+   "value": 48000.0
+  },
+  "fts:ocds-h6vhtk-07dbad": {
+   "areas": [
+    "derbyshire"
+   ],
+   "buyer": "Tupton Parish Council",
+   "buyer_code": "UKF12",
+   "buyer_postcode": "S42 5JQ",
+   "buyer_town": "Chesterfield",
+   "calloff": false,
+   "codes": [
+    "UKC",
+    "UKD",
+    "UKE",
+    "UKF",
+    "UKG",
+    "UKH",
+    "UKI",
+    "UKJ",
+    "UKK"
+   ],
+   "contact": {
+    "email": "clerk@tupton-pc.gov.uk",
+    "name": "Ruth Price",
+    "telephone": "+447587107122"
+   },
+   "cpv": [
+    "50000000"
+   ],
+   "deadline": "2027-01-11T17:00:00Z",
+   "deadline_kind": "bid",
+   "desc": "The Maintenance and care of the community garden and the environs of Tupton Village Hall in the parish of Tupton including mowing, strimming and brush cutting, general gardening and maintenance and hedge trimming and cutting",
+   "end": "2030-03-31",
+   "first_seen": "2026-12-30",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07dbad",
+   "lots": [
+    {
+     "end": "2030-03-31",
+     "max_end": "",
+     "sme": true,
+     "start": "2027-04-01",
+     "title": "",
+     "value": 5500.0
+    }
+   ],
+   "max_end": "",
+   "method": "open",
+   "method_text": "Open procedure",
+   "portal": "",
+   "postcodes": [],
+   "published": "2026-12-30",
+   "raw_title": "Garden Maintenance Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-04-01",
+   "status": "open",
+   "title": "Garden Maintenance Tender",
+   "trades": [
+    "grounds-maintenance"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-30T11:10:14Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122616-2026",
+   "value": 5500.0
+  },
+  "fts:ocds-h6vhtk-07dbb8": {
+   "areas": [
+    "warwickshire"
+   ],
+   "buyer": "Aylesford School Warwick",
+   "buyer_code": "UKG13",
+   "buyer_postcode": "CV34 6XR",
+   "buyer_town": "Warwick",
+   "calloff": false,
+   "codes": [
+    "UKG13"
+   ],
+   "contact": {
+    "email": "orme.a@aylesfordschool.org.uk"
+   },
+   "cpv": [
+    "90919300"
+   ],
+   "deadline": "2027-01-11T12:00:00Z",
+   "deadline_kind": "interest",
+   "desc": "The school is seeking a contractor to provide cleaning services to this all through school of approx 1,300 students",
+   "end": "2030-07-31",
+   "first_seen": "2026-12-30",
+   "framework": false,
+   "id": "fts:ocds-h6vhtk-07dbb8",
+   "lots": [
+    {
+     "end": "2030-07-31",
+     "max_end": "2032-07-31",
+     "sme": true,
+     "start": "2027-08-01",
+     "title": "",
+     "value": 1680000.0
+    }
+   ],
+   "max_end": "2032-07-31",
+   "method": "selective",
+   "method_text": "Competitive flexible procedure",
+   "portal": "https://bidiful-teamportal.app/p/aceadvice",
+   "postcodes": [],
+   "published": "2026-12-30",
+   "raw_title": "Aylesford School Cleaning Services Tender",
+   "regions": [],
+   "sme": true,
+   "src": "fts",
+   "start": "2027-08-01",
+   "status": "open",
+   "title": "Aylesford School Cleaning Services Tender",
+   "trades": [
+    "cleaning"
+   ],
+   "uk_wide": false,
+   "updated": "2026-12-30T11:53:53Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122630-2026",
+   "value": 1680000.0
   }
  }
 }
