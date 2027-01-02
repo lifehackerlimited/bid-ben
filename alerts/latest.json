@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "threshold": 85,
  "new_days": 3,
  "site": "https://bidben.betttech.co.uk",
@@ -68,7 +68,7 @@
   {
    "id": "fts:ocds-h6vhtk-07dbad",
    "key": "garden maintenance tender|tupton parish council",
-   "score": 95,
+   "score": 90,
    "why": [
     "modest size, open to any firm",
     "the value is stated",
